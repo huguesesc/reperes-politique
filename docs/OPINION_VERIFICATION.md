@@ -55,3 +55,7 @@ Publication completed successfully as Site version 2; the saved version records 
 ## Evidence review branch, 28 November 2026
 
 The [document review and coverage table](EVIDENCE_REVIEW_2026-11-28.md) records the additional source readings and the four source-selection scenarios. Application validation for the data revision passed all 73 automated tests and the production build. These checks cover software behavior and data contracts. The new political mappings await independent editorial review.
+
+### Verification on 29 November 2026
+
+The editorial revision was checked for unique party/question keys, valid actor and question references, unique source IDs, linked public evidence, locators, explicit signed direction, and comparable family/theme coverage across all 55 pairs for each format. The local executor was unavailable for this revision. The earlier 73-test and production-build result applies to the 28 November snapshot.
