@@ -70,13 +70,14 @@ describe('shared-evidence comparison', () => {
     expect(getActorCoverage(corpus, 'beta').missingCount).toBe(1);
   });
 
-  it.each(['conditional', 'unclear', 'historical', 'midpoint', 'missing-source', 'unsafe-source', 'duplicate'] as const)(
+  it.each(['conditional', 'unclear', 'historical', 'interpretive', 'midpoint', 'missing-source', 'unsafe-source', 'duplicate'] as const)(
     'excludes %s evidence and keeps sparse overall scores hidden', (caseName) => {
       const corpus = fixture();
       for (const id of ['q1', 'q2']) {
         const position = getQuestionPosition(corpus, 'beta', id)!;
         if (caseName === 'conditional' || caseName === 'unclear') position.status = caseName;
         else if (caseName === 'historical') position.reviewStatus = 'historical';
+        else if (caseName === 'interpretive') position.mappingKind = 'interpretive';
         else if (caseName === 'midpoint') position.value = 0;
         else if (caseName === 'missing-source') position.sourceIds = ['missing'];
         else if (caseName === 'unsafe-source') {
@@ -87,7 +88,7 @@ describe('shared-evidence comparison', () => {
       }
       const report = calculateComparison(corpus, answers(corpus), ['alpha', 'beta']);
       expect(report.eligible).toBe(false);
-      expect(report.reasonCode).toBe('insufficient-questions');
+      expect(report.reasonCode).toBe('insufficient-families');
       expect(report.commonQuestionIds).toHaveLength(7);
       expect(report.results.every((result) => result.score === null)).toBe(true);
       expect(report.results[0].items).toHaveLength(7);
@@ -167,7 +168,7 @@ describe('local session persistence', () => {
   });
 
   it.each([
-    { schemaVersion: 2 }, { corpusVersion: 'other-version' },
+    { schemaVersion: 3 }, { corpusVersion: 'other-version' },
   ])('rejects incompatible schema or corpus versions: %j', (change) => {
     const corpus = fixture();
     expect(parseSession({ ...createEmptySession(corpus), ...change }, corpus).status).toBe('incompatible');
@@ -178,6 +179,7 @@ describe('local session persistence', () => {
     { selectedActorIds: ['foreign'] }, { selectedActorIds: ['alpha', 'alpha'] },
     { priorityTopicIds: ['foreign'] }, { currentQuestion: -1 }, { currentQuestion: 9 },
     { currentQuestion: 0.5 }, { updatedAt: 'yesterday' }, { unexpected: true },
+    { questionnaireSize: 20 }, { questionnaireSize: '30' },
   ])('rejects invalid state rather than introducing incorrect responses: %j', (change) => {
     const corpus = fixture();
     expect(parseSession({ ...createEmptySession(corpus), ...change }, corpus).session).toBeNull();
@@ -213,7 +215,7 @@ describe('local session persistence', () => {
     expect(exported.session.answers).toEqual(session.answers);
     expect(exported.corpus.version).toBe(corpus.version);
     expect(exported.questions).toHaveLength(corpus.questions.length);
-    expect(exported.methodVersion).toBe('common-evidence-v1');
+    expect(exported.methodVersion).toBe('common-evidence-family-v2');
     expect(clearSession(storage)).toBe(true);
     expect(readSession(corpus, storage).status).toBe('empty');
     expect(storage.getItem('another-application')).toBe('preserve');

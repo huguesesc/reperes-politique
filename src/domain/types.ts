@@ -2,6 +2,8 @@
 export type AnswerValue = -1 | -0.5 | 0 | 0.5 | 1;
 /** null means deliberately skipped; an absent key means not yet answered. */
 export type Answers = Record<string, AnswerValue | null>;
+export type QuestionnaireSize = 30 | 60 | 90;
+export type QuestionKind = 'principle' | 'tradeoff' | 'application';
 
 export interface Topic {
   id: string;
@@ -14,10 +16,23 @@ export interface Topic {
 export interface Question {
   id: string;
   topicId: string;
+  /** Stable issue family; legacy fixtures fall back to the question ID. */
+  familyId?: string;
+  /** The shortest questionnaire that includes this item. */
+  tier?: QuestionnaireSize;
+  kind?: QuestionKind;
+  title?: string;
   statement: string;
   context: string;
   tradeoff: string;
   sourceHint?: string;
+}
+
+export interface QuestionFamily {
+  id: string;
+  topicId: string;
+  title: string;
+  description: string;
 }
 
 export interface Actor {
@@ -49,6 +64,9 @@ export interface Position {
   summary: string;
   locator: string;
   reviewStatus: 'assistant-reviewed' | 'historical';
+  /** Interpretive bridges are displayed for context, never used numerically. */
+  mappingKind?: 'direct' | 'interpretive';
+  rationale?: string;
   note?: string;
 }
 
@@ -58,6 +76,7 @@ export interface Corpus {
   researchCutoff: string;
   reviewStatus: string;
   topics: Topic[];
+  families?: QuestionFamily[];
   questions: Question[];
   actors: Actor[];
   sources: Source[];
@@ -80,6 +99,8 @@ export interface ActorCoverage {
   excludedCount: number;
   historicalCount: number;
   eligibleTopicCount: number;
+  eligibleFamilyCount: number;
+  documentedFamilyCount: number;
   eligibleQuestionIds: string[];
   documentedQuestionIds: string[];
   topics: TopicCoverage[];
@@ -88,16 +109,26 @@ export interface ActorCoverage {
 export interface ItemComparison {
   questionId: string;
   topicId: string;
+  familyId: string;
   userAnswer: AnswerValue;
   position: Position;
   agreement: number;
   sourceIds: string[];
 }
 
+export interface FamilyScore {
+  familyId: string;
+  score: number;
+  count: number;
+  questionIds: string[];
+}
+
 export interface ThemeScore {
   topicId: string;
   score: number;
   count: number;
+  familyCount: number;
+  familyScores: FamilyScore[];
   weight: number;
 }
 
@@ -110,6 +141,7 @@ export interface ActorResult {
   coverage: ActorCoverage;
   answeredEligibleCount: number;
   commonCount: number;
+  commonFamilyCount: number;
 }
 
 export type ComparisonReasonCode =
@@ -119,6 +151,7 @@ export type ComparisonReasonCode =
   | 'no-answers'
   | 'no-common-evidence'
   | 'insufficient-questions'
+  | 'insufficient-families'
   | 'insufficient-themes';
 
 export interface ComparisonReport {
@@ -131,17 +164,21 @@ export interface ComparisonReport {
   skippedCount: number;
   /** Shared eligible items, whether or not the respondent has answered them. */
   commonAvailableQuestionIds: string[];
+  commonAvailableFamilyIds: string[];
   /** The exact same answered item set used for every selected actor. */
   commonQuestionIds: string[];
+  commonFamilyIds: string[];
   representedTopicIds: string[];
   results: ActorResult[];
   minimumQuestions: number;
+  minimumFamilies: number;
   minimumTopics: number;
 }
 
 export interface Session {
-  schemaVersion: 1;
+  schemaVersion: 2;
   corpusVersion: string;
+  questionnaireSize: QuestionnaireSize;
   answers: Answers;
   selectedActorIds: string[];
   priorityTopicIds: string[];

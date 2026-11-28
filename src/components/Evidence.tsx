@@ -17,6 +17,7 @@ export function formatEvidenceDate(value: string | null): string {
 
 export function positionLabel(position: Position | undefined): string {
   if (!position) return 'Non documenté';
+  if (position.mappingKind === 'interpretive') return 'Rapprochement à confirmer';
   if (position.status === 'conditional') return 'Sous conditions';
   if (position.status === 'unclear') return 'À clarifier';
   if (position.value === 1) return 'En faveur';
@@ -81,10 +82,13 @@ export function Evidence({ corpus, actorId, questionId }: { corpus: Corpus; acto
       </div>
       <p className="evidence-summary">{position.summary}</p>
       {position.note && <p className="evidence-note">{position.note}</p>}
+      {position.rationale && <p className="evidence-mapping"><strong>Pourquoi ce rattachement ?</strong>{position.rationale}</p>}
       <p className={`evidence-calculation ${eligible ? 'evidence-calculation-included' : ''}`}>
         {eligible ? <CheckCircle2 size={17} aria-hidden="true" /> : <Info size={17} aria-hidden="true" />}
         <span>{eligible
           ? 'Utilisée dans le calcul si cette question est commune à tous les acteurs comparés.'
+          : position.mappingKind === 'interpretive'
+            ? 'Hors calcul : le texte éclaire cette question, sans établir à lui seul la position sur le principe ou l’arbitrage formulé.'
           : position.reviewStatus === 'historical'
             ? 'Hors calcul : cette notice historique doit être réexaminée pour la comparaison actuelle.'
             : position.status === 'conditional'

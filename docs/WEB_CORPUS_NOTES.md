@@ -1,5 +1,8 @@
 # Notes du corpus web exploratoire
 
+> **First website release (v0.2), retained as history.** The current v0.3 corpus is recorded in [OPINION_EVIDENCE.md](OPINION_EVIDENCE.md); see [HANDOFF_STATUS.md](HANDOFF_STATUS.md) for the release in use.
+
+
 Version : `0.2.0-preview`  
 Dernière vérification ciblée : **28 novembre 2026**  
 Fichier consommé par le site : `src/data/corpus.json`

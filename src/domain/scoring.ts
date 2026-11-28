@@ -9,8 +9,11 @@ import type {
   ItemComparison,
   Position,
 } from './types';
+import { getQuestionFamilyId } from './questionnaire';
 
-export const MIN_COMMON_QUESTIONS = 8;
+export const MIN_COMMON_FAMILIES = 8;
+/** Retained for old consumers; eight distinct families imply at least eight items. */
+export const MIN_COMMON_QUESTIONS = MIN_COMMON_FAMILIES;
 export const MIN_COMMON_TOPICS = 3;
 export const MAX_SELECTED_ACTORS = 4;
 export const MAX_PRIORITY_TOPICS = 3;
@@ -46,6 +49,7 @@ export function isEligiblePosition(corpus: Corpus, position: Position | undefine
     !position ||
     position.status !== 'supported' ||
     position.reviewStatus !== 'assistant-reviewed' ||
+    (position.mappingKind !== undefined && position.mappingKind !== 'direct') ||
     (position.value !== -1 && position.value !== 1) ||
     !position.summary.trim() ||
     !position.locator.trim() ||
@@ -55,6 +59,10 @@ export function isEligiblePosition(corpus: Corpus, position: Position | undefine
 
   const question = corpus.questions.find((item) => item.id === position.questionId);
   if (!question || !corpus.topics.some((topic) => topic.id === question.topicId)) return false;
+  if (question.familyId && corpus.families) {
+    const families = corpus.families.filter((family) => family.id === question.familyId);
+    if (families.length !== 1 || families[0].topicId !== question.topicId) return false;
+  }
   if (getQuestionPosition(corpus, position.actorId, position.questionId) !== position) return false;
 
   return position.sourceIds.every((id) => {
@@ -97,27 +105,31 @@ export function getActorCoverage(corpus: Corpus, actorId: string): ActorCoverage
       corpus.positions.some((position) => position.actorId === actorId && position.questionId === question.id && position.reviewStatus === 'historical'),
     ).length,
     eligibleTopicCount: topics.filter((topic) => topic.eligibleCount > 0).length,
+    eligibleFamilyCount: new Set(corpus.questions.filter((question) => eligible.has(question.id)).map(getQuestionFamilyId)).size,
+    documentedFamilyCount: new Set(corpus.questions.filter((question) => documented.has(question.id)).map(getQuestionFamilyId)).size,
     eligibleQuestionIds,
     documentedQuestionIds,
     topics,
   };
 }
 
-function reasonFor(code: ComparisonReasonCode, count: number, themes: number): string {
+function reasonFor(code: ComparisonReasonCode, count: number, families: number, themes: number): string {
   switch (code) {
     case 'selection': return 'Choisissez de 2 à 4 acteurs pour comparer leurs positions sur les mêmes questions.';
     case 'unknown-actor': return 'Un acteur sélectionné ne figure pas dans cette version des sources.';
     case 'no-answers': return 'Répondez à quelques propositions pour explorer vos points d’accord et de désaccord.';
     case 'no-common-evidence': return 'Aucune de vos réponses ne dispose encore d’une position comparable pour tous les acteurs sélectionnés.';
-    case 'insufficient-questions': return `${count} question${count > 1 ? 's' : ''} commune${count > 1 ? 's' : ''} documentée${count > 1 ? 's' : ''} : il en faut au moins ${MIN_COMMON_QUESTIONS} dans ${MIN_COMMON_TOPICS} thèmes pour afficher un indice global.`;
-    case 'insufficient-themes': return `Les ${count} questions communes couvrent ${themes} thème${themes > 1 ? 's' : ''}. Il en faut au moins ${MIN_COMMON_TOPICS} pour afficher un indice global.`;
-    case 'ready': return `Comparaison sur ${count} questions communes, réparties dans ${themes} thèmes.`;
+    case 'insufficient-questions':
+    case 'insufficient-families': return `${count} question${count > 1 ? 's' : ''} commune${count > 1 ? 's' : ''} documentée${count > 1 ? 's' : ''}, couvrant ${families} enjeu${families > 1 ? 'x' : ''} distinct${families > 1 ? 's' : ''} : il faut au moins ${MIN_COMMON_FAMILIES} enjeux dans ${MIN_COMMON_TOPICS} thèmes pour afficher un indice global.`;
+    case 'insufficient-themes': return `Les ${families} enjeux communs couvrent ${themes} thème${themes > 1 ? 's' : ''}. Il faut au moins ${MIN_COMMON_TOPICS} thèmes pour afficher un indice global.`;
+    case 'ready': return `Comparaison sur ${count} questions communes, couvrant ${families} enjeux dans ${themes} thèmes.`;
   }
 }
 
 /**
- * Scores use one shared, answered, eligible intersection. Theme means receive
- * equal weight, doubled for up to three explicit respondent priorities.
+ * Scores use one shared, answered, directly documented intersection. Items are
+ * averaged within issue families, then families within themes. Theme means
+ * receive equal weight, doubled for up to three explicit respondent priorities.
  */
 export function calculateComparison(
   corpus: Corpus,
@@ -140,6 +152,7 @@ export function calculateComparison(
   ) : [];
   const common = commonAvailable.filter((question) => Object.hasOwn(answers, question.id) && isAnswerValue(answers[question.id]));
   const commonQuestionIds = common.map((question) => question.id);
+  const commonFamilyIds = [...new Set(common.map(getQuestionFamilyId))];
   const representedTopicIds = corpus.topics.filter((topic) => common.some((question) => question.topicId === topic.id)).map((topic) => topic.id);
 
   let reasonCode: ComparisonReasonCode = 'ready';
@@ -147,7 +160,7 @@ export function calculateComparison(
   else if (!validSelection) reasonCode = 'selection';
   else if (answeredCount === 0) reasonCode = 'no-answers';
   else if (!common.length) reasonCode = 'no-common-evidence';
-  else if (common.length < MIN_COMMON_QUESTIONS) reasonCode = 'insufficient-questions';
+  else if (commonFamilyIds.length < MIN_COMMON_FAMILIES) reasonCode = 'insufficient-families';
   else if (representedTopicIds.length < MIN_COMMON_TOPICS) reasonCode = 'insufficient-themes';
   const eligible = reasonCode === 'ready';
 
@@ -160,6 +173,7 @@ export function calculateComparison(
       return {
         questionId: question.id,
         topicId: question.topicId,
+        familyId: getQuestionFamilyId(question),
         userAnswer,
         position,
         agreement: 100 * (1 - Math.abs(userAnswer - position.value!) / 2),
@@ -168,10 +182,22 @@ export function calculateComparison(
     });
     const themeScores = representedTopicIds.map((topicId) => {
       const themeItems = items.filter((item) => item.topicId === topicId);
+      const familyIds = [...new Set(themeItems.map((item) => item.familyId))];
+      const familyScores = familyIds.map((familyId) => {
+        const familyItems = themeItems.filter((item) => item.familyId === familyId);
+        return {
+          familyId,
+          score: familyItems.reduce((sum, item) => sum + item.agreement, 0) / familyItems.length,
+          count: familyItems.length,
+          questionIds: familyItems.map((item) => item.questionId),
+        };
+      });
       return {
         topicId,
-        score: themeItems.reduce((sum, item) => sum + item.agreement, 0) / themeItems.length,
+        score: familyScores.reduce((sum, family) => sum + family.score, 0) / familyScores.length,
         count: themeItems.length,
+        familyCount: familyIds.length,
+        familyScores,
         weight: priorities.includes(topicId) ? 2 : 1,
       };
     });
@@ -184,22 +210,26 @@ export function calculateComparison(
       coverage,
       answeredEligibleCount: coverage.eligibleQuestionIds.filter((id) => Object.hasOwn(answers, id) && isAnswerValue(answers[id])).length,
       commonCount: common.length,
+      commonFamilyCount: commonFamilyIds.length,
     };
   });
 
   return {
     eligible,
-    reason: reasonFor(reasonCode, common.length, representedTopicIds.length),
+    reason: reasonFor(reasonCode, common.length, commonFamilyIds.length, representedTopicIds.length),
     reasonCode,
     selectedActorIds: selected,
     priorityTopicIds: priorities,
     answeredCount,
     skippedCount,
     commonAvailableQuestionIds: commonAvailable.map((question) => question.id),
+    commonAvailableFamilyIds: [...new Set(commonAvailable.map(getQuestionFamilyId))],
     commonQuestionIds,
+    commonFamilyIds,
     representedTopicIds,
     results,
     minimumQuestions: MIN_COMMON_QUESTIONS,
+    minimumFamilies: MIN_COMMON_FAMILIES,
     minimumTopics: MIN_COMMON_TOPICS,
   };
 }

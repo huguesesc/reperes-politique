@@ -1,5 +1,8 @@
 # Website verification — 28 November 2026
 
+> **First website release (v0.2), retained as history.** The current v0.3 verification is recorded in [OPINION_VERIFICATION.md](OPINION_VERIFICATION.md); see [HANDOFF_STATUS.md](HANDOFF_STATUS.md) for the release in use.
+
+
 This records checks of the new original website. It does not reuse test claims from the archived prototype.
 
 ## Automated checks

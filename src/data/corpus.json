@@ -1,8 +1,8 @@
 {
-  "version": "0.2.0-preview",
+  "version": "0.3.0-preview",
   "checkedAt": "2026-11-28",
   "researchCutoff": "2026-11-28",
-  "reviewStatus": "Corpus exploratoire relu par un assistant, sans validation humaine indépendante. Les notices historiques, conditionnelles ou ambiguës sont exclues du calcul.",
+  "reviewStatus": "Corpus exploratoire relu par un assistant, sans validation humaine indépendante. Les notices historiques, conditionnelles, ambiguës et les rapprochements interprétatifs sont exclus du calcul.",
   "topics": [
     {
       "id": "economy",
@@ -38,188 +38,6 @@
       "shortTitle": "International",
       "description": "Investissements européens, alliances, aide et commerce.",
       "color": "#567792"
-    }
-  ],
-  "questions": [
-    {
-      "id": "E01",
-      "topicId": "economy",
-      "title": "Patrimoine et fiscalité",
-      "statement": "Faut-il rétablir un impôt sur la fortune incluant le patrimoine financier ?",
-      "context": "La proposition porte sur un impôt sur le patrimoine des ménages fortunés incluant les actifs financiers. Les seuils et taux demanderaient des questions supplémentaires.",
-      "tradeoff": "Le débat porte sur la redistribution du patrimoine, les recettes publiques et les effets sur l’investissement et la mobilité des capitaux.",
-      "sourceHint": "Soutien explicite à un impôt sur la fortune financière ou globale. Une taxe uniquement immobilière ne suffit pas. Ne pas déduire un refus d'un simple objectif de baisse des impôts."
-    },
-    {
-      "id": "E02",
-      "topicId": "economy",
-      "title": "Salaire minimum",
-      "statement": "Faut-il augmenter le SMIC au-delà de son indexation automatique ?",
-      "context": "Il s'agit d'une hausse décidée par les pouvoirs publics en plus de l'évolution automatique, sans fixer ici un montant.",
-      "tradeoff": "Une hausse vise le pouvoir d’achat des bas salaires ; son ampleur, son calendrier et son coût pour les employeurs restent à arbitrer.",
-      "sourceHint": "Une hausse discrétionnaire explicite est nécessaire. Une simple revalorisation automatique ou une hausse du salaire net par baisse de cotisations ne suffit pas."
-    },
-    {
-      "id": "E03",
-      "topicId": "economy",
-      "title": "Âge de la retraite",
-      "statement": "Faut-il fixer l'âge légal de départ à la retraite à 60 ans ?",
-      "context": "La proposition concerne l'âge minimum légal général. Les durées de cotisation, le montant des pensions et les départs anticipés sont des choix distincts.",
-      "tradeoff": "Un départ plus tôt accroît le temps passé à la retraite. Son financement dépend notamment des cotisations, de l’emploi et du niveau des pensions.",
-      "sourceHint": "60 ans pour la règle générale. Un départ à 60 ans réservé aux carrières longues ou à la pénibilité est conditionnel. Une règle générale explicitement supérieure est opposée à cette proposition."
-    },
-    {
-      "id": "E04",
-      "topicId": "economy",
-      "title": "Aides aux entreprises",
-      "statement": "Faut-il conditionner les aides publiques aux entreprises à des objectifs environnementaux ?",
-      "context": "Cela signifie subordonner une aide à des engagements environnementaux contrôlables. La proposition ne fixe pas le niveau global des aides.",
-      "tradeoff": "La conditionnalité permet d’orienter les financements publics ; elle exige des critères contrôlables et une capacité à suivre les engagements.",
-      "sourceHint": "Conditionnalité environnementale explicite des aides. Un simple encouragement à l'innovation ou un financement vert ciblé ne suffit pas."
-    },
-    {
-      "id": "I01",
-      "topicId": "democracy",
-      "title": "Représentation au Parlement",
-      "statement": "Faut-il introduire au moins une part de proportionnelle aux élections législatives ?",
-      "context": "Une part des sièges serait attribuée en fonction des voix recueillies par les listes. Cette question couvre aussi une proportionnelle intégrale, sans trancher la formule.",
-      "tradeoff": "La proportionnelle cherche à mieux représenter les votes. Le seuil, la taille des circonscriptions et la formation de majorités comptent aussi.",
-      "sourceHint": "Une proportionnelle partielle ou intégrale explicitement soutenue suffit. Ne pas inférer un seuil, une prime majoritaire ou un mode de découpage."
-    },
-    {
-      "id": "I02",
-      "topicId": "democracy",
-      "title": "Changement de République",
-      "statement": "Faut-il remplacer les institutions de la Ve République par une VIe République ?",
-      "context": "La question concerne un changement de cadre constitutionnel revendiqué comme une VIe République. Des réformes ponctuelles ne sont pas équivalentes.",
-      "tradeoff": "Changer de République engage la répartition des pouvoirs. Deux projets de VIe République peuvent proposer des institutions très différentes.",
-      "sourceHint": "Engagement explicite pour une VIe République. Une 'nouvelle République' ou une réforme de la Constitution sans contenu clair reste non codée."
-    },
-    {
-      "id": "I03",
-      "topicId": "democracy",
-      "title": "Initiative citoyenne",
-      "statement": "Faut-il créer un référendum d'initiative citoyenne au niveau national ?",
-      "context": "Des citoyens pourraient déclencher un référendum sous des conditions définies par la loi. Les seuils et domaines autorisés restent à préciser séparément.",
-      "tradeoff": "L’initiative citoyenne élargit l’accès au référendum. Les seuils de signatures, les sujets recevables et le contrôle constitutionnel restent à préciser.",
-      "sourceHint": "Initiative populaire nationale explicite. Un référendum décidé seulement par l'exécutif ou par des parlementaires ne suffit pas."
-    },
-    {
-      "id": "I04",
-      "topicId": "democracy",
-      "title": "Pouvoirs locaux",
-      "statement": "Faut-il transférer davantage de compétences aux collectivités territoriales ?",
-      "context": "Il s'agit de confier davantage de décisions aux communes, départements ou régions. Les modalités et le financement peuvent varier selon les propositions.",
-      "tradeoff": "Donner davantage de compétences locales ouvre des choix plus proches des territoires, avec la question des moyens et de l’égalité entre habitants.",
-      "sourceHint": "Transfert de compétences ou décentralisation explicitement proposé. Déconcentration des services de l'État seule ne suffit pas."
-    },
-    {
-      "id": "C01",
-      "topicId": "ecology",
-      "title": "Électricité nucléaire",
-      "statement": "Faut-il construire de nouveaux réacteurs nucléaires en France ?",
-      "context": "La question porte sur de nouveaux réacteurs. Elle est distincte de la prolongation des installations existantes et du niveau d'ambition climatique.",
-      "tradeoff": "La construction engage des investissements de long terme. Le calendrier, les coûts, les déchets et la place des autres énergies entrent dans le choix.",
-      "sourceHint": "Construction de réacteurs neufs explicitement soutenue ou rejetée. La prolongation du parc seule ne permet pas de coder une position."
-    },
-    {
-      "id": "C02",
-      "topicId": "ecology",
-      "title": "Pesticides",
-      "statement": "Faut-il interdire le glyphosate ?",
-      "context": "La proposition porte sur cette substance précise. Les délais, exceptions et aides à la transition doivent être conservés dans les positions des partis.",
-      "tradeoff": "Une interdiction vise à réduire l’exposition à ce produit. Les alternatives, l’accompagnement des exploitations et le délai d’application comptent.",
-      "sourceHint": "Une interdiction de cette substance ou de tous les herbicides concernés doit être explicite. Une réduction générale des pesticides ne suffit pas."
-    },
-    {
-      "id": "C03",
-      "topicId": "ecology",
-      "title": "Véhicules neufs",
-      "statement": "Faut-il mettre fin aux ventes de voitures neuves à essence et diesel à partir de 2035 ?",
-      "context": "La proposition concerne les voitures neuves, pas l'usage ou la revente des véhicules déjà en circulation. Le traitement des carburants de synthèse peut nécessiter une précision.",
-      "tradeoff": "Cette échéance oriente l’industrie et les achats vers d’autres motorisations ; elle pose aussi la question du prix et des infrastructures de recharge.",
-      "sourceHint": "Objectif 2035 explicitement soutenu ou contesté. Conserver les exceptions et ne pas confondre l'achat neuf et l'interdiction de circuler."
-    },
-    {
-      "id": "C04",
-      "topicId": "ecology",
-      "title": "Planification écologique",
-      "statement": "Faut-il instaurer une planification écologique nationale ?",
-      "context": "L'État fixerait des objectifs et organiserait les investissements de la transition dans plusieurs secteurs. Cette question ne tranche pas la propriété des entreprises.",
-      "tradeoff": "La planification coordonne des objectifs de long terme. Son caractère contraignant et la répartition des décisions entre État et territoires peuvent varier.",
-      "sourceHint": "Planification écologique nationale explicitement proposée. Un objectif sectoriel isolé ou une simple stratégie environnementale ne suffit pas."
-    },
-    {
-      "id": "S01",
-      "topicId": "society",
-      "title": "Travail et titre de séjour",
-      "statement": "Faut-il régulariser les travailleurs sans titre de séjour dans les métiers en tension ?",
-      "context": "La proposition vise l'accès à un titre de séjour pour des personnes déjà employées dans des secteurs qui peinent à recruter. Les critères individuels doivent être précisés.",
-      "tradeoff": "La mesure porte sur le séjour de personnes déjà au travail. Les critères, les preuves à fournir et la protection face aux employeurs restent à définir.",
-      "sourceHint": "Accès explicite à une régularisation pour ces travailleurs. Conserver les conditions. Une simple immigration de travail future ne répond pas à la question."
-    },
-    {
-      "id": "S02",
-      "topicId": "society",
-      "title": "Accès aux prestations",
-      "statement": "Faut-il réserver certaines prestations sociales aux seuls citoyens français ?",
-      "context": "Il s'agit d'une condition de nationalité française. Une condition de durée de résidence ou de cotisation est différente.",
-      "tradeoff": "Cette distinction ferait dépendre certains droits de la nationalité. Elle soulève le choix entre appartenance nationale, résidence et contribution.",
-      "sourceHint": "Exclusivité liée à la nationalité explicitement soutenue ou rejetée. Une durée de résidence ou une contribution préalable ne permet pas de coder un soutien."
-    },
-    {
-      "id": "S03",
-      "topicId": "society",
-      "title": "Fin de vie",
-      "statement": "Faut-il autoriser une aide active à mourir sous conditions ?",
-      "context": "La proposition porte sur une aide visant à provoquer le décès à la demande de la personne. Elle se distingue de l'arrêt des traitements et des soins palliatifs.",
-      "tradeoff": "Le débat articule autonomie personnelle, protection des personnes vulnérables, rôle des soignants et accès aux soins palliatifs.",
-      "sourceHint": "Position collective explicite sur aide active à mourir, euthanasie ou suicide assisté. Une liberté de vote ou des positions individuelles divergentes restent non scorables."
-    },
-    {
-      "id": "S04",
-      "topicId": "society",
-      "title": "Service militaire",
-      "statement": "Faut-il rétablir un service militaire obligatoire ?",
-      "context": "Il s'agit d'un service militaire imposé. Un service civique, un engagement volontaire ou un programme comportant seulement une formation militaire n'est pas automatiquement équivalent.",
-      "tradeoff": "Une obligation militaire mobiliserait une classe d’âge et des moyens de formation. Elle se distingue d’un service civil et d’un engagement volontaire.",
-      "sourceHint": "Service militaire obligatoire explicitement proposé ou rejeté. Service civique, SNU ou conscription écologique avec composante militaire : préserver les conditions, ne pas assimiler."
-    },
-    {
-      "id": "F01",
-      "topicId": "international",
-      "title": "Investissements européens",
-      "statement": "Faut-il financer des investissements européens par un emprunt commun de l'Union européenne ?",
-      "context": "L'Union européenne emprunterait collectivement pour financer des investissements. Les domaines, montants et modalités de remboursement peuvent faire l'objet de questions distinctes.",
-      "tradeoff": "Un emprunt commun permet de financer des projets à l’échelle européenne. Il implique de décider ensemble des priorités, garanties et remboursements.",
-      "sourceHint": "Emprunt commun européen explicite. Une hausse du budget européen ou une 'Europe forte' ne suffit pas."
-    },
-    {
-      "id": "F02",
-      "topicId": "international",
-      "title": "Alliance militaire",
-      "statement": "Faut-il sortir la France du commandement militaire intégré de l'OTAN ?",
-      "context": "La participation au commandement intégré est distincte de l'appartenance à l'alliance. La sortie de l'OTAN implique aussi cette sortie, mais les deux objectifs ne sont pas identiques.",
-      "tradeoff": "Le retrait concerne la chaîne de commandement militaire. Il est distinct d’une sortie de l’alliance et pose la question des coopérations de défense.",
-      "sourceHint": "Sortie explicite du commandement intégré ou de l'alliance. Une défense européenne autonome ne suffit pas à conclure à une sortie."
-    },
-    {
-      "id": "F03",
-      "topicId": "international",
-      "title": "Aide au développement",
-      "statement": "Faut-il consacrer 0,7 % du revenu national brut à l’aide publique au développement ?",
-      "context": "La proposition fixe un objectif de financement rapporté au revenu national. Elle ne choisit pas ici les pays bénéficiaires ni la répartition entre dons et prêts.",
-      "tradeoff": "Un objectif chiffré donne une trajectoire à la solidarité internationale. Il faut aussi décider de son calendrier, de son financement et des résultats attendus.",
-      "sourceHint": "Retenir un engagement explicite au seuil de 0,7 %. Une hausse ou une baisse budgétaire sans position sur ce seuil ne suffit pas. Le PNB dans un document est signalé comme tel."
-    },
-    {
-      "id": "F04",
-      "topicId": "international",
-      "title": "Commerce international",
-      "statement": "Faut-il s'opposer à l'accord de libre-échange entre l'Union européenne et le Mercosur ?",
-      "context": "La question vise cet accord commercial. Une opposition à sa version actuelle assortie de conditions pour un autre texte doit rester visible.",
-      "tradeoff": "Le choix engage l’ouverture commerciale, les débouchés exportateurs et les conditions de concurrence, notamment agricoles et environnementales.",
-      "sourceHint": "Opposition explicite à cet accord. Un souhait de garanties ou une opposition conditionnelle doit être conservé comme tel et reste non scorable tant que la condition n'est pas définie."
     }
   ],
   "actors": [
@@ -439,7 +257,7 @@
       "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2/",
       "publisher": "La France insoumise / campagne Mélenchon 2027",
       "documentDate": null,
-      "checkedAt": "2026-11-13",
+      "checkedAt": "2026-11-28",
       "kind": "programme",
       "note": "Édition et compléments de L’Avenir en commun liés à 2027. Date de publication propre à cette page non établie ; attribution collective documentée séparément."
     },
@@ -852,6 +670,46 @@
       "checkedAt": "2026-11-13",
       "kind": "policy",
       "note": "Ancienne référence à la page d’accueil, qui peut désormais présenter un autre millésime budgétaire. Ce lien dynamique ne valide aucune position actuelle."
+    },
+    {
+      "id": "rn-immigration-position",
+      "title": "Position partisane sur la politique migratoire",
+      "url": "https://rassemblementnational.fr/petition/stop-au-chaos-migratoire",
+      "publisher": "Rassemblement national",
+      "documentDate": null,
+      "checkedAt": "2026-11-28",
+      "kind": "policy",
+      "note": "Texte politique national actuellement publié sur une page de pétition ; date originale non établie. Lecture du texte uniquement, sans participation. Distinction conservée entre condition de travail et priorité de nationalité."
+    },
+    {
+      "id": "modem-priorities-democracy",
+      "title": "Priorités nationales : démocratie",
+      "url": "https://www.mouvementdemocrate.fr/renover-notre-democratie-7927",
+      "publisher": "Mouvement démocrate",
+      "documentDate": null,
+      "checkedAt": "2026-11-28",
+      "kind": "policy",
+      "note": "Page collective « Nos priorités » actuellement publiée ; date propre non établie. Le livret de contributions proposé au téléchargement reste un document distinct."
+    },
+    {
+      "id": "modem-priorities-europe",
+      "title": "Priorités nationales : Union européenne",
+      "url": "https://www.mouvementdemocrate.fr/renforcer-lunion-europeenne-7923",
+      "publisher": "Mouvement démocrate",
+      "documentDate": null,
+      "checkedAt": "2026-11-28",
+      "kind": "policy",
+      "note": "Page collective « Nos priorités » actuellement publiée ; date propre non établie."
+    },
+    {
+      "id": "re-values-charter",
+      "title": "Corpus des valeurs du parti Renaissance",
+      "url": "https://utilisateur.parti-renaissance.fr/assets/corpus-des-valeurs-parti-renaissance.pdf?mime_type=application/pdf",
+      "publisher": "Renaissance",
+      "documentDate": "2022-08-27",
+      "checkedAt": "2026-11-28",
+      "kind": "policy",
+      "note": "Charte fondatrice datée dans le PDF, toujours reprise par le site officiel au 28 novembre 2026. Principes partisans ; distincts d’un programme présidentiel final."
     }
   ],
   "positions": [
@@ -1792,15 +1650,17 @@
     {
       "actorId": "modem",
       "questionId": "I01",
-      "value": null,
-      "status": "unclear",
+      "value": 1,
+      "status": "supported",
       "sourceIds": [
-        "modem-congres-2024"
+        "modem-priorities-democracy"
       ],
-      "summary": "Défend une proportionnelle départementale ou un système mixte.",
-      "locator": "Page imprimée 39 ; PDF 21",
-      "reviewStatus": "historical",
-      "note": "Les modalités restent ouvertes ; les deux variantes comprennent une part proportionnelle. Livret de contributions au congrès : adoption collective de cette proposition à confirmer avant inclusion au calcul. Attribution collective ou portée non suffisante pour un score de parti."
+      "summary": "La page nationale des priorités défend explicitement la proportionnelle aux législatives.",
+      "locator": "Introduction et premier point des priorités.",
+      "reviewStatus": "assistant-reviewed",
+      "note": "Remplace la qualification historique liée au seul livret de contributions. Réexamen documenté dans OPINION_EVIDENCE.md ; aucune modalité précise n’est imposée par cette question.",
+      "mappingKind": "direct",
+      "rationale": "La position est désormais portée par une page collective du parti."
     },
     {
       "actorId": "modem",
@@ -2231,6 +2091,710 @@
       "summary": "Demande l’abandon immédiat de l’accord.",
       "locator": "Liste des demandes, premier point",
       "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "actorId": "lfi",
+      "questionId": "E_WEALTH_30",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "lfi-2027-economy2",
+        "lfi-2026-endorsement"
+      ],
+      "summary": "La fiscalité doit corriger la concentration des richesses.",
+      "locator": "Introduction fiscale ; progressivité et plafonnement des héritages.",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Objectif redistributif explicite, au-delà du seul choix d’un impôt."
+    },
+    {
+      "actorId": "lfi",
+      "questionId": "D_POWER_30",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "lfi-2027-institutions1",
+        "lfi-2026-endorsement"
+      ],
+      "summary": "Le gouvernement doit rendre davantage de comptes au Parlement.",
+      "locator": "Section sur le régime parlementaire ; mesures après la proportionnelle.",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "La responsabilité gouvernementale répond directement au principe demandé."
+    },
+    {
+      "actorId": "lfi",
+      "questionId": "D_PARTICIPATION_30",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "lfi-2027-institutions1",
+        "lfi-2026-endorsement"
+      ],
+      "summary": "L’intervention citoyenne doit continuer entre les élections.",
+      "locator": "Première section : souveraineté populaire permanente, introduction.",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "La justification précède les dispositifs ; pas de déduction du seul RIC."
+    },
+    {
+      "actorId": "lfi",
+      "questionId": "C_PLAN_30",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "lfi-2027-ecology1",
+        "lfi-2026-endorsement"
+      ],
+      "summary": "La puissance publique doit coordonner la bifurcation écologique.",
+      "locator": "Première section : introduction et lois-cadres nationales et locales.",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Le texte expose explicitement une méthode nationale de gouvernement."
+    },
+    {
+      "actorId": "lfi",
+      "questionId": "S_DUTIES_30",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "lfi-2027-future2",
+        "lfi-2026-endorsement"
+      ],
+      "summary": "Un service citoyen obligatoire doit contribuer au secours collectif.",
+      "locator": "Dernière section : conscription écologique, introduction et mesures.",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "L’obligation civique est explicite ; elle ne signifie pas service exclusivement militaire."
+    },
+    {
+      "actorId": "lfi",
+      "questionId": "F_ALLIANCES_30",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "lfi-2027-world2",
+        "lfi-2026-endorsement"
+      ],
+      "summary": "La défense doit disposer de capacités autonomes, hors intégration atlantique.",
+      "locator": "Sections sur l’indépendance et la défense souveraine, introductions.",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "La priorité à l’autonomie est explicitée, au-delà du retrait de l’OTAN."
+    },
+    {
+      "actorId": "ps",
+      "questionId": "E_WEALTH_30",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "ps-project-societe",
+        "ps-2026-adoption"
+      ],
+      "summary": "La fiscalité doit combattre la concentration patrimoniale.",
+      "locator": "Justice fiscale : introduction, objectifs sur patrimoine et héritage.",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "L’objectif de redistribution patrimoniale est explicite."
+    },
+    {
+      "actorId": "ps",
+      "questionId": "D_POWER_30",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "ps-project-societe",
+        "ps-2026-adoption"
+      ],
+      "summary": "Le Parlement doit peser davantage face à l’exécutif.",
+      "locator": "Révolution démocratique : introduction et déprésidentialisation.",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Le rééquilibrage demandé est formulé comme principe institutionnel."
+    },
+    {
+      "actorId": "ps",
+      "questionId": "D_PARTICIPATION_30",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "ps-project-societe",
+        "ps-2026-adoption"
+      ],
+      "summary": "La démocratie doit se poursuivre entre les scrutins.",
+      "locator": "Révolution démocratique : introduction sur la démocratie continue.",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Participation directe et délibérative sont explicitement complémentaires des élections."
+    },
+    {
+      "actorId": "ps",
+      "questionId": "C_PLAN_30",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "ps-project-nature",
+        "ps-2026-adoption"
+      ],
+      "summary": "Une stratégie nationale doit organiser la bifurcation écologique.",
+      "locator": "Chapitre 15, planification : introduction et trajectoires territoriales.",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Le texte relie direction nationale et réalisation décentralisée."
+    },
+    {
+      "actorId": "ps",
+      "questionId": "F_EU_30",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "ps-project-libres",
+        "ps-2026-adoption"
+      ],
+      "summary": "L’intégration européenne doit permettre davantage d’action commune.",
+      "locator": "Chapitre européen : introduction et réforme des règles de décision.",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "L’efficacité collective justifie explicitement une intégration plus poussée."
+    },
+    {
+      "actorId": "ps",
+      "questionId": "F_DIPLOMACY_30",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "ps-project-libres",
+        "ps-2026-adoption"
+      ],
+      "summary": "Le respect des droits humains doit conditionner les accords commerciaux.",
+      "locator": "Défendre le modèle européen : juste échange, conditions des accords.",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "La suspension commerciale pour violation grave donne explicitement priorité aux droits."
+    },
+    {
+      "actorId": "eelv",
+      "questionId": "D_POWER_30",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "eelv-project-2026"
+      ],
+      "summary": "Renforcer le contrôle parlementaire du gouvernement.",
+      "locator": "PDF p. 160, mesures 48-7/8.",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Investiture et contrôle répondent directement au principe."
+    },
+    {
+      "actorId": "eelv",
+      "questionId": "D_PARTICIPATION_30",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "eelv-project-2026"
+      ],
+      "summary": "La participation citoyenne dépasse les scrutins.",
+      "locator": "PDF p. 161–162, 48-10 et chapitre 49.",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Les votes périodiques sont explicitement jugés insuffisants."
+    },
+    {
+      "actorId": "eelv",
+      "questionId": "C_CONSUMPTION_30",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "eelv-project-2026"
+      ],
+      "summary": "Les limites matérielles priment sur l’accumulation marchande.",
+      "locator": "PDF p. 6, 8–9, avant-propos.",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Le texte écarte la priorité au PIB."
+    },
+    {
+      "actorId": "eelv",
+      "questionId": "F_EU_30",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "eelv-project-2026"
+      ],
+      "summary": "Partager davantage de compétences européennes.",
+      "locator": "PDF p. 190, mesure 60-1.",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Extension des compétences et décisions majoritaires explicites."
+    },
+    {
+      "actorId": "pp",
+      "questionId": "D_POWER_30",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "pp-acte1"
+      ],
+      "summary": "Le Parlement doit mieux contrôler l’action gouvernementale.",
+      "locator": "PDF p. 46, chantier 20, introduction et mesures.",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "L’investiture parlementaire et le contrôle renforcé répondent au principe."
+    },
+    {
+      "actorId": "pp",
+      "questionId": "D_PARTICIPATION_30",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "pp-acte1"
+      ],
+      "summary": "L’intervention citoyenne doit se poursuivre entre les élections.",
+      "locator": "PDF p. 47, chantier 21, introduction.",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Le texte affirme expressément une démocratie continue."
+    },
+    {
+      "actorId": "pp",
+      "questionId": "F_EU_30",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "pp-acte1"
+      ],
+      "summary": "L’efficacité exige davantage de politiques européennes communes.",
+      "locator": "PDF p. 12, chantier 3, introduction et mesures.",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Le projet fédéral est explicitement justifié par la capacité d’action."
+    },
+    {
+      "actorId": "udi",
+      "questionId": "D_LOCAL_30",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "udi-federalisme-2025"
+      ],
+      "summary": "La subsidiarité doit rapprocher les décisions des citoyens.",
+      "locator": "Premier paragraphe et passage sur les responsabilités régaliennes.",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Le parti revendique explicitement la priorité de l’échelon pertinent le plus proche."
+    },
+    {
+      "actorId": "rn",
+      "questionId": "D_PARTICIPATION_30",
+      "value": null,
+      "status": "conditional",
+      "sourceIds": [
+        "rn-immigration-position"
+      ],
+      "summary": "Les citoyens doivent décider directement de la politique migratoire.",
+      "locator": "Présentation, demande de référendum et conclusion.",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "interpretive",
+      "rationale": "La demande d’un référendum migratoire ne prouve pas un pouvoir citoyen national continu."
+    },
+    {
+      "actorId": "rn",
+      "questionId": "S_RIGHTS_30",
+      "value": -1,
+      "status": "supported",
+      "sourceIds": [
+        "rn-immigration-position"
+      ],
+      "summary": "La nationalité doit donner priorité pour certaines aides et le logement.",
+      "locator": "Liste des mesures : accès aux aides et priorité nationale.",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "La hiérarchie proposée contredit la priorité générale donnée à la résidence."
+    },
+    {
+      "actorId": "modem",
+      "questionId": "C_PLAN_30",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "modem-bayrou-congres-2024"
+      ],
+      "summary": "La planification écologique doit organiser l’action sur le temps long.",
+      "locator": "Discours du congrès : paragraphes précédant le chapitre démocratie.",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Le président présente explicitement le Plan comme méthode d’action nationale."
+    },
+    {
+      "actorId": "horizons",
+      "questionId": "D_POWER_30",
+      "value": null,
+      "status": "conditional",
+      "sourceIds": [
+        "horizons-manifeste"
+      ],
+      "summary": "Le manifeste défend un exécutif capable de gouverner.",
+      "locator": "Principe 8.",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "interpretive",
+      "rationale": "Cela ne tranche pas tous les renforcements possibles du Parlement."
+    },
+    {
+      "actorId": "horizons",
+      "questionId": "D_LOCAL_30",
+      "value": null,
+      "status": "conditional",
+      "sourceIds": [
+        "horizons-manifeste"
+      ],
+      "summary": "Le manifeste défend la décentralisation et clarifie les responsabilités.",
+      "locator": "Principe 8.",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "interpretive",
+      "rationale": "Il ne formule pas une priorité locale dans chaque domaine possible."
+    },
+    {
+      "actorId": "horizons",
+      "questionId": "D_EXPERTISE_30",
+      "value": null,
+      "status": "conditional",
+      "sourceIds": [
+        "horizons-manifeste"
+      ],
+      "summary": "La science doit éclairer les politiques publiques.",
+      "locator": "Principe 5.",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "interpretive",
+      "rationale": "Éclairer le débat ne signifie pas primer sur la majorité."
+    },
+    {
+      "actorId": "horizons",
+      "questionId": "E_BUDGET_30",
+      "value": null,
+      "status": "conditional",
+      "sourceIds": [
+        "horizons-manifeste"
+      ],
+      "summary": "Le manifeste critique la dette finançant le niveau de vie présent.",
+      "locator": "Principe 16.",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "interpretive",
+      "rationale": "Cette critique ne tranche pas l’emprunt consacré aux investissements futurs."
+    },
+    {
+      "actorId": "horizons",
+      "questionId": "C_CONSUMPTION_30",
+      "value": null,
+      "status": "conditional",
+      "sourceIds": [
+        "horizons-manifeste"
+      ],
+      "summary": "Le manifeste associe sobriété et progrès, et rejette la décroissance.",
+      "locator": "Principes 6 et 15.",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "interpretive",
+      "rationale": "Un ralentissement de croissance ne se confond pas avec la décroissance."
+    },
+    {
+      "actorId": "renaissance",
+      "questionId": "C_CONSUMPTION_30",
+      "value": null,
+      "status": "conditional",
+      "sourceIds": [
+        "re-convention-economie-2025"
+      ],
+      "summary": "La convention associe transition écologique, croissance et innovation.",
+      "locator": "PDF p. 4–7, éditoriaux.",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "interpretive",
+      "rationale": "Elle ne tranche pas ici chaque restriction de consommation ralentissant la croissance."
+    },
+    {
+      "actorId": "renaissance",
+      "questionId": "E_WAGES_30",
+      "value": null,
+      "status": "conditional",
+      "sourceIds": [
+        "re-convention-economie-2025"
+      ],
+      "summary": "La convention relie pouvoir d’achat et réduction des prélèvements sur le travail.",
+      "locator": "PDF p. 6, éditorial : paragraphe sur salaires et prospérité.",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "interpretive",
+      "rationale": "Ce lien ne classe pas les deux objectifs lorsqu’ils entrent en conflit."
+    },
+    {
+      "actorId": "lfi",
+      "questionId": "E_RETIRE_30",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "lfi-2027-social1",
+        "lfi-2026-endorsement"
+      ],
+      "summary": "Le progrès technique doit permettre davantage de temps libre.",
+      "locator": "Réduction du temps de travail : introduction et conférence sur le progrès technologique.",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Le lien entre automatisation et temps libéré est argumenté, au-delà d’un âge légal."
+    },
+    {
+      "actorId": "ps",
+      "questionId": "E_SERVICES_30",
+      "value": null,
+      "status": "conditional",
+      "sourceIds": [
+        "ps-project-societe",
+        "ps-2026-adoption"
+      ],
+      "summary": "Le projet relie justice fiscale et réinvestissement public.",
+      "locator": "Justice fiscale et services publics : introductions.",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "interpretive",
+      "rationale": "Cela ne fixe pas explicitement une hausse du niveau global des prélèvements."
+    },
+    {
+      "actorId": "pp",
+      "questionId": "F_ALLIANCES_30",
+      "value": null,
+      "status": "conditional",
+      "sourceIds": [
+        "pp-acte1"
+      ],
+      "summary": "Le projet associe défense européenne intégrée et souveraineté nucléaire française.",
+      "locator": "PDF p. 11, chantier 2.",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "interpretive",
+      "rationale": "Ces deux choix ne fixent pas une priorité générale entre autonomie et intégration."
+    },
+    {
+      "actorId": "modem",
+      "questionId": "S_MIGRATION_30",
+      "value": null,
+      "status": "conditional",
+      "sourceIds": [
+        "modem-millienne-immigration-2023"
+      ],
+      "summary": "Le porte-parole défend des régularisations liées aux besoins professionnels.",
+      "locator": "Première section thématique.",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "interpretive",
+      "rationale": "Un motif de régularisation ne devient pas le premier objectif migratoire."
+    },
+    {
+      "actorId": "modem",
+      "questionId": "D_PARTICIPATION_30",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "modem-priorities-democracy"
+      ],
+      "summary": "Des conventions et référendums doivent donner davantage de pouvoir aux citoyens.",
+      "locator": "Introduction, second paragraphe.",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "La participation entre élections est explicitement défendue par le parti."
+    },
+    {
+      "actorId": "modem",
+      "questionId": "F_EU_30",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "modem-priorities-europe",
+        "modem-priorities-democracy"
+      ],
+      "summary": "Des décisions européennes communes doivent répondre aux défis partagés.",
+      "locator": "Europe : priorités ; démocratie : dernier point de la liste.",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Renforcement des politiques communes et abandon de l’unanimité sont explicites."
+    },
+    {
+      "actorId": "renaissance",
+      "questionId": "D_PARTICIPATION_30",
+      "value": null,
+      "status": "conditional",
+      "sourceIds": [
+        "re-values-charter"
+      ],
+      "summary": "Les citoyens doivent être davantage associés aux décisions nationales.",
+      "locator": "PDF p. 1, paragraphe consacré à la République.",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "interpretive",
+      "rationale": "Associer les citoyens ne précise aucun pouvoir de déclenchement ou d’effet sur les décisions."
+    },
+    {
+      "actorId": "renaissance",
+      "questionId": "F_EU_30",
+      "value": null,
+      "status": "conditional",
+      "sourceIds": [
+        "re-values-charter"
+      ],
+      "summary": "Une Europe davantage unie doit renforcer l’action collective.",
+      "locator": "PDF p. 1, paragraphe consacré à l’Europe.",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "interpretive",
+      "rationale": "Une Europe plus forte ne précise pas une extension des compétences ou décisions communes."
+    },
+    {
+      "actorId": "eelv",
+      "questionId": "C_MOBILITY_30",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "eelv-project-2026"
+      ],
+      "summary": "Privilégier les moyens collectifs de déplacement.",
+      "locator": "PDF p. 22, chapitre 3.",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Priorité expressément reliée aux infrastructures."
+    },
+    {
+      "actorId": "eelv",
+      "questionId": "C_PLAN_30",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "eelv-project-2026"
+      ],
+      "summary": "Coordonner la transition par une politique nationale.",
+      "locator": "PDF p. 15–16, chapitre 1.",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Énergie, transports et rénovation suivent une direction commune."
+    },
+    {
+      "actorId": "eelv",
+      "questionId": "E_SERVICES_30",
+      "value": null,
+      "status": "conditional",
+      "sourceIds": [
+        "eelv-project-2026"
+      ],
+      "summary": "Des recettes accrues financeraient les services publics.",
+      "locator": "PDF p. 65, introduction fiscale.",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "interpretive",
+      "rationale": "Cela ne prouve pas un taux global de prélèvements supérieur."
+    },
+    {
+      "actorId": "renaissance",
+      "questionId": "C_PLAN_30",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "re-convention-economie-2025"
+      ],
+      "summary": "Des objectifs publics communs doivent organiser la transition écologique.",
+      "locator": "PDF p. 5 et 7, programmation et méthode contractuelle.",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "La planification fixe la direction ; la concertation organise sa réalisation."
+    },
+    {
+      "actorId": "pp",
+      "questionId": "F_RESOURCES_60",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "pp-acte1"
+      ],
+      "summary": "L’Union doit disposer de ressources propres nouvelles.",
+      "locator": "PDF p. 12, chantier 3.",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Le financement autonome est explicite."
+    },
+    {
+      "actorId": "pp",
+      "questionId": "S_SECURITY_60",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "pp-acte1"
+      ],
+      "summary": "La prévention doit redevenir centrale face aux violences.",
+      "locator": "PDF p. 60, chantier 29.",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "La justification précède les équipes de médiation sociale."
+    },
+    {
+      "actorId": "eelv",
+      "questionId": "C_CONSUMPTION_60",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "eelv-project-2026"
+      ],
+      "summary": "La prospérité dépasse la croissance du PIB.",
+      "locator": "PDF p. 8, avant-propos.",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Priorité explicite aux indicateurs sociaux et environnementaux."
+    },
+    {
+      "actorId": "lfi",
+      "questionId": "S_AUTONOMY_60",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "lfi-2027-social2",
+        "lfi-2026-endorsement"
+      ],
+      "summary": "Le libre choix de sa vie doit être garanti jusque dans la fin de vie.",
+      "locator": "Libertés et émancipation : introduction et premiers droits constitutionnels proposés.",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "L’autonomie est explicitement justifiée avant la mesure d’assistance à mourir."
+    },
+    {
+      "actorId": "lfi",
+      "questionId": "F_EU_60",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "lfi-2027-world1",
+        "lfi-2026-endorsement"
+      ],
+      "summary": "Le programme national doit s’appliquer même contre certaines règles européennes.",
+      "locator": "Introduction finale et principe de non-régression.",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Le texte revendique explicitement la non-application de règles incompatibles."
+    },
+    {
+      "actorId": "lfi",
+      "questionId": "F_DIPLOMACY_60",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "lfi-2027-world2",
+        "lfi-2026-endorsement"
+      ],
+      "summary": "La France doit pouvoir dialoguer avec l’ensemble du monde.",
+      "locator": "Indépendance : premier point après la mesure centrale.",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Le non-alignement justifie explicitement le refus d’une diplomatie limitée à un bloc."
+    },
+    {
+      "actorId": "rn",
+      "questionId": "S_RIGHTS_60",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "rn-immigration-position"
+      ],
+      "summary": "Certaines aides doivent exiger cinq années de travail des étrangers.",
+      "locator": "Liste consacrée aux aides sociales, premier point.",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "La contribution professionnelle, plutôt que la seule durée de résidence, conditionne l’accès."
     }
   ]
 }

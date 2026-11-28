@@ -23,7 +23,7 @@ function questionMatches(corpus: Corpus, question: Question, actorId: string, qu
   const sourceIds = new Set(positions.flatMap((position) => position.sourceIds));
   const sources = corpus.sources.filter((source) => sourceIds.has(source.id));
   const text = [question.statement, question.context, question.tradeoff, question.sourceHint ?? '',
-    ...positions.flatMap((position) => [position.summary, position.locator, position.note ?? '']),
+    ...positions.flatMap((position) => [position.summary, position.locator, position.rationale ?? '', position.note ?? '']),
     ...sources.flatMap((source) => [source.title, source.publisher, source.note ?? '', source.url]),
   ].join(' ');
   return normalise(text).includes(query);
@@ -60,6 +60,7 @@ export function Programmes({ corpus, onStart }: ResearchPageProps) {
       </section>
       <p className="research-edition">Édition du {formatEvidenceDate(corpus.checkedAt)}<span aria-hidden="true"> · </span>Des documents de plusieurs échéances</p>
       <div className="notice research-notice"><p>{corpus.reviewStatus}</p></div>
+      <p className="research-bank-note">La banque complète réunit <strong>{corpus.questions.length} questions autour de {corpus.families?.length ?? corpus.questions.length} enjeux</strong>. Un principe général, un arbitrage et une application concrète peuvent éclairer un même enjeu. Chaque question nécessite cependant sa propre preuve : une proposition précise ne suffit pas à établir toute la philosophie d’un parti.</p>
       <div className="research-filters" role="search" aria-label="Explorer les programmes et les sources">
         <label className="research-filter research-search" htmlFor={`${filterId}-search`}><span>Rechercher une proposition ou une source</span><div className="research-input-wrap"><Search size={20} aria-hidden="true" /><input id={`${filterId}-search`} type="search" placeholder="Retraites, climat, proportionnelle…" value={query} onChange={(event) => { setQuery(event.target.value); setOpenQuestionId(null); }} /></div></label>
         <label className="research-filter" htmlFor={`${filterId}-actor`}><span>Acteur politique</span><div className="research-select-wrap"><select id={`${filterId}-actor`} value={actorId} onChange={(event) => { setActorId(event.target.value); setOpenQuestionId(null); }}><option value="all">Tous les acteurs</option>{corpus.actors.map((actor) => <option key={actor.id} value={actor.id}>{actor.name}</option>)}</select><ChevronDown size={18} aria-hidden="true" /></div></label>
@@ -77,7 +78,7 @@ export function Programmes({ corpus, onStart }: ResearchPageProps) {
           <p><strong>{eligibleCount}</strong><span>positions utilisables</span></p>
         </>}
       </section>
-      <div className="research-list-heading"><h2>Les propositions et leurs sources</h2><p aria-live="polite">{filtered.length} proposition{filtered.length !== 1 ? 's' : ''}</p></div>
+      <div className="research-list-heading"><h2>Les questions et leurs sources</h2><p aria-live="polite">{filtered.length} question{filtered.length !== 1 ? 's' : ''}</p></div>
       {filtered.length ? <div className="research-question-list">{filtered.map((question) => {
         const topic = corpus.topics.find((item) => item.id === question.topicId);
         const position = selectedActor ? getQuestionPosition(corpus, selectedActor.id, question.id) : undefined;
@@ -110,16 +111,75 @@ export function Programmes({ corpus, onStart }: ResearchPageProps) {
 export function Method({ corpus, onStart }: ResearchPageProps) {
   return (
     <div className="research-page research-method container">
-      <section className="page-intro research-intro"><div><h1 className="page-heading">Ce que mesure Repères.</h1><p className="page-description">Un rapprochement entre vos réponses et des propositions documentées. Chaque résultat a un périmètre, des sources et des limites.</p></div><button className="button button-primary research-start" onClick={onStart}>Faire le questionnaire</button></section>
+      <section className="page-intro research-intro"><div><h1 className="page-heading">Ce que mesure Repères.</h1><p className="page-description">Des opinions, des arbitrages et des propositions documentées. Chaque rapprochement a un périmètre, des sources et des limites.</p></div><button className="button button-primary research-start" onClick={onStart}>Faire le questionnaire</button></section>
       <div className="research-method-body">
-        <section className="research-method-section"><h2>Des choix concrets, avant les étiquettes.</h2><div><p>Le questionnaire rassemble {corpus.questions.length} propositions dans {corpus.topics.length} thèmes. Il vous invite à exprimer votre accord, votre désaccord ou une position partagée. Vous pouvez passer une question et modifier vos réponses.</p><p>« Partagé·e » est une réponse de milieu. « Passer » signifie que vous ne souhaitez pas répondre : cette question n’entre alors pas dans votre comparaison.</p><div className="research-scale" aria-label="Les cinq réponses possibles"><span>Pas du tout<br />d’accord</span><span>Plutôt pas<br />d’accord</span><span>Partagé·e</span><span>Plutôt<br />d’accord</span><span>Tout à fait<br />d’accord</span></div><p>Ces thèmes organisent les questions. Ils ne prétendent pas mesurer des dimensions psychologiques ni déterminer votre identité politique.</p></div></section>
-        <section className="research-method-section"><h2>La même base pour tout le monde.</h2><div><p>Vous choisissez <strong>de deux à quatre acteurs</strong>. Repères ne conserve pour la comparaison que les questions auxquelles vous avez répondu et pour lesquelles chacun des acteurs sélectionnés dispose d’une position utilisable.</p><p>Un indice global apparaît à partir de <strong>huit questions communes, réparties dans au moins trois thèmes</strong>. En dessous, les accords, désaccords et sources restent consultables, avec une explication de la couverture disponible.</p><p>Ajouter ou retirer un acteur peut changer les questions communes, donc les résultats des autres acteurs. Deux indices calculés sur des sélections différentes ne sont pas directement interchangeables.</p><aside className="research-method-note">Le seuil de huit questions et trois thèmes est une règle de prudence du projet. Il n’a pas été validé comme un seuil scientifique de représentativité.</aside></div></section>
-        <section className="research-method-section"><h2>Un calcul que l’on peut suivre.</h2><div><p>Pour chaque question retenue, une réponse identique à la position documentée vaut 100 points, une réponse opposée vaut 0. Les réponses intermédiaires donnent 25, 50 ou 75 points.</p><div className="research-formula"><span>Accord sur une question</span><p>100 × (1 − distance ÷ 2)</p><small>Vos réponses vont de −1 à +1. La distance est l’écart absolu avec la position documentée.</small></div><div className="research-table-scroll"><table className="research-method-table"><caption>Exemple face à un acteur favorable à une proposition</caption><thead><tr><th scope="col">Votre réponse</th><th scope="col">Points d’accord</th></tr></thead><tbody><tr><th scope="row">Pas du tout d’accord</th><td>0</td></tr><tr><th scope="row">Plutôt pas d’accord</th><td>25</td></tr><tr><th scope="row">Partagé·e</th><td>50</td></tr><tr><th scope="row">Plutôt d’accord</th><td>75</td></tr><tr><th scope="row">Tout à fait d’accord</th><td>100</td></tr></tbody></table></div><p>Repères calcule ensuite la moyenne dans chaque thème, puis la moyenne des thèmes. Un thème ne pèse donc pas plus lourd simplement parce qu’il contient davantage de questions. Vous pouvez choisir jusqu’à <strong>trois priorités</strong> : chacune compte alors double.</p><p>Un indice de 70 sur 100 n’est pas une probabilité de vote, ni la proportion de tout un programme que vous approuvez. Si vous répondez « Partagé·e » à toutes les questions communes, chaque acteur obtient 50 : cela ne permet pas de les départager.</p></div></section>
-        <section className="research-method-section"><h2>Les sources gardent leurs nuances.</h2><div><p>Une position doit être reliée à un document attribuable, à un passage précis et à une interprétation explicite. Un programme de parti, une proposition de candidat et un texte de groupe parlementaire ne sont pas automatiquement interchangeables.</p><p>Les positions sous conditions, les interprétations incertaines et les notices historiques sont signalées et exclues du calcul. Une source manquante ne devient jamais un désaccord ou une position moyenne.</p><p>Cette version rassemble aussi des documents issus de campagnes et d’échéances antérieures. Consultez la date du document et sa date de consultation : une consultation récente ne transforme pas un texte ancien en programme nouveau.</p><aside className="research-method-note">{corpus.reviewStatus}</aside><p>Les tests du logiciel vérifient les calculs et le fonctionnement. Ils ne prouvent ni la représentativité des questions, ni l’exactitude de chaque lecture politique.</p></div></section>
-        <section className="research-method-section"><h2>Vos réponses restent dans votre navigateur.</h2><div><p>Vous pouvez reprendre votre questionnaire sur ce navigateur, exporter vos réponses et les effacer. L’application calcule les résultats sur votre appareil et n’envoie pas vos réponses à un serveur.</p><p>L’accès à cette version privée du site dépend de son hébergement. Cette connexion éventuelle est distincte de l’enregistrement de vos réponses. « Enregistré localement » ne signifie pas « chiffré » : une personne qui utilise votre profil de navigateur peut retrouver votre session.</p><p>Effacer vos réponses retire la session Repères. Cela ne déconnecte pas vos autres comptes et ne supprime pas les données des autres sites.</p></div></section>
-        <section className="research-method-section"><h2>Un projet ouvert à la vérification.</h2><div><p>Repères est un développement original, inspiré de l’idée des questionnaires politiques multidimensionnels, notamment <a className="text-link" href="https://12axes.vercel.app/en" target="_blank" rel="noopener noreferrer">12axes</a>. Les questions et le calcul présentés ici ont été conçus pour ce projet français.</p><p>Le choix des questions, la couverture des acteurs et les interprétations peuvent faire évoluer le résultat. Cette première version aide à explorer des propositions ; elle ne donne pas de consigne de vote.</p><p><a className="text-link" href="https://github.com/huguesesc/reperes-politique" target="_blank" rel="noopener noreferrer">Consulter le projet et ses documents de méthode</a></p><p className="muted">Version {corpus.version} · Édition du {formatEvidenceDate(corpus.checkedAt)}</p></div></section>
+        <section className="research-method-section">
+          <h2>Des idées aux choix concrets.</h2>
+          <div>
+            <p>Les parcours de <strong>30, 60 et 90 questions</strong> explorent les mêmes <strong>30 enjeux dans cinq thèmes</strong>. Les 30 premières questions sont communes à tous les parcours. Les suivantes apportent d’autres angles : vous pouvez approfondir sans recommencer.</p>
+            <p>Le parcours de 30 questions comprend 15 questions de principe, 10 arbitrages et 5 applications concrètes. Dans la banque complète, chaque enjeu est abordé par ces trois angles. Cette répartition cherche à faire apparaître ce qui guide vos choix tout en gardant des liens vérifiables avec les programmes.</p>
+            <p>Les formulations évitent les noms de partis et les slogans. Cela ne garantit pas qu’une question sera impossible à associer à un courant politique. Les formulations et leur compréhension restent à éprouver auprès de répondants.</p>
+            <p>« Partagé·e » est une réponse de milieu. « Je ne sais pas / passer » laisse la question en dehors du calcul. Vous pouvez revenir sur chaque réponse.</p>
+            <div className="research-scale" aria-label="Les cinq réponses possibles"><span>Pas du tout<br />d’accord</span><span>Plutôt pas<br />d’accord</span><span>Partagé·e</span><span>Plutôt<br />d’accord</span><span>Tout à fait<br />d’accord</span></div>
+            <p>Les thèmes organisent les questions. Ils ne mesurent pas des dimensions psychologiques et ne déterminent pas votre identité politique.</p>
+          </div>
+        </section>
+        <section className="research-method-section">
+          <h2>Un lien à établir pour chaque question.</h2>
+          <div>
+            <p>Une proposition précise ne suffit pas à prouver une opinion générale. Soutenir un mode de scrutin, par exemple, ne définit pas à lui seul toute une conception de la démocratie.</p>
+            <p>Une position entre dans le calcul lorsque le texte permet d’établir explicitement un accord ou un désaccord avec la question posée. Un <strong>rapprochement à confirmer</strong> peut éclairer le lien entre un programme et une idée : il est consultable, avec sa justification, mais <strong>ne contribue pas à l’indice</strong>.</p>
+            <p>Les positions sous conditions, les interprétations incertaines et les notices historiques restent également hors calcul. Une source manquante ne devient jamais un désaccord ni une position moyenne.</p>
+            <p>Chaque lecture renvoie à un auteur, un document et un passage précis. Un parti, un candidat, une coalition et un groupe parlementaire ne sont pas interchangeables. Une consultation récente ne transforme pas un texte ancien en programme nouveau.</p>
+            <aside className="research-method-note">{corpus.reviewStatus}</aside>
+          </div>
+        </section>
+        <section className="research-method-section">
+          <h2>La même base pour chaque parti.</h2>
+          <div>
+            <p>Vous choisissez <strong>de deux à quatre acteurs</strong>. Seules les questions de votre parcours auxquelles vous avez répondu et pour lesquelles chaque acteur sélectionné dispose d’une position utilisable entrent dans la comparaison.</p>
+            <p>Un indice global apparaît à partir de <strong>huit enjeux distincts en commun, répartis dans au moins trois thèmes</strong>. Trois questions sur un même enjeu ne comptent donc pas comme trois enjeux. En dessous de ce seuil, les accords, désaccords et sources restent consultables.</p>
+            <p>Ajouter un acteur ou changer de parcours peut changer les questions communes et les résultats. Deux indices calculés sur des périmètres différents ne sont pas directement interchangeables. Un parcours plus long ne garantit pas une meilleure couverture documentaire.</p>
+            <aside className="research-method-note">Le seuil de huit enjeux et trois thèmes est une règle de prudence du projet. Il n’a pas été validé comme un seuil scientifique de représentativité.</aside>
+          </div>
+        </section>
+        <section className="research-method-section">
+          <h2>Un calcul que l’on peut suivre.</h2>
+          <div>
+            <p>Pour chaque question retenue, une réponse identique à la position documentée vaut 100 points, une réponse opposée vaut 0. Les réponses intermédiaires donnent 25, 50 ou 75 points.</p>
+            <div className="research-formula"><span>Accord sur une question</span><p>100 × (1 − distance ÷ 2)</p><small>Vos réponses vont de −1 à +1. La distance est l’écart absolu avec la position documentée.</small></div>
+            <div className="research-table-scroll"><table className="research-method-table"><caption>Exemple face à un acteur favorable à une proposition</caption><thead><tr><th scope="col">Votre réponse</th><th scope="col">Points d’accord</th></tr></thead><tbody><tr><th scope="row">Pas du tout d’accord</th><td>0</td></tr><tr><th scope="row">Plutôt pas d’accord</th><td>25</td></tr><tr><th scope="row">Partagé·e</th><td>50</td></tr><tr><th scope="row">Plutôt d’accord</th><td>75</td></tr><tr><th scope="row">Tout à fait d’accord</th><td>100</td></tr></tbody></table></div>
+            <p>Repères fait d’abord la <strong>moyenne des questions d’un même enjeu</strong>, puis la moyenne des enjeux dans chaque thème, puis celle des thèmes. Ajouter des questions sur les retraites, par exemple, précise ce volet sans tripler son poids. Les questions absentes du périmètre commun ne participent à aucune de ces moyennes.</p>
+            <p>Chaque thème couvert compte autant. Vous pouvez choisir jusqu’à <strong>trois priorités</strong> : chacune compte alors double.</p>
+            <p>Un indice de 70 sur 100 n’est pas une probabilité de vote ni la proportion de tout un programme que vous approuvez. Répondre « Partagé·e » à toutes les questions communes donne 50 à chaque acteur : cela ne les départage pas.</p>
+          </div>
+        </section>
+        <section className="research-method-section">
+          <h2>Vous pouvez changer de parcours.</h2>
+          <div>
+            <p>Passer de 30 à 60 ou 90 questions conserve vos réponses et vous amène à la première question non parcourue. Revenir à un format plus court conserve aussi les autres réponses ; seules les questions du parcours choisi entrent dans ses résultats.</p>
+            <p>Les réponses d’une ancienne version ne sont reprises que si l’identifiant et le texte de la question sont restés identiques. Les nouvelles formulations demandent une nouvelle réponse.</p>
+            <p>Les durées affichées sont des estimations éditoriales. Les parcours longs apportent plus de matière à explorer, sans promettre une précision scientifique supérieure.</p>
+          </div>
+        </section>
+        <section className="research-method-section">
+          <h2>Vos réponses restent dans votre navigateur.</h2>
+          <div>
+            <p>Vous pouvez reprendre votre questionnaire sur ce navigateur, exporter toutes vos réponses et les effacer. L’application calcule les résultats sur votre appareil et n’envoie pas vos réponses à un serveur. L’export distingue les réponses du parcours actif de celles conservées pour les autres parcours.</p>
+            <p>L’accès à cette version privée dépend de son hébergement. Cette connexion éventuelle est distincte de l’enregistrement des réponses. « Enregistré localement » ne signifie pas « chiffré » : une personne qui utilise votre profil de navigateur peut retrouver votre session.</p>
+            <p>Effacer vos réponses retire les sessions Repères de tous les parcours, y compris les anciennes réponses conservées pour récupération. Cela ne déconnecte pas vos autres comptes et ne supprime pas les données des autres sites.</p>
+          </div>
+        </section>
+        <section className="research-method-section">
+          <h2>Un projet ouvert à la vérification.</h2>
+          <div>
+            <p>Repères est un développement original, inspiré de l’idée des questionnaires politiques multidimensionnels, notamment <a className="text-link" href="https://12axes.vercel.app/en" target="_blank" rel="noopener noreferrer">12axes</a>. Les questions et le calcul présentés ici ont été conçus pour ce projet français.</p>
+            <p>Le choix des questions, la couverture des acteurs et les interprétations influencent le résultat. Les tests du logiciel vérifient les calculs et le fonctionnement ; ils ne prouvent ni la représentativité des questions ni l’exactitude de chaque lecture politique. Cette version aide à explorer des idées et des propositions, sans donner de consigne de vote.</p>
+            <p><a className="text-link" href="https://github.com/huguesesc/reperes-politique" target="_blank" rel="noopener noreferrer">Consulter le projet et ses documents de méthode</a></p><p className="muted">Version {corpus.version} · Édition du {formatEvidenceDate(corpus.checkedAt)}</p>
+          </div>
+        </section>
       </div>
-      <div className="research-method-ending"><h2>À vous de vous situer.</h2><p>Exprimez vos choix, puis regardez ce qui les rapproche des propositions documentées.</p><button className="button button-primary" onClick={onStart}>Commencer le questionnaire</button></div>
+      <div className="research-method-ending"><h2>À vous de vous situer.</h2><p>Explorez vos idées, puis les propositions qui s’en rapprochent.</p><button className="button button-primary" onClick={onStart}>Commencer le questionnaire</button></div>
     </div>
   );
 }

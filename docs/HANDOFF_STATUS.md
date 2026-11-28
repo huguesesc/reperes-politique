@@ -1,6 +1,48 @@
-# Handoff status — 28 November 2026
+# Handoff status — opinion questionnaire increment
 
-## Current stage: original website implementation
+**28 November 2026 · application 0.3.0 · corpus 0.3.0-preview**
+
+The owner requested questions about underlying opinions and political reasoning, with enough concrete programme anchors for accurate comparison, and complete 30/60/90 paths. The original visual direction is retained. The broader results-page redesign remains a later task.
+
+## Current implementation
+
+- **90 original-to-this-project items across 30 issue families and five themes.** The short path has 15 principles, ten trade-offs and five applications. The medium path has 27 principles, 18 trade-offs and 15 applications. The full path has 30 of each kind. The 20 previously released statements are preserved verbatim; 70 questions are new.
+- **Strict nested paths.** Each adds one angle per issue, with alternating themes. Users can extend or shorten a path without losing answers. Results only use the active path; export retains all responses with active flags.
+- **Separate editorial bank and evidence.** `src/data/corpus.ts` combines `question-bank.json` with `corpus.json`. Never derive a tier from an ID suffix. Source mappings are separate from respondent opinions.
+- **Family-balanced comparison.** Eligible item agreements are averaged within issues, then issues within themes, then themes. The same answered item intersection is used for all selected actors. Overall results require eight distinct common issues across three themes; up to three chosen themes may count double.
+- **Direct and interpretive evidence distinguished.** Interpretive links explain a possible connection but remain unscored. The current documentary corpus contains 58 sources, 157 notices and 105 admissible positions; 14 new interpretive notices remain excluded.
+- **Session v2.** Only unchanged known ID–statement pairs migrate from the released v1 shape. Old and rejected records are preserved; explicit reset removes the Repères records across paths.
+
+## Verification and release
+
+**73 automated tests passed**, covering the calculation, path scope, session safety and the real bank. TypeScript and production build passed. The browser traversed all 90 items through successive 30/60/90 journeys and verified reload, shortening/resumption, shared evidence, inactive-answer export, source explanations, keyboard selection, reset and responsive layouts. See [OPINION_VERIFICATION.md](OPINION_VERIFICATION.md) for exact checks and boundaries.
+
+The new source and build are prepared for publication to the existing owner-private Site and private GitHub repository. The v0.3 release identifiers will be recorded here after the deployment and GitHub writes succeed. The older v0.2 delivery record below remains historical evidence and is not proof of v0.3 publication.
+
+## Essential limits and next work
+
+The 30/60/90 paths contain respectively **18/33/38 questions with at least one admissible actor position**. Before skips, only **1/4/7 party pairs** respectively meet the common breadth rule. These gaps are visible and particularly affect the centre/right comparisons central to the product. More questions do not establish more precise or comprehensive matching.
+
+The next useful increment is targeted, attributable evidence for the general principles and trade-offs, especially for centre and right actors, together with pluralistic human review of wording and mappings. Do not copy a narrow policy stance into an adjacent opinion question or reduce the threshold to produce rankings. The results redesign can then explain the respondent's priorities, qualified agreements and missing evidence more clearly. It must not diagnose political identity from unsupported axes.
+
+No independent human review, psychometric validation or physical-device accessibility audit is claimed. The full REA reference study remains pending. The background inventory retains its original research cutoff.
+
+## Current documents
+
+| Document | Purpose |
+| --- | --- |
+| [QUESTIONNAIRE_EDITORIAL.md](QUESTIONNAIRE_EDITORIAL.md) | The 30/60/90 balance, issue families, original wording and legacy continuity. |
+| [OPINION_METHOD.md](OPINION_METHOD.md) | Shared evidence, family weights, breadth gate, sessions and export. |
+| [OPINION_EVIDENCE.md](OPINION_EVIDENCE.md) | Exact actor/path coverage, reviewed sources, interpretation rules and gaps. |
+| [OPINION_VERIFICATION.md](OPINION_VERIFICATION.md) | Tests and browser observations for this increment. |
+
+The following material records the first website release and earlier handoff. Use the section above for the current implementation contract.
+
+---
+
+# First website release record — v0.2
+
+## Historical stage: original website implementation
 
 The owner authorized building the website after the initial GitHub documentation handoff. This branch now contains an original **React / Vite / TypeScript** implementation, a website corpus, comparison/session logic and the retained background research. The earlier request to exclude the old prototype code applied to the handoff stage; its archive and Git history remain separate.
 
@@ -30,7 +72,7 @@ The complete interactive journey was verified in the managed preview. Production
 
 The Site source repository and the user-facing GitHub repository have different commit histories. The shared tree hash verifies identical source content at release. Later handoff status changes are documentation-only.
 
-## Current product and method baseline
+## First-release product and method baseline
 
 The first website has **20 questions in five themes and 11 parties**. It uses five substantive answer levels, separate skipping, navigation, local response persistence, export and reset. Respondents choose **two to four actors** and may prioritize themes.
 

@@ -1,5 +1,8 @@
 # Repères website: comparison and local session method
 
+> **First website release (v0.2), retained as history.** The current v0.3 method is recorded in [OPINION_METHOD.md](OPINION_METHOD.md); see [HANDOFF_STATUS.md](HANDOFF_STATUS.md) for the release in use.
+
+
 Implemented on **28 November 2026** following the owner's request to build the website. This document describes the new original implementation, not the archived prototype or the reference questionnaire.
 
 ## What the result means

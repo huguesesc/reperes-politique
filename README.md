@@ -2,21 +2,31 @@
 
 **Vos idées, face aux programmes politiques français.**
 
-Repères is an exploratory French political questionnaire. It connects concrete policy questions with documented proposals so respondents can inspect agreements, disagreements and the sources behind them. The project covers domestic policy, Europe and international affairs, with particular attention to explaining differences among parties around the centre.
+Repères is an exploratory French political questionnaire. It asks about the principles, tradeoffs and public choices behind political opinions, then connects answers with attributable programme evidence. The aim is to explain agreement and disagreement without making every question an immediately recognisable party proposal. Domestic policy, Europe and international affairs all belong in the picture, with particular attention to differences among parties around the centre.
 
 Private repository: [huguesesc/reperes-politique](https://github.com/huguesesc/reperes-politique).
 
-**Live private website: [Open Repères](https://reperes-politique-hugues.velvetprimrose8.chatgpt.site/).** Published on 28 November 2026. Access is protected by ChatGPT sign-in.
+Private Site: [Open Repères](https://reperes-politique-hugues.velvetprimrose8.chatgpt.site/). Access is protected by ChatGPT sign-in. **See [HANDOFF_STATUS.md](docs/HANDOFF_STATUS.md) for the release actually published, its identifiers and the checks performed.** The Site address alone does not establish that the working branch has been deployed.
 
-## Current stage
+## Current direction: opinions first, traceable comparisons
 
-The owner authorized the website build on **28 November 2026**, after the initial documentation handoff. This repository now contains an original **React / Vite / TypeScript** implementation and its research background. The earlier instruction to prepare a handoff without the old prototype code describes the preceding stage; it does not prohibit this new implementation.
+The owner authorized the original **React / Vite / TypeScript** website on **28 November 2026**, then requested broader opinion questions and nested 30, 60 and 90 question versions. The `0.3.0-preview` revision develops that direction. The earlier documentation-only handoff and first 20-question website describe previous stages.
 
-The first website baseline has **20 questions, five themes and 11 parties**. Respondents use five substantive answer levels, can skip separately, and compare **two to four actors**. The comparison uses the same answered, eligible questions for every selected actor. An overall index needs at least **eight common answers across three themes**. Local session storage, export and reset are part of the build.
+The new bank groups **90 questions into 30 issue families across five themes**. Each family has one question at each addition tier, so the longer versions extend the shorter versions without starting over. The 30-question core contains **15 principles, 10 tradeoffs and 5 applications**. Question type and addition tier are separate: even the shortest version balances underlying logic with sufficiently precise choices that can be connected to sources.
 
-The corpus is exploratory. Primary evidence has received targeted assistant review; **independent human validation has not been completed**. Coverage remains too limited for many comparisons, particularly among the centre and right. Missing, ambiguous and historical evidence does not become a neutral position or a fabricated score. See [the current corpus notes](docs/WEB_CORPUS_NOTES.md) for actual coverage and review boundaries.
+| Path | Questions | Indicative duration |
+| --- | ---: | --- |
+| L’essentiel | 30 | 10–15 min |
+| Approfondir | 60 | 20–25 min |
+| Explorer en détail | 90 | 30–40 min |
 
-Implementation, verification and deployment status are tracked in [HANDOFF_STATUS.md](docs/HANDOFF_STATUS.md). The new website passed 34 scoring/session tests, TypeScript checking, production builds and the recorded browser journeys. These checks validate software behavior within their scope, not the political representativeness of the corpus.
+These durations are editorial estimates, pending user testing. Respondents choose among five substantive answers or skip separately. Changing length preserves all answers; only the selected path enters its comparison.
+
+Two to four selected actors are compared on the **same answered questions with eligible evidence for every actor**. Agreement is averaged within issue families, then within themes, then across themes. This prevents repeated angles on one issue from multiplying its weight. An overall index requires **eight distinct common answered families across at least three themes**. Up to three respondent-selected theme priorities receive double weight.
+
+Programme evidence can support a direct position on a question or suggest an interpretive connection. **Interpretive connections are excluded from numerical scoring.** Missing, ambiguous, conditional and historical evidence does not become a neutral position. A concrete policy proposal cannot automatically establish every broader principle that might motivate it.
+
+The corpus remains exploratory. Assistant source review is **not independent human validation**, and the question bank has not been psychometrically validated. Coverage can still prevent comparisons, including among parties around the centre. The user identified the results page as a later improvement: this revision prioritizes question design, path length, evidence and answer continuity while preserving a future results redesign.
 
 ## Run locally
 
@@ -25,36 +35,46 @@ npm install
 npm run dev
 ```
 
-Open the local address printed by Vite. To run the calculation/session checks and create the production build:
+Open the local address printed by Vite. Run the automated checks and production build with:
 
 ```sh
 npm test
 npm run build
 ```
 
-The app reads `src/data/corpus.json`. The comparison and local session logic live in `src/domain/`. The [method document](docs/WEB_METHOD.md) explains the scale, evidence eligibility, topic weights, breadth rule and local persistence. Browser usability checks complement the automated checks; neither establishes political or scientific validity.
+The app consumes the composed corpus exported by **`src/data/corpus.ts`**:
+
+- `src/data/question-bank.json` owns the original question wording, families, types and addition tiers.
+- `src/data/corpus.json` owns the documentary evidence, actors, sources and position records.
+- `src/domain/` owns questionnaire selection, comparison, session validation and export.
+
+Session schema 2 stores the selected length and every retained answer. The known v1 session can migrate only where the old question ID and statement are unchanged. Loading invalid or incompatible data does not erase it; reset is explicit. Persistence validates the full bank, while scoring uses the active subset. The [opinion method](docs/OPINION_METHOD.md) documents this distinction and the exact calculation.
 
 ## Project guide
 
-Start with [START_HERE.md](START_HERE.md). A [ready-to-paste prompt](NEXT_AGENT_PROMPT.md) is available for the next agent; repository working rules are in [AGENTS.md](AGENTS.md).
+Start with [START_HERE.md](START_HERE.md). A [ready-to-paste prompt](NEXT_AGENT_PROMPT.md) is available for the next agent; working rules are in [AGENTS.md](AGENTS.md).
 
 | Document | Purpose |
 | --- | --- |
-| [Current status](docs/HANDOFF_STATUS.md) | Implementation, verification, deployment and remaining work. |
-| [Website method](docs/WEB_METHOD.md) | What the current comparison calculates and when a score is withheld. |
-| [Website corpus notes](docs/WEB_CORPUS_NOTES.md) | Current questions, attribution, evidence coverage and editorial limits. |
-| [Website design](docs/WEB_DESIGN.md) | Original visual direction and user experience decisions. |
-| [Website verification](docs/WEB_VERIFICATION.md) | New automated and browser checks, corrections and verification limits. |
-| [Bounded reference findings](docs/WEB_REFERENCE_FINDINGS.md) | Documented lessons from 12axes and original adaptations for Repères. |
+| [Current status](docs/HANDOFF_STATUS.md) | Authoritative release, testing, deployment and remaining-work record. |
+| [Questionnaire editorial brief](docs/QUESTIONNAIRE_EDITORIAL.md) | The 30 families, wording choices, core balance and paths. |
+| [Opinion method](docs/OPINION_METHOD.md) | Direct evidence, family weighting, shared intersection, breadth gate and session v2. |
+| [Opinion evidence](docs/OPINION_EVIDENCE.md) | Source-to-question mappings, interpretive limits and coverage gaps. |
+| [Opinion verification](docs/OPINION_VERIFICATION.md) | Designated verification record for this revision; consult current status for completed checks. |
+| [First website method](docs/WEB_METHOD.md) / [corpus notes](docs/WEB_CORPUS_NOTES.md) | Historical `0.2.0-preview` baseline and its documentary decisions. |
+| [First website design](docs/WEB_DESIGN.md) / [verification](docs/WEB_VERIFICATION.md) | The first interface and the checks recorded for that release. |
+| [Bounded reference findings](docs/WEB_REFERENCE_FINDINGS.md) | Lessons from 12axes and original adaptations for Repères. |
 | [Product background](docs/PRODUCT_BACKGROUND.md) | User goals and historical handoff context. |
-| [Programme sources](docs/PROGRAMME_SOURCES.md) / [full register](docs/PROGRAMME_SOURCE_REGISTER.md) | The November research inventory, source dates, authors and locators. |
-| [Source review backlog](docs/SOURCE_REVIEW_BACKLOG.md) | Specific research gaps and unresolved interpretations. |
-| [Earlier methodology and lessons](docs/METHODOLOGY_AND_LESSONS.md) | Findings from the archived pilot, separate from current verification. |
-| [12axes background](docs/INSPIRATION_12AXES.md) / [future full reference study](docs/LOCAL_AGENT_REFERENCE_STUDY.md) | Provenance, reuse boundaries and the deferred REA assignment. |
-| [Earlier roadmap](docs/IMPLEMENTATION_ROADMAP.md) / [decision background](docs/DECISIONS_AND_OPEN_QUESTIONS.md) | Planning context; current implementation decisions are recorded in the website documents. |
+| [Programme sources](docs/PROGRAMME_SOURCES.md) / [full register](docs/PROGRAMME_SOURCE_REGISTER.md) | November research inventory, source dates, authors and locators. |
+| [Source review backlog](docs/SOURCE_REVIEW_BACKLOG.md) | Research gaps and unresolved interpretations. |
+| [Earlier methodology and lessons](docs/METHODOLOGY_AND_LESSONS.md) | Archived pilot findings, separate from current verification. |
+| [12axes background](docs/INSPIRATION_12AXES.md) / [future reference study](docs/LOCAL_AGENT_REFERENCE_STUDY.md) | Provenance, reuse boundaries and the deferred REA assignment. |
+| [Earlier roadmap](docs/IMPLEMENTATION_ROADMAP.md) / [decision background](docs/DECISIONS_AND_OPEN_QUESTIONS.md) | Historical planning context. |
+
+No test count or browser result from the first website should be used as evidence for this revision. [HANDOFF_STATUS.md](docs/HANDOFF_STATUS.md) records the final verification and delivery facts; the opinion verification document is the designated detailed record for this increment.
 
 ## Dates and next contributions
 
-The broader programme inventory was checked through **27 November 2026**: **23 research dossiers, 78 document records and 89 evidence links**, including chapters, announcements and indexes rather than 78 complete manifestos. The legacy prototype corpus was dated **13 November**. The new website and targeted source review began on **28 November**; that date does not imply that the entire inventory was rechecked.
+The broader programme inventory was checked through **27 November 2026**: **23 research dossiers, 78 document records and 89 evidence links**, including chapters, announcements and indexes rather than 78 complete manifestos. The legacy prototype corpus was dated **13 November**. The first website and this opinion-focused revision began on **28 November**. Targeted rechecks do not refresh every source in the inventory.
 
-Useful next contributions are targeted coverage improvements for the centre and right, independent review of question wording and source interpretations, methodological validation, and desktop/mobile/keyboard usability work. Keep actual authorship distinct across parties, candidates, parliamentary groups and coalitions. Preserve missing evidence and explain consequential changes to questions or scoring. The full REA study remains pending; no REA installation or execution is claimed.
+Useful next contributions are independent wording and evidence review, source coverage that fairly supports the broader opinion questions, comprehension and usability studies, and the later results-page redesign. Preserve actual authorship across parties, candidates, parliamentary groups and coalitions. Explain changes that affect score interpretation or old-answer compatibility. The full REA study remains pending; no installation or execution is claimed.
