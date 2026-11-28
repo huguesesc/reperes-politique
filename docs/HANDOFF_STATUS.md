@@ -8,16 +8,27 @@ Repository: [huguesesc/reperes-politique](https://github.com/huguesesc/reperes-p
 
 | Area | Recorded status at this checkpoint |
 | --- | --- |
-| Website build | Original application complete; release packaging in progress. Current method, corpus and design decisions are recorded in the website documents. |
+| Website build | Original application complete and privately published. Current method, corpus and design decisions are recorded in the website documents. |
 | Local commands | `npm install`, `npm run dev`, `npm test`, `npm run build`. Dependencies installed, preview exercised and production build passed. |
 | New automated verification | 34 scoring/session tests passed; TypeScript and Vite build passed. See [WEB_VERIFICATION](WEB_VERIFICATION.md). |
 | New browser/visual verification | Full synthetic 20-question journey, reload recovery, weighting, evidence limits, filters, export, reset and responsive layouts verified. Concrete defects corrected and rechecked. See [WEB_VERIFICATION](WEB_VERIFICATION.md). |
-| Private Site | [Configured target](https://reperes-politique-hugues.velvetprimrose8.chatgpt.site); **publication pending**. No successful deployment is claimed here. |
-| GitHub delivery of the website | Pending the implementation agent's final commit/push record. The original documentation repository already exists. |
+| Private Site | [Live Repères website](https://reperes-politique-hugues.velvetprimrose8.chatgpt.site/). Deployment returned `succeeded` on 28 November 2026. The production URL presents the expected ChatGPT sign-in gate. |
+| GitHub delivery of the website | Application commit [`5d5dc22`](https://github.com/huguesesc/reperes-politique/commit/5d5dc224dd1c72de4f7c12406f1e26e9df47cc2f) published to `main` and `feat/original-web-app`. Its tree exactly matches the deployed source tree. This subsequent documentation update records the delivery outcome. |
 | Independent human editorial review | Not completed. Current source review is attributed to an assistant. |
 | Full REA reference study | Pending; no installation or execution claimed. A bounded documentary review is complete. |
 
-Update this table with actual outcomes when verification, deployment and GitHub delivery finish. Do not infer success from a configured URL, source file or earlier prototype result.
+The complete interactive journey was verified in the managed preview. Production publication is confirmed by the terminal deployment result and the live private access gate; the browser did not authenticate through that gate or repeat the questionnaire in production.
+
+### Release provenance
+
+- Site project: `appgprj_6b0b1253c40081918b8d6eef72bb784a`.
+- Deployed Site source commit: `d16c4564a631258029bdbca40fbcdf89c3b49cdd`.
+- GitHub application commit: `5d5dc224dd1c72de4f7c12406f1e26e9df47cc2f`.
+- Verified common Git tree: `222dfd2e5733a71d2483e9c06fdfc7d27114e748`.
+- Site version: `appgprj_6b0b1253c40081918b8d6eef72bb784a~appgver_045cb5c84f288191bd5e841dfe7ff963`.
+- Successful deployment: `appgdep_6b0b18d762348191b56e1324eb943ee2`.
+
+The Site source repository and the user-facing GitHub repository have different commit histories. The shared tree hash verifies identical source content at release. Later handoff status changes are documentation-only.
 
 ## Current product and method baseline
 

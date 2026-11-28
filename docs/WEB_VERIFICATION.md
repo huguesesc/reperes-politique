@@ -46,4 +46,4 @@ The cloud API did not offer viewport resizing, so responsive checks used a tempo
 
 Passing software checks does not validate political coding, question representativeness or the scientific meaning of the score. The corpus was reviewed by assistants, without independent human validation. See [WEB_CORPUS_NOTES](WEB_CORPUS_NOTES.md) for coverage, historical records, attribution and retrieval failures, and [WEB_METHOD](WEB_METHOD.md) for the exact calculation.
 
-Private deployment and GitHub publication are recorded separately in [HANDOFF_STATUS](HANDOFF_STATUS.md).
+Private deployment returned `succeeded`; the live URL was opened and displayed the expected ChatGPT sign-in gate. The browser did not authenticate through the production gate, so the full interactive checks above describe the managed preview. GitHub application source and deployed source were verified to have identical Git trees. Exact commits, version and deployment identifiers are recorded in [HANDOFF_STATUS](HANDOFF_STATUS.md).

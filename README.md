@@ -6,7 +6,7 @@ Repères is an exploratory French political questionnaire. It connects concrete 
 
 Private repository: [huguesesc/reperes-politique](https://github.com/huguesesc/reperes-politique).
 
-Configured private Site: [Repères preview](https://reperes-politique-hugues.velvetprimrose8.chatgpt.site) — **publication pending** at this documentation checkpoint.
+**Live private website: [Open Repères](https://reperes-politique-hugues.velvetprimrose8.chatgpt.site/).** Published on 28 November 2026. Access is protected by ChatGPT sign-in.
 
 ## Current stage
 
@@ -16,7 +16,7 @@ The first website baseline has **20 questions, five themes and 11 parties**. Res
 
 The corpus is exploratory. Primary evidence has received targeted assistant review; **independent human validation has not been completed**. Coverage remains too limited for many comparisons, particularly among the centre and right. Missing, ambiguous and historical evidence does not become a neutral position or a fabricated score. See [the current corpus notes](docs/WEB_CORPUS_NOTES.md) for actual coverage and review boundaries.
 
-Implementation, verification and deployment status are tracked in [HANDOFF_STATUS.md](docs/HANDOFF_STATUS.md). A configured Site URL is not yet a claim that a release has been published.
+Implementation, verification and deployment status are tracked in [HANDOFF_STATUS.md](docs/HANDOFF_STATUS.md). The new website passed 34 scoring/session tests, TypeScript checking, production builds and the recorded browser journeys. These checks validate software behavior within their scope, not the political representativeness of the corpus.
 
 ## Run locally
 

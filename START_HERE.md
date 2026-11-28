@@ -18,7 +18,7 @@ npm test
 npm run build
 ```
 
-Do not inherit a verification result from the archived prototype. Record what you actually run against the current code, including any browser checks. The [current status](docs/HANDOFF_STATUS.md) records whether publication and verification have been completed; the configured private Site must not be assumed to be live merely because its URL exists.
+Do not inherit a verification result from the archived prototype. Record what you actually run against the current code, including browser checks. The [current status](docs/HANDOFF_STATUS.md) records the successful private deployment and exact release identifiers; [WEB_VERIFICATION](docs/WEB_VERIFICATION.md) distinguishes preview interaction checks from the production sign-in gate.
 
 ## Read in this order
 
