@@ -82,3 +82,16 @@ La prochaine revue utile associera des lectures pluralistes et des essais de com
 La vérification structurelle contrôle les 90 identifiants uniques, les 30 familles, les trois paliers par famille, les six questions par thème et par palier, l'alternance des thèmes, les préfixes 30/60/90, les champs requis, l'absence de propositions exactement dupliquées et la conservation exacte des 20 propositions publiées. Elle ne valide pas la neutralité des formulations ni la fidélité des preuves politiques.
 
 Les résultats des tests de l'application et des parcours navigateur relèvent de [OPINION_VERIFICATION.md](OPINION_VERIFICATION.md) et du [statut de livraison](HANDOFF_STATUS.md). La présente note ne prétend ni avoir réalisé une revue humaine ni avoir publié la nouvelle version.
+
+## Expliquer les questions en français courant
+
+Le premier paragraphe doit permettre de répondre sans ouvrir de rubrique ni connaître le vocabulaire politique. Nommer les personnes concernées, expliquer le terme qui bloque la lecture et, si besoin, donner un exemple concret. Le volet « Comprendre les enjeux » explique pourquoi on pourrait hésiter. Vérifier que l’exemple aide à comprendre la question entière et que les deux réponses restent défendables.
+
+Pour la question sur la proportionnelle, le calcul porte sur les dix sièges de l’exemple. Une réforme pourrait réserver une partie des sièges à ce calcul ou l’étendre à toute l’Assemblée. Le nombre exact dépendrait des règles choisies. [Élection des députés, Vie publique](https://www.vie-publique.fr/fiches/19585-elections-legislatives-comment-les-deputes-sont-ils-elus)
+
+Quelques références pour les définitions des parcours longs figurent ci-dessous.
+
+- [Salaire minimum, Service public](https://www.service-public.gouv.fr/particuliers/vosdroits/F2300)
+- [Participation de la France au commandement intégré, OTAN](https://www.nato.int/en/about-us/nato-history/history-by-theme/my-country-and-nato/france-and-nato)
+- [Revenu national brut, Insee](https://www.insee.fr/fr/metadonnees/definition/c2271)
+- [Commerce entre l’Union européenne et le Mercosur, Conseil de l’Union européenne](https://www.consilium.europa.eu/fr/infographics/eu-mercosur-trade/)

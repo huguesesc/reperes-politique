@@ -1,5 +1,9 @@
 # Handoff status — opinion questionnaire increment
 
+## Plain-language explanations · 29 November 2026
+
+The default explanation and optional discussion were rewritten in French for each of the 90 scored questions. Question 2 in the short path uses a ten-seat example and explains what agreement with a partial or full proportional system means. Question identities, scored statements, positions, and answer ordering retain their previously published values.
+
 ## Current release candidate · 29 November 2026
 
 The application now has separate comparison views for 11 parties and 11 campaign dossiers. The main bank has 155 eligible party positions and 81 eligible candidate positions. Three additional campaign mappings remain unresolved. The 90 original question identities and wording remain in place for existing responses. Programme-only comparisons use an explicit source register. The documentary appendix lists 102 party-review decisions.

@@ -1,5 +1,9 @@
 # Repères v0.3 — verification
 
+## Plain-language revision · 29 November 2026
+
+Compared the question bank with the preceding deployed commit. All 90 records changed only their context and tradeoff fields. All 84 tests and the production build passed. In the browser, the 30-question path displayed the ten-seat explanation for question 2 before answering, and its disclosure opened the example of a party finishing second in several districts. This was an editorial and functional check; reader interviews are still pending.
+
 ## Workshop and comparison increment · 29 November 2026
 
 The final build passed TypeScript and Vite. All 84 automated tests passed across five files. New checks cover the real-score sensitivity calculation against full re-scoring, eligibility gates, the published-plan filter, workshop corpus attribution and uniqueness, neutral answers, skips, export privacy, and selection-specific follow-up questions.
