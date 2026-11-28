@@ -17,7 +17,18 @@ The owner requested questions about underlying opinions and political reasoning,
 
 **73 automated tests passed**, covering the calculation, path scope, session safety and the real bank. TypeScript and production build passed. The browser traversed all 90 items through successive 30/60/90 journeys and verified reload, shortening/resumption, shared evidence, inactive-answer export, source explanations, keyboard selection, reset and responsive layouts. See [OPINION_VERIFICATION.md](OPINION_VERIFICATION.md) for exact checks and boundaries.
 
-The new source and build are prepared for publication to the existing owner-private Site and private GitHub repository. The v0.3 release identifiers will be recorded here after the deployment and GitHub writes succeed. The older v0.2 delivery record below remains historical evidence and is not proof of v0.3 publication.
+**Published successfully as Site version 2** at [Open Repères](https://reperes-politique-hugues.velvetprimrose8.chatgpt.site). The existing owner-private audience is preserved: one allowed owner, no groups and no editors. The matching source is published to private GitHub `main` and `feat/opinion-questionnaires`.
+
+### v0.3 release provenance
+
+- Site source commit: `501bddef70c7a75aef530acfbb9899b59c6eb6fd`.
+- GitHub application commit: [`fb0fcad`](https://github.com/huguesesc/reperes-politique/commit/fb0fcad38ce6be65d1cad95e98c21cdc3ccc6027).
+- Verified identical release tree: `6b7de5c09f4c13658e127cfc69be5984277baf36`.
+- Site version: `appgprj_6b0b1253c40081918b8d6eef72bb784a~appgver_6dc37f62b9ac81919c62ebed99413384` (version 2).
+- Successful deployment: `appgdep_6b0b560f0fb4819182af8ab100c8207a`.
+- Site project: `appgprj_6b0b1253c40081918b8d6eef72bb784a`.
+
+The terminal deployment status is `succeeded`; the saved version records the exact source commit above. Browser journeys were performed in the managed preview, not in an authenticated production session. This delivery record is a documentation-only update after the application release; the older v0.2 record below is retained as history. The Site source and GitHub have different commit histories, so the identical tree hash establishes matching application source at release.
 
 ## Essential limits and next work
 

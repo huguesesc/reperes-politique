@@ -6,7 +6,7 @@ Repères is an exploratory French political questionnaire. It asks about the pri
 
 Private repository: [huguesesc/reperes-politique](https://github.com/huguesesc/reperes-politique).
 
-Private Site: [Open Repères](https://reperes-politique-hugues.velvetprimrose8.chatgpt.site/). Access is protected by ChatGPT sign-in. **See [HANDOFF_STATUS.md](docs/HANDOFF_STATUS.md) for the release actually published, its identifiers and the checks performed.** The Site address alone does not establish that the working branch has been deployed.
+**Live private Site: [Open Repères](https://reperes-politique-hugues.velvetprimrose8.chatgpt.site).** The 30/60/90 questionnaire revision was published on 28 November 2026 as Site version 2. Access is protected by ChatGPT sign-in. [HANDOFF_STATUS.md](docs/HANDOFF_STATUS.md) records the exact release, source provenance and completed checks.
 
 ## Current direction: opinions first, traceable comparisons
 

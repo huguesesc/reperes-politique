@@ -50,4 +50,4 @@ The checks establish the recorded application behavior and structural data contr
 
 Evidence coverage is materially incomplete, particularly for comparisons among centre and right parties. See [OPINION_EVIDENCE.md](OPINION_EVIDENCE.md) for exact per-path coverage. No threshold was reduced to create more rankings. The results page received only path, scope and method compatibility changes; the fuller analytical redesign remains a later task requested by the owner.
 
-Publication is a separate step. A terminal deployment receipt establishes the live Site release; preview journeys must not be described as an authenticated production test. Exact source and GitHub provenance are recorded in the handoff after publication succeeds.
+Publication completed successfully as Site version 2; the saved version records the exact deployed source commit, and its terminal deployment status is `succeeded`. The matching application tree was published to private GitHub. These receipts establish publication; the preview journeys are not an authenticated production test. Exact source, tree, GitHub and deployment identifiers are recorded in [HANDOFF_STATUS.md](HANDOFF_STATUS.md).
