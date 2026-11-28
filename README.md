@@ -1,38 +1,60 @@
 # Repères
 
-**Research and agent handoff for a French political questionnaire.**
+**Vos idées, face aux programmes politiques français.**
 
-Private GitHub repository: [huguesesc/reperes-politique](https://github.com/huguesesc/reperes-politique).
+Repères is an exploratory French political questionnaire. It connects concrete policy questions with documented proposals so respondents can inspect agreements, disagreements and the sources behind them. The project covers domestic policy, Europe and international affairs, with particular attention to explaining differences among parties around the centre.
 
-Repères should help people compare their own policy views with proposals documented in French political programmes, understand areas of agreement and disagreement, and inspect the evidence. A particular interest is explaining differences among parties around the centre, while covering the wider political field, domestic policy, Europe and international affairs.
+Private repository: [huguesesc/reperes-politique](https://github.com/huguesesc/reperes-politique).
 
-This is a **documentation-only repository**, prepared on **28 November 2026** at Hugues's request. It contains the project background, programme-source research, methodological lessons, and assignments for the next local agent. The earlier prototype's implementation, dependencies, generated application, executable tests and Git history are not part of this repository.
+Configured private Site: [Repères preview](https://reperes-politique-hugues.velvetprimrose8.chatgpt.site) — **publication pending** at this documentation checkpoint.
 
-## Start here
+## Current stage
 
-Read [START_HERE.md](START_HERE.md) for the shortest route through the project. The [ready-to-paste agent prompt](NEXT_AGENT_PROMPT.md) starts the next assignment. Repository working rules are in [AGENTS.md](AGENTS.md).
+The owner authorized the website build on **28 November 2026**, after the initial documentation handoff. This repository now contains an original **React / Vite / TypeScript** implementation and its research background. The earlier instruction to prepare a handoff without the old prototype code describes the preceding stage; it does not prohibit this new implementation.
 
-| Document | What it answers |
+The first website baseline has **20 questions, five themes and 11 parties**. Respondents use five substantive answer levels, can skip separately, and compare **two to four actors**. The comparison uses the same answered, eligible questions for every selected actor. An overall index needs at least **eight common answers across three themes**. Local session storage, export and reset are part of the build.
+
+The corpus is exploratory. Primary evidence has received targeted assistant review; **independent human validation has not been completed**. Coverage remains too limited for many comparisons, particularly among the centre and right. Missing, ambiguous and historical evidence does not become a neutral position or a fabricated score. See [the current corpus notes](docs/WEB_CORPUS_NOTES.md) for actual coverage and review boundaries.
+
+Implementation, verification and deployment status are tracked in [HANDOFF_STATUS.md](docs/HANDOFF_STATUS.md). A configured Site URL is not yet a claim that a release has been published.
+
+## Run locally
+
+```sh
+npm install
+npm run dev
+```
+
+Open the local address printed by Vite. To run the calculation/session checks and create the production build:
+
+```sh
+npm test
+npm run build
+```
+
+The app reads `src/data/corpus.json`. The comparison and local session logic live in `src/domain/`. The [method document](docs/WEB_METHOD.md) explains the scale, evidence eligibility, topic weights, breadth rule and local persistence. Browser usability checks complement the automated checks; neither establishes political or scientific validity.
+
+## Project guide
+
+Start with [START_HERE.md](START_HERE.md). A [ready-to-paste prompt](NEXT_AGENT_PROMPT.md) is available for the next agent; repository working rules are in [AGENTS.md](AGENTS.md).
+
+| Document | Purpose |
 | --- | --- |
-| [Product background](docs/PRODUCT_BACKGROUND.md) | What are we building, for whom, and which requirements come from the user? |
-| [Programme sources](docs/PROGRAMME_SOURCES.md) | Which programmes and other source types were available at the research checkpoint? |
-| [Complete source register](docs/PROGRAMME_SOURCE_REGISTER.md) | What are the URLs, authors, dates, locators, statuses and gaps for all 78 document records? |
-| [Source review backlog](docs/SOURCE_REVIEW_BACKLOG.md) | Which documents need attention first, and what exactly remains unresolved? |
-| [Methodology and lessons](docs/METHODOLOGY_AND_LESSONS.md) | How did the earlier comparison work, what did its coverage reveal, and what can be revised? |
-| [12axes inspiration](docs/INSPIRATION_12AXES.md) | What is the reference project, which features are evidenced, and what could we learn? |
-| [Local agent reference-study task](docs/LOCAL_AGENT_REFERENCE_STUDY.md) | How should a local agent investigate the reference with REA, record evidence and develop original recommendations? |
-| [Implementation roadmap](docs/IMPLEMENTATION_ROADMAP.md) | What should follow the reference study, and what would count as a useful first increment? |
-| [Decisions and open questions](docs/DECISIONS_AND_OPEN_QUESTIONS.md) | What is settled, what is provisional, and which decisions genuinely need the owner? |
-| [Handoff status](docs/HANDOFF_STATUS.md) | What was completed, what is historical, and what must not be claimed as tested? |
+| [Current status](docs/HANDOFF_STATUS.md) | Implementation, verification, deployment and remaining work. |
+| [Website method](docs/WEB_METHOD.md) | What the current comparison calculates and when a score is withheld. |
+| [Website corpus notes](docs/WEB_CORPUS_NOTES.md) | Current questions, attribution, evidence coverage and editorial limits. |
+| [Website design](docs/WEB_DESIGN.md) | Original visual direction and user experience decisions. |
+| [Website verification](docs/WEB_VERIFICATION.md) | New automated and browser checks, corrections and verification limits. |
+| [Bounded reference findings](docs/WEB_REFERENCE_FINDINGS.md) | Documented lessons from 12axes and original adaptations for Repères. |
+| [Product background](docs/PRODUCT_BACKGROUND.md) | User goals and historical handoff context. |
+| [Programme sources](docs/PROGRAMME_SOURCES.md) / [full register](docs/PROGRAMME_SOURCE_REGISTER.md) | The November research inventory, source dates, authors and locators. |
+| [Source review backlog](docs/SOURCE_REVIEW_BACKLOG.md) | Specific research gaps and unresolved interpretations. |
+| [Earlier methodology and lessons](docs/METHODOLOGY_AND_LESSONS.md) | Findings from the archived pilot, separate from current verification. |
+| [12axes background](docs/INSPIRATION_12AXES.md) / [future full reference study](docs/LOCAL_AGENT_REFERENCE_STUDY.md) | Provenance, reuse boundaries and the deferred REA assignment. |
+| [Earlier roadmap](docs/IMPLEMENTATION_ROADMAP.md) / [decision background](docs/DECISIONS_AND_OPEN_QUESTIONS.md) | Planning context; current implementation decisions are recorded in the website documents. |
 
-## Dates and scope
+## Dates and next contributions
 
-- **Programme research:** checked through **27 November 2026**, covering 23 research dossiers, 78 document records and 89 evidence links. These include programmes, chapters, announcements, indexes and other evidence; they are not 78 complete manifestos.
-- **Earlier prototype evidence:** its scoring corpus was dated **13 November 2026**. Its lessons are retained as background, not as a runnable app or an approved future specification.
-- **Reference identification and this handoff:** prepared **28 November 2026**. A new preparation date does not mean every political source has been rechecked.
+The broader programme inventory was checked through **27 November 2026**: **23 research dossiers, 78 document records and 89 evidence links**, including chapters, announcements and indexes rather than 78 complete manifestos. The legacy prototype corpus was dated **13 November**. The new website and targeted source review began on **28 November**; that date does not imply that the entire inventory was rechecked.
 
-## First assignment
-
-Study the reference questionnaire's design and methodological choices, using the [local-agent brief](docs/LOCAL_AGENT_REFERENCE_STUDY.md). Produce an evidence-based account of useful ideas, limitations and original options for Repères. Then turn those findings and the programme evidence into a bounded implementation plan.
-
-Keep the repository private. Keep party, candidate, parliamentary-group and coalition authorship distinct. Preserve documented uncertainty without turning every unresolved detail into a blocker. The goal is a useful, understandable comparison grounded in sources, with a working increment as the next product milestone.
+Useful next contributions are targeted coverage improvements for the centre and right, independent review of question wording and source interpretations, methodological validation, and desktop/mobile/keyboard usability work. Keep actual authorship distinct across parties, candidates, parliamentary groups and coalitions. Preserve missing evidence and explain consequential changes to questions or scoring. The full REA study remains pending; no REA installation or execution is claimed.

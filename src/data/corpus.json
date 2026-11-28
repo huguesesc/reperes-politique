@@ -1,0 +1,2236 @@
+{
+  "version": "0.2.0-preview",
+  "checkedAt": "2026-11-28",
+  "researchCutoff": "2026-11-28",
+  "reviewStatus": "Corpus exploratoire relu par un assistant, sans validation humaine indépendante. Les notices historiques, conditionnelles ou ambiguës sont exclues du calcul.",
+  "topics": [
+    {
+      "id": "economy",
+      "title": "Économie et redistribution",
+      "shortTitle": "Économie",
+      "description": "Impôts, salaires, retraites et aides aux entreprises.",
+      "color": "#b35a45"
+    },
+    {
+      "id": "democracy",
+      "title": "Institutions et démocratie",
+      "shortTitle": "Démocratie",
+      "description": "Représentation, participation et répartition des pouvoirs.",
+      "color": "#687658"
+    },
+    {
+      "id": "ecology",
+      "title": "Écologie et énergie",
+      "shortTitle": "Écologie",
+      "description": "Électricité, agriculture, mobilité et planification.",
+      "color": "#348470"
+    },
+    {
+      "id": "society",
+      "title": "Société et libertés",
+      "shortTitle": "Société",
+      "description": "Séjour, droits sociaux, fin de vie et service militaire.",
+      "color": "#8d6e9b"
+    },
+    {
+      "id": "international",
+      "title": "Europe et relations internationales",
+      "shortTitle": "International",
+      "description": "Investissements européens, alliances, aide et commerce.",
+      "color": "#567792"
+    }
+  ],
+  "questions": [
+    {
+      "id": "E01",
+      "topicId": "economy",
+      "title": "Patrimoine et fiscalité",
+      "statement": "Faut-il rétablir un impôt sur la fortune incluant le patrimoine financier ?",
+      "context": "La proposition porte sur un impôt sur le patrimoine des ménages fortunés incluant les actifs financiers. Les seuils et taux demanderaient des questions supplémentaires.",
+      "tradeoff": "Le débat porte sur la redistribution du patrimoine, les recettes publiques et les effets sur l’investissement et la mobilité des capitaux.",
+      "sourceHint": "Soutien explicite à un impôt sur la fortune financière ou globale. Une taxe uniquement immobilière ne suffit pas. Ne pas déduire un refus d'un simple objectif de baisse des impôts."
+    },
+    {
+      "id": "E02",
+      "topicId": "economy",
+      "title": "Salaire minimum",
+      "statement": "Faut-il augmenter le SMIC au-delà de son indexation automatique ?",
+      "context": "Il s'agit d'une hausse décidée par les pouvoirs publics en plus de l'évolution automatique, sans fixer ici un montant.",
+      "tradeoff": "Une hausse vise le pouvoir d’achat des bas salaires ; son ampleur, son calendrier et son coût pour les employeurs restent à arbitrer.",
+      "sourceHint": "Une hausse discrétionnaire explicite est nécessaire. Une simple revalorisation automatique ou une hausse du salaire net par baisse de cotisations ne suffit pas."
+    },
+    {
+      "id": "E03",
+      "topicId": "economy",
+      "title": "Âge de la retraite",
+      "statement": "Faut-il fixer l'âge légal de départ à la retraite à 60 ans ?",
+      "context": "La proposition concerne l'âge minimum légal général. Les durées de cotisation, le montant des pensions et les départs anticipés sont des choix distincts.",
+      "tradeoff": "Un départ plus tôt accroît le temps passé à la retraite. Son financement dépend notamment des cotisations, de l’emploi et du niveau des pensions.",
+      "sourceHint": "60 ans pour la règle générale. Un départ à 60 ans réservé aux carrières longues ou à la pénibilité est conditionnel. Une règle générale explicitement supérieure est opposée à cette proposition."
+    },
+    {
+      "id": "E04",
+      "topicId": "economy",
+      "title": "Aides aux entreprises",
+      "statement": "Faut-il conditionner les aides publiques aux entreprises à des objectifs environnementaux ?",
+      "context": "Cela signifie subordonner une aide à des engagements environnementaux contrôlables. La proposition ne fixe pas le niveau global des aides.",
+      "tradeoff": "La conditionnalité permet d’orienter les financements publics ; elle exige des critères contrôlables et une capacité à suivre les engagements.",
+      "sourceHint": "Conditionnalité environnementale explicite des aides. Un simple encouragement à l'innovation ou un financement vert ciblé ne suffit pas."
+    },
+    {
+      "id": "I01",
+      "topicId": "democracy",
+      "title": "Représentation au Parlement",
+      "statement": "Faut-il introduire au moins une part de proportionnelle aux élections législatives ?",
+      "context": "Une part des sièges serait attribuée en fonction des voix recueillies par les listes. Cette question couvre aussi une proportionnelle intégrale, sans trancher la formule.",
+      "tradeoff": "La proportionnelle cherche à mieux représenter les votes. Le seuil, la taille des circonscriptions et la formation de majorités comptent aussi.",
+      "sourceHint": "Une proportionnelle partielle ou intégrale explicitement soutenue suffit. Ne pas inférer un seuil, une prime majoritaire ou un mode de découpage."
+    },
+    {
+      "id": "I02",
+      "topicId": "democracy",
+      "title": "Changement de République",
+      "statement": "Faut-il remplacer les institutions de la Ve République par une VIe République ?",
+      "context": "La question concerne un changement de cadre constitutionnel revendiqué comme une VIe République. Des réformes ponctuelles ne sont pas équivalentes.",
+      "tradeoff": "Changer de République engage la répartition des pouvoirs. Deux projets de VIe République peuvent proposer des institutions très différentes.",
+      "sourceHint": "Engagement explicite pour une VIe République. Une 'nouvelle République' ou une réforme de la Constitution sans contenu clair reste non codée."
+    },
+    {
+      "id": "I03",
+      "topicId": "democracy",
+      "title": "Initiative citoyenne",
+      "statement": "Faut-il créer un référendum d'initiative citoyenne au niveau national ?",
+      "context": "Des citoyens pourraient déclencher un référendum sous des conditions définies par la loi. Les seuils et domaines autorisés restent à préciser séparément.",
+      "tradeoff": "L’initiative citoyenne élargit l’accès au référendum. Les seuils de signatures, les sujets recevables et le contrôle constitutionnel restent à préciser.",
+      "sourceHint": "Initiative populaire nationale explicite. Un référendum décidé seulement par l'exécutif ou par des parlementaires ne suffit pas."
+    },
+    {
+      "id": "I04",
+      "topicId": "democracy",
+      "title": "Pouvoirs locaux",
+      "statement": "Faut-il transférer davantage de compétences aux collectivités territoriales ?",
+      "context": "Il s'agit de confier davantage de décisions aux communes, départements ou régions. Les modalités et le financement peuvent varier selon les propositions.",
+      "tradeoff": "Donner davantage de compétences locales ouvre des choix plus proches des territoires, avec la question des moyens et de l’égalité entre habitants.",
+      "sourceHint": "Transfert de compétences ou décentralisation explicitement proposé. Déconcentration des services de l'État seule ne suffit pas."
+    },
+    {
+      "id": "C01",
+      "topicId": "ecology",
+      "title": "Électricité nucléaire",
+      "statement": "Faut-il construire de nouveaux réacteurs nucléaires en France ?",
+      "context": "La question porte sur de nouveaux réacteurs. Elle est distincte de la prolongation des installations existantes et du niveau d'ambition climatique.",
+      "tradeoff": "La construction engage des investissements de long terme. Le calendrier, les coûts, les déchets et la place des autres énergies entrent dans le choix.",
+      "sourceHint": "Construction de réacteurs neufs explicitement soutenue ou rejetée. La prolongation du parc seule ne permet pas de coder une position."
+    },
+    {
+      "id": "C02",
+      "topicId": "ecology",
+      "title": "Pesticides",
+      "statement": "Faut-il interdire le glyphosate ?",
+      "context": "La proposition porte sur cette substance précise. Les délais, exceptions et aides à la transition doivent être conservés dans les positions des partis.",
+      "tradeoff": "Une interdiction vise à réduire l’exposition à ce produit. Les alternatives, l’accompagnement des exploitations et le délai d’application comptent.",
+      "sourceHint": "Une interdiction de cette substance ou de tous les herbicides concernés doit être explicite. Une réduction générale des pesticides ne suffit pas."
+    },
+    {
+      "id": "C03",
+      "topicId": "ecology",
+      "title": "Véhicules neufs",
+      "statement": "Faut-il mettre fin aux ventes de voitures neuves à essence et diesel à partir de 2035 ?",
+      "context": "La proposition concerne les voitures neuves, pas l'usage ou la revente des véhicules déjà en circulation. Le traitement des carburants de synthèse peut nécessiter une précision.",
+      "tradeoff": "Cette échéance oriente l’industrie et les achats vers d’autres motorisations ; elle pose aussi la question du prix et des infrastructures de recharge.",
+      "sourceHint": "Objectif 2035 explicitement soutenu ou contesté. Conserver les exceptions et ne pas confondre l'achat neuf et l'interdiction de circuler."
+    },
+    {
+      "id": "C04",
+      "topicId": "ecology",
+      "title": "Planification écologique",
+      "statement": "Faut-il instaurer une planification écologique nationale ?",
+      "context": "L'État fixerait des objectifs et organiserait les investissements de la transition dans plusieurs secteurs. Cette question ne tranche pas la propriété des entreprises.",
+      "tradeoff": "La planification coordonne des objectifs de long terme. Son caractère contraignant et la répartition des décisions entre État et territoires peuvent varier.",
+      "sourceHint": "Planification écologique nationale explicitement proposée. Un objectif sectoriel isolé ou une simple stratégie environnementale ne suffit pas."
+    },
+    {
+      "id": "S01",
+      "topicId": "society",
+      "title": "Travail et titre de séjour",
+      "statement": "Faut-il régulariser les travailleurs sans titre de séjour dans les métiers en tension ?",
+      "context": "La proposition vise l'accès à un titre de séjour pour des personnes déjà employées dans des secteurs qui peinent à recruter. Les critères individuels doivent être précisés.",
+      "tradeoff": "La mesure porte sur le séjour de personnes déjà au travail. Les critères, les preuves à fournir et la protection face aux employeurs restent à définir.",
+      "sourceHint": "Accès explicite à une régularisation pour ces travailleurs. Conserver les conditions. Une simple immigration de travail future ne répond pas à la question."
+    },
+    {
+      "id": "S02",
+      "topicId": "society",
+      "title": "Accès aux prestations",
+      "statement": "Faut-il réserver certaines prestations sociales aux seuls citoyens français ?",
+      "context": "Il s'agit d'une condition de nationalité française. Une condition de durée de résidence ou de cotisation est différente.",
+      "tradeoff": "Cette distinction ferait dépendre certains droits de la nationalité. Elle soulève le choix entre appartenance nationale, résidence et contribution.",
+      "sourceHint": "Exclusivité liée à la nationalité explicitement soutenue ou rejetée. Une durée de résidence ou une contribution préalable ne permet pas de coder un soutien."
+    },
+    {
+      "id": "S03",
+      "topicId": "society",
+      "title": "Fin de vie",
+      "statement": "Faut-il autoriser une aide active à mourir sous conditions ?",
+      "context": "La proposition porte sur une aide visant à provoquer le décès à la demande de la personne. Elle se distingue de l'arrêt des traitements et des soins palliatifs.",
+      "tradeoff": "Le débat articule autonomie personnelle, protection des personnes vulnérables, rôle des soignants et accès aux soins palliatifs.",
+      "sourceHint": "Position collective explicite sur aide active à mourir, euthanasie ou suicide assisté. Une liberté de vote ou des positions individuelles divergentes restent non scorables."
+    },
+    {
+      "id": "S04",
+      "topicId": "society",
+      "title": "Service militaire",
+      "statement": "Faut-il rétablir un service militaire obligatoire ?",
+      "context": "Il s'agit d'un service militaire imposé. Un service civique, un engagement volontaire ou un programme comportant seulement une formation militaire n'est pas automatiquement équivalent.",
+      "tradeoff": "Une obligation militaire mobiliserait une classe d’âge et des moyens de formation. Elle se distingue d’un service civil et d’un engagement volontaire.",
+      "sourceHint": "Service militaire obligatoire explicitement proposé ou rejeté. Service civique, SNU ou conscription écologique avec composante militaire : préserver les conditions, ne pas assimiler."
+    },
+    {
+      "id": "F01",
+      "topicId": "international",
+      "title": "Investissements européens",
+      "statement": "Faut-il financer des investissements européens par un emprunt commun de l'Union européenne ?",
+      "context": "L'Union européenne emprunterait collectivement pour financer des investissements. Les domaines, montants et modalités de remboursement peuvent faire l'objet de questions distinctes.",
+      "tradeoff": "Un emprunt commun permet de financer des projets à l’échelle européenne. Il implique de décider ensemble des priorités, garanties et remboursements.",
+      "sourceHint": "Emprunt commun européen explicite. Une hausse du budget européen ou une 'Europe forte' ne suffit pas."
+    },
+    {
+      "id": "F02",
+      "topicId": "international",
+      "title": "Alliance militaire",
+      "statement": "Faut-il sortir la France du commandement militaire intégré de l'OTAN ?",
+      "context": "La participation au commandement intégré est distincte de l'appartenance à l'alliance. La sortie de l'OTAN implique aussi cette sortie, mais les deux objectifs ne sont pas identiques.",
+      "tradeoff": "Le retrait concerne la chaîne de commandement militaire. Il est distinct d’une sortie de l’alliance et pose la question des coopérations de défense.",
+      "sourceHint": "Sortie explicite du commandement intégré ou de l'alliance. Une défense européenne autonome ne suffit pas à conclure à une sortie."
+    },
+    {
+      "id": "F03",
+      "topicId": "international",
+      "title": "Aide au développement",
+      "statement": "Faut-il consacrer 0,7 % du revenu national brut à l’aide publique au développement ?",
+      "context": "La proposition fixe un objectif de financement rapporté au revenu national. Elle ne choisit pas ici les pays bénéficiaires ni la répartition entre dons et prêts.",
+      "tradeoff": "Un objectif chiffré donne une trajectoire à la solidarité internationale. Il faut aussi décider de son calendrier, de son financement et des résultats attendus.",
+      "sourceHint": "Retenir un engagement explicite au seuil de 0,7 %. Une hausse ou une baisse budgétaire sans position sur ce seuil ne suffit pas. Le PNB dans un document est signalé comme tel."
+    },
+    {
+      "id": "F04",
+      "topicId": "international",
+      "title": "Commerce international",
+      "statement": "Faut-il s'opposer à l'accord de libre-échange entre l'Union européenne et le Mercosur ?",
+      "context": "La question vise cet accord commercial. Une opposition à sa version actuelle assortie de conditions pour un autre texte doit rester visible.",
+      "tradeoff": "Le choix engage l’ouverture commerciale, les débouchés exportateurs et les conditions de concurrence, notamment agricoles et environnementales.",
+      "sourceHint": "Opposition explicite à cet accord. Un souhait de garanties ou une opposition conditionnelle doit être conservé comme tel et reste non scorable tant que la condition n'est pas définie."
+    }
+  ],
+  "actors": [
+    {
+      "id": "renaissance",
+      "name": "Renaissance",
+      "shortName": "Renaissance",
+      "kind": "party",
+      "color": "#bd8b39",
+      "description": "Conventions thématiques du parti ; corpus partiel."
+    },
+    {
+      "id": "modem",
+      "name": "Mouvement démocrate",
+      "shortName": "MoDem",
+      "kind": "party",
+      "color": "#e18c45",
+      "description": "Textes du mouvement et contributions dont le statut collectif doit être distingué."
+    },
+    {
+      "id": "horizons",
+      "name": "Horizons",
+      "shortName": "Horizons",
+      "kind": "party",
+      "color": "#68879a",
+      "description": "Manifeste du parti ; propositions du candidat Édouard Philippe distinguées."
+    },
+    {
+      "id": "udi",
+      "name": "Union des démocrates et indépendants",
+      "shortName": "UDI",
+      "kind": "party",
+      "color": "#6689b9",
+      "description": "Positions thématiques du parti ; pas de programme complet identifié dans ce corpus."
+    },
+    {
+      "id": "pp",
+      "name": "Place publique",
+      "shortName": "Place publique",
+      "kind": "party",
+      "color": "#bd625f",
+      "description": "Projet collectif « Acte I », première étape programmatique."
+    },
+    {
+      "id": "ps",
+      "name": "Parti socialiste",
+      "shortName": "PS",
+      "kind": "party",
+      "color": "#d86d7d",
+      "description": "Projet socialiste adopté en juillet 2026."
+    },
+    {
+      "id": "lr",
+      "name": "Les Républicains",
+      "shortName": "LR",
+      "kind": "party",
+      "color": "#486496",
+      "description": "Propositions et décisions thématiques du parti."
+    },
+    {
+      "id": "eelv",
+      "name": "Les Écologistes",
+      "shortName": "Les Écologistes",
+      "kind": "party",
+      "color": "#63906c",
+      "description": "Programme des Écologistes, édition de juillet 2026."
+    },
+    {
+      "id": "pcf",
+      "name": "Parti communiste français",
+      "shortName": "PCF",
+      "kind": "party",
+      "color": "#b65753",
+      "description": "Résolutions et texte du 40e congrès ; documents de portée différente."
+    },
+    {
+      "id": "lfi",
+      "name": "La France insoumise",
+      "shortName": "LFI",
+      "kind": "party",
+      "color": "#b65d55",
+      "description": "L’Avenir en commun, édition de novembre 2026, revendiquée par LFI."
+    },
+    {
+      "id": "rn",
+      "name": "Rassemblement national",
+      "shortName": "RN",
+      "kind": "party",
+      "color": "#485c82",
+      "description": "Programmes de 2024 et prises de position plus récentes, datés séparément."
+    }
+  ],
+  "sources": [
+    {
+      "id": "lfi-2026-endorsement",
+      "title": "Annonce de publication de L’Avenir en commun pour 2027",
+      "url": "https://lafranceinsoumise.fr/2026/11/02/avenir-en-commun-nouvelle-france/",
+      "publisher": "La France insoumise",
+      "documentDate": "2026-11-02",
+      "checkedAt": "2026-11-28",
+      "kind": "policy",
+      "note": "LFI revendique explicitement ce programme de gouvernement le 2 novembre 2026 ; sortie du livre annoncée le 6 novembre."
+    },
+    {
+      "id": "lfi-2027-economy2",
+      "title": "Une économie au service des besoins, chapitre 2",
+      "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
+      "publisher": "La France insoumise / campagne Mélenchon 2027",
+      "documentDate": null,
+      "checkedAt": "2026-11-28",
+      "kind": "programme",
+      "note": "Édition et compléments de L’Avenir en commun liés à 2027. Date de publication propre à cette page non établie ; attribution collective documentée séparément."
+    },
+    {
+      "id": "lfi-2027-ecology1",
+      "title": "Pour une bifurcation écologique et sociale, chapitre 1",
+      "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre1",
+      "publisher": "La France insoumise / campagne Mélenchon 2027",
+      "documentDate": null,
+      "checkedAt": "2026-11-28",
+      "kind": "programme",
+      "note": "Édition et compléments de L’Avenir en commun liés à 2027. Date de publication propre à cette page non établie ; attribution collective documentée séparément."
+    },
+    {
+      "id": "lfi-2027-ecology2",
+      "title": "Pour une bifurcation écologique et sociale, chapitre 2",
+      "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre2",
+      "publisher": "La France insoumise / campagne Mélenchon 2027",
+      "documentDate": null,
+      "checkedAt": "2026-11-28",
+      "kind": "programme",
+      "note": "Édition et compléments de L’Avenir en commun liés à 2027. Date de publication propre à cette page non établie ; attribution collective documentée séparément."
+    },
+    {
+      "id": "lfi-2027-ecology3",
+      "title": "Pour une bifurcation écologique et sociale, chapitre 3",
+      "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+      "publisher": "La France insoumise / campagne Mélenchon 2027",
+      "documentDate": null,
+      "checkedAt": "2026-11-28",
+      "kind": "programme",
+      "note": "Édition et compléments de L’Avenir en commun liés à 2027. Date de publication propre à cette page non établie ; attribution collective documentée séparément."
+    },
+    {
+      "id": "lfi-2027-institutions1",
+      "title": "Fonder la 6e République, chapitre 1",
+      "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
+      "publisher": "La France insoumise / campagne Mélenchon 2027",
+      "documentDate": null,
+      "checkedAt": "2026-11-28",
+      "kind": "programme",
+      "note": "Édition et compléments de L’Avenir en commun liés à 2027. Date de publication propre à cette page non établie ; attribution collective documentée séparément."
+    },
+    {
+      "id": "lfi-2027-institutions3",
+      "title": "Fonder la 6e République, chapitre 3",
+      "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre3",
+      "publisher": "La France insoumise / campagne Mélenchon 2027",
+      "documentDate": null,
+      "checkedAt": "2026-11-13",
+      "kind": "programme",
+      "note": "Édition et compléments de L’Avenir en commun liés à 2027. Date de publication propre à cette page non établie ; attribution collective documentée séparément."
+    },
+    {
+      "id": "lfi-2027-social1",
+      "title": "Mettre en sécurité sociale, chapitre 1",
+      "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+      "publisher": "La France insoumise / campagne Mélenchon 2027",
+      "documentDate": null,
+      "checkedAt": "2026-11-28",
+      "kind": "programme",
+      "note": "Édition et compléments de L’Avenir en commun liés à 2027. Date de publication propre à cette page non établie ; attribution collective documentée séparément."
+    },
+    {
+      "id": "lfi-2027-social2",
+      "title": "Mettre en sécurité sociale, chapitre 2",
+      "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2",
+      "publisher": "La France insoumise / campagne Mélenchon 2027",
+      "documentDate": null,
+      "checkedAt": "2026-11-28",
+      "kind": "programme",
+      "note": "Édition et compléments de L’Avenir en commun liés à 2027. Date de publication propre à cette page non établie ; attribution collective documentée séparément."
+    },
+    {
+      "id": "lfi-2027-world1",
+      "title": "Un monde ordonné, chapitre 1",
+      "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre1",
+      "publisher": "La France insoumise / campagne Mélenchon 2027",
+      "documentDate": null,
+      "checkedAt": "2026-11-28",
+      "kind": "programme",
+      "note": "Édition et compléments de L’Avenir en commun liés à 2027. Date de publication propre à cette page non établie ; attribution collective documentée séparément."
+    },
+    {
+      "id": "lfi-2027-world2",
+      "title": "Un monde ordonné, chapitre 2",
+      "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2",
+      "publisher": "La France insoumise / campagne Mélenchon 2027",
+      "documentDate": null,
+      "checkedAt": "2026-11-28",
+      "kind": "programme",
+      "note": "Édition et compléments de L’Avenir en commun liés à 2027. Date de publication propre à cette page non établie ; attribution collective documentée séparément."
+    },
+    {
+      "id": "lfi-2027-world3",
+      "title": "Un monde ordonné, chapitre 3",
+      "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3",
+      "publisher": "La France insoumise / campagne Mélenchon 2027",
+      "documentDate": null,
+      "checkedAt": "2026-11-28",
+      "kind": "programme",
+      "note": "Édition et compléments de L’Avenir en commun liés à 2027. Date de publication propre à cette page non établie ; attribution collective documentée séparément."
+    },
+    {
+      "id": "lfi-2027-future2",
+      "title": "Le goût du futur, chapitre 2",
+      "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2/",
+      "publisher": "La France insoumise / campagne Mélenchon 2027",
+      "documentDate": null,
+      "checkedAt": "2026-11-13",
+      "kind": "programme",
+      "note": "Édition et compléments de L’Avenir en commun liés à 2027. Date de publication propre à cette page non établie ; attribution collective documentée séparément."
+    },
+    {
+      "id": "ps-2026-adoption",
+      "title": "Le projet socialiste adopté",
+      "url": "https://parti-socialiste.fr/actualites/le-projet-socialiste-adopte/",
+      "publisher": "Parti socialiste",
+      "documentDate": "2026-07-02",
+      "checkedAt": "2026-11-28",
+      "kind": "policy",
+      "note": "Annonce de l’adoption du projet national par le vote du 1er juillet 2026."
+    },
+    {
+      "id": "ps-project-libres",
+      "title": "Projet socialiste — Vivre libres",
+      "url": "https://projet-socialiste.fr/projet/vivre-libres/",
+      "publisher": "Parti socialiste",
+      "documentDate": null,
+      "checkedAt": "2026-11-28",
+      "kind": "programme",
+      "note": "Chapitre du projet adopté le 1er juillet 2026 ; annonce officielle du 2 juillet. Date propre de mise en ligne du chapitre non établie."
+    },
+    {
+      "id": "ps-project-societe",
+      "title": "Projet socialiste — Refaire société",
+      "url": "https://projet-socialiste.fr/projet/refaire-societe/",
+      "publisher": "Parti socialiste",
+      "documentDate": null,
+      "checkedAt": "2026-11-28",
+      "kind": "programme",
+      "note": "Chapitre du projet adopté le 1er juillet 2026 ; annonce officielle du 2 juillet. Date propre de mise en ligne du chapitre non établie."
+    },
+    {
+      "id": "ps-project-nature",
+      "title": "Projet socialiste — Vivre avec la nature",
+      "url": "https://projet-socialiste.fr/projet/vivre-avec-la-nature/",
+      "publisher": "Parti socialiste",
+      "documentDate": null,
+      "checkedAt": "2026-11-28",
+      "kind": "programme",
+      "note": "Chapitre du projet adopté le 1er juillet 2026 ; annonce officielle du 2 juillet. Date propre de mise en ligne du chapitre non établie."
+    },
+    {
+      "id": "ps-project-securites",
+      "title": "Projet socialiste — Être en sécurités",
+      "url": "https://projet-socialiste.fr/projet/etre-en-securites/",
+      "publisher": "Parti socialiste",
+      "documentDate": null,
+      "checkedAt": "2026-11-28",
+      "kind": "programme",
+      "note": "Chapitre du projet adopté le 1er juillet 2026 ; annonce officielle du 2 juillet. Date propre de mise en ligne du chapitre non établie."
+    },
+    {
+      "id": "ps-project-monde",
+      "title": "Projet socialiste — Pacifier le monde",
+      "url": "https://projet-socialiste.fr/projet/pacifier-le-monde/",
+      "publisher": "Parti socialiste",
+      "documentDate": null,
+      "checkedAt": "2026-11-28",
+      "kind": "programme",
+      "note": "Chapitre du projet adopté le 1er juillet 2026 ; annonce officielle du 2 juillet. Date propre de mise en ligne du chapitre non établie."
+    },
+    {
+      "id": "ps-mercosur-2025",
+      "title": "Mercosur : position officielle du Parti socialiste",
+      "url": "https://parti-socialiste.fr/communiques-de-presse/mercosur-un-accord-inacceptable-une-ligne-rouge-pour-lagriculture-et-le-climat/",
+      "publisher": "Parti socialiste",
+      "documentDate": "2025-12-22",
+      "checkedAt": "2026-11-28",
+      "kind": "policy",
+      "note": "Communiqué national sur l’accord UE-Mercosur."
+    },
+    {
+      "id": "eelv-project-2026",
+      "title": "Pour une prospérité écologique — programme de juillet 2026",
+      "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf",
+      "publisher": "Les Écologistes",
+      "documentDate": "2026-07",
+      "checkedAt": "2026-11-28",
+      "kind": "programme",
+      "note": "Le PDF porte la mention juillet 2026. Les livrets publiés ensuite ne sont pas intégrés dans cette première table de positions."
+    },
+    {
+      "id": "pp-acte1",
+      "title": "Acte I — Notre vision pour la France",
+      "url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf",
+      "publisher": "Place publique",
+      "documentDate": null,
+      "checkedAt": "2026-11-28",
+      "kind": "programme",
+      "note": "Première étape du projet collectif de Place publique. Date précise de publication non établie ; ne pas présenter ce texte comme un programme présidentiel définitif."
+    },
+    {
+      "id": "pcf-council-2026-05",
+      "title": "Résolution du Conseil national pour la paix et une vie digne",
+      "url": "https://www.pcf.fr/resolution_paix_vie_digne_mai_2026",
+      "publisher": "Parti communiste français",
+      "documentDate": "2026-05-09",
+      "checkedAt": "2026-11-28",
+      "kind": "policy",
+      "note": "Résolution officielle du Conseil national."
+    },
+    {
+      "id": "pcf-congress-2026",
+      "title": "CommunisteS 1095 — Texte adopté au 40e congrès",
+      "url": "https://assets.nationbuilder.com/pcf/pages/42499/attachments/original/1784128307/document_1095_CommunisteS_40e_Congre%CC%80s.pdf",
+      "publisher": "Parti communiste français",
+      "documentDate": "2026-07-15",
+      "checkedAt": "2026-11-28",
+      "kind": "manifesto",
+      "note": "Base commune adoptée au congrès de juillet 2026; seules les pages du texte adopté sont codées."
+    },
+    {
+      "id": "pcf-agriculture-2026",
+      "title": "Déclaration sur la loi agricole et la souveraineté alimentaire",
+      "url": "https://www.pcf.fr/reaction_loi_agricole2026",
+      "publisher": "Parti communiste français",
+      "documentDate": "2026-07-22",
+      "checkedAt": "2026-11-28",
+      "kind": "policy",
+      "note": "Communiqué national signé par le PCF."
+    },
+    {
+      "id": "lfi-2027-health-plan",
+      "title": "Reconstruire notre système de santé — plan thématique, édition 2027",
+      "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+      "publisher": "La France insoumise / campagne Mélenchon 2027",
+      "documentDate": null,
+      "checkedAt": "2026-11-28",
+      "kind": "programme",
+      "note": "Édition et compléments de L’Avenir en commun liés à 2027. Date de publication propre à cette page non établie ; attribution collective documentée séparément."
+    },
+    {
+      "id": "lfi-2027-health-attribution",
+      "title": "Présentation officielle du plan santé",
+      "url": "https://melenchon2027.fr/programme/plans-thematiques/sante/",
+      "publisher": "La France insoumise / campagne Mélenchon 2027",
+      "documentDate": null,
+      "checkedAt": "2026-11-28",
+      "kind": "programme",
+      "note": "Édition et compléments de L’Avenir en commun liés à 2027. Date de publication propre à cette page non établie ; attribution collective documentée séparément."
+    },
+    {
+      "id": "re-convention-economie-2025",
+      "title": "Pour une nouvelle donne économique et climatique",
+      "url": "https://doc.parti.re/Conventions-thematiques_Nouvelle-donne.pdf",
+      "publisher": "Renaissance",
+      "documentDate": "2025-07-21",
+      "checkedAt": "2026-11-28",
+      "kind": "policy",
+      "note": "Restitution nationale de conventions thématiques, publiée par le parti et liée depuis sa page principale."
+    },
+    {
+      "id": "modem-congres-2024",
+      "title": "Congrès de Blois 2024 — Livret de contributions",
+      "url": "https://www.mouvementdemocrate.fr/system/files/documents/C24_LivretContributions_Web_0.pdf",
+      "publisher": "Mouvement Démocrate",
+      "documentDate": null,
+      "checkedAt": "2026-11-13",
+      "kind": "policy",
+      "note": "Livret collectif du congrès 2024, accessible depuis les priorités du parti. Année explicite ; jour de publication non établi. Le titre indique des contributions."
+    },
+    {
+      "id": "modem-bayrou-congres-2024",
+      "title": "Congrès 2024 : discours de clôture de François Bayrou",
+      "url": "https://www.mouvementdemocrate.fr/actualites/congres-2024-discours-de-cloture-de-francois-bayrou-video-6808-video",
+      "publisher": "Mouvement Démocrate",
+      "documentDate": "2024-03-24",
+      "checkedAt": "2026-11-28",
+      "kind": "policy",
+      "note": "Discours du président au congrès du parti, transcription officielle."
+    },
+    {
+      "id": "modem-millienne-immigration-2023",
+      "title": "Bruno Millienne : pragmatisme et réalisme sur l’immigration",
+      "url": "https://www.mouvementdemocrate.fr/actualites/bruno-millienne-il-faut-etre-pragmatique-et-realiste-sur-limmigration-video-6469-video",
+      "publisher": "Mouvement Démocrate",
+      "documentDate": "2023-11-07",
+      "checkedAt": "2026-11-28",
+      "kind": "policy",
+      "note": "Prise de position du porte-parole identifiée comme telle par le parti. Entretien du 5 novembre, compte rendu publié le 7."
+    },
+    {
+      "id": "modem-fesneau-fortune-2025",
+      "title": "Marc Fesneau : proposition d’impôt sur la fortune improductive",
+      "url": "https://www.mouvementdemocrate.fr/actualites/marc-fesneau-nous-proposons-un-impot-sur-la-fortune-improductive-image-7951-image",
+      "publisher": "Mouvement Démocrate",
+      "documentDate": "2025-09-23",
+      "checkedAt": "2026-11-13",
+      "kind": "policy",
+      "note": "Entretien du premier vice-président du parti sur les propositions budgétaires du groupe Les Démocrates ; portée parlementaire explicitée."
+    },
+    {
+      "id": "modem-florennes-2023",
+      "title": "Isabelle Florennes : projet de loi immigration, référendum et glyphosate",
+      "url": "https://www.mouvementdemocrate.fr/actualites/isabelle-florennes-ce-projet-de-loi-immigration-est-tres-attendu-par-nos-compatriotes",
+      "publisher": "Mouvement Démocrate",
+      "documentDate": "2023-11-20",
+      "checkedAt": "2026-11-13",
+      "kind": "policy",
+      "note": "Compte rendu d’entretien de la porte-parole nationale."
+    },
+    {
+      "id": "modem-bayrou-fin-vie-2026",
+      "title": "François Bayrou : opposition personnelle au texte sur la fin de vie",
+      "url": "https://www.mouvementdemocrate.fr/actualites/francois-bayrou-je-naurais-pas-vote-ce-texte-sur-la-fin-de-vie-video-8400-video",
+      "publisher": "Mouvement Démocrate",
+      "documentDate": "2026-06-30",
+      "checkedAt": "2026-11-13",
+      "kind": "policy",
+      "note": "Entretien du président, répondant personnellement à une question sur son vote hypothétique."
+    },
+    {
+      "id": "horizons-manifeste",
+      "title": "Manifeste d’Horizons",
+      "url": "https://horizonsleparti.fr/le-manifeste/",
+      "publisher": "Horizons",
+      "documentDate": null,
+      "checkedAt": "2026-11-28",
+      "kind": "manifesto",
+      "note": "Charte nationale du parti actuellement publiée ; date originale non établie sur la page."
+    },
+    {
+      "id": "philippe-retraites-2027",
+      "title": "Avec Édouard 2027 — Retraites",
+      "url": "https://www.edouardphilippe.fr/programme/retraites",
+      "publisher": "Avec Édouard 2027",
+      "documentDate": null,
+      "checkedAt": "2026-11-13",
+      "kind": "candidate",
+      "note": "Programme du candidat Édouard Philippe, dernière mise à jour affichée le 12 novembre 2026. Pas une adoption collective d’Horizons démontrée."
+    },
+    {
+      "id": "philippe-energie-2027",
+      "title": "Avec Édouard 2027 — Énergie",
+      "url": "https://www.edouardphilippe.fr/programme/energie",
+      "publisher": "Avec Édouard 2027",
+      "documentDate": null,
+      "checkedAt": "2026-11-13",
+      "kind": "candidate",
+      "note": "Programme du candidat ; dernière mise à jour affichée le 12 novembre 2026."
+    },
+    {
+      "id": "philippe-defense-2027",
+      "title": "Avec Édouard 2027 — Défense",
+      "url": "https://www.edouardphilippe.fr/programme/defense",
+      "publisher": "Avec Édouard 2027",
+      "documentDate": null,
+      "checkedAt": "2026-11-13",
+      "kind": "candidate",
+      "note": "Programme du candidat ; dernière mise à jour affichée le 12 novembre 2026."
+    },
+    {
+      "id": "udi-proportionnelle-2025",
+      "title": "Consultation d’Hervé Marseille sur la proportionnelle",
+      "url": "https://parti-udi.fr/actualites/proportionnelle-francois-bayrou-premier-ministre-a-consulte-herve-marseille",
+      "publisher": "UDI",
+      "documentDate": "2025-05-30",
+      "checkedAt": "2026-11-28",
+      "kind": "policy",
+      "note": "Article attribué à UDI, présentant explicitement la préférence du parti."
+    },
+    {
+      "id": "udi-federalisme-2025",
+      "title": "Fédéralisme régional : la ligne de l’UDI",
+      "url": "https://parti-udi.fr/actualites/federalisme-regional-la-ligne-de-ludi-est-majoritaire",
+      "publisher": "UDI",
+      "documentDate": "2025-11-08",
+      "checkedAt": "2026-11-28",
+      "kind": "policy",
+      "note": "Article attribué à UDI et présentant une ligne collective."
+    },
+    {
+      "id": "udi-nucleaire-2023",
+      "title": "Trois questions sur le nucléaire à Éric Roux",
+      "url": "https://parti-udi.fr/actualites/3-questions-sur-le-nucleaire-a-eric-roux-secretaire-national-udi-a-lenergie",
+      "publisher": "UDI",
+      "documentDate": "2023-12-13",
+      "checkedAt": "2026-11-13",
+      "kind": "policy",
+      "note": "Entretien du secrétaire national à l’énergie présentant une vision de l’UDI."
+    },
+    {
+      "id": "udi-henno-fin-vie-2024",
+      "title": "Olivier Henno — Aide à mourir : une loi attendue",
+      "url": "https://parti-udi.fr/actualites/aide-a-mourir-une-loi-attendue-par-les-francais",
+      "publisher": "UDI",
+      "documentDate": "2024-04-22",
+      "checkedAt": "2026-11-13",
+      "kind": "policy",
+      "note": "Tribune personnelle d’Olivier Henno, secrétaire général ; aucune adoption collective attestée."
+    },
+    {
+      "id": "lr-proportionnelle-2025",
+      "title": "Le Bureau politique s’oppose à l’unanimité à la proportionnelle",
+      "url": "https://republicains.fr/actualites/2025/05/28/le-bureau-politique-des-republicains-soppose-a-lunanimite-a-la-proportionnelle/",
+      "publisher": "Les Républicains",
+      "documentDate": "2025-05-28",
+      "checkedAt": "2026-11-28",
+      "kind": "policy",
+      "note": "Communiqué du Bureau politique signé collectivement."
+    },
+    {
+      "id": "lr-electricite-2026",
+      "title": "Électricité : baisser la facture des Français",
+      "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Electricite_vFF070626.pdf",
+      "publisher": "Les Républicains",
+      "documentDate": null,
+      "checkedAt": "2026-11-13",
+      "kind": "programme",
+      "note": "Document officiel ; nouvelle récupération bloquée par la taille du PDF le 28 novembre 2026. La position associée reste historique et exclue du score."
+    },
+    {
+      "id": "lr-energie-2025",
+      "title": "Le plan pour l’énergie des dirigeants des Républicains",
+      "url": "https://republicains.fr/actualites/2025/07/02/rebatir-un-parc-nucleaire-et-stopper-le-financement-des-renouvelables-notre-plan-pour-lenergie/",
+      "publisher": "Les Républicains",
+      "documentDate": "2025-07-02",
+      "checkedAt": "2026-11-28",
+      "kind": "policy",
+      "note": "Position cosignée par le président et deux vice-présidents, publiée au nom du parti."
+    },
+    {
+      "id": "lr-logement-2026",
+      "title": "Loger les Français : mieux et moins cher",
+      "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf",
+      "publisher": "Les Républicains",
+      "documentDate": null,
+      "checkedAt": "2026-11-13",
+      "kind": "programme",
+      "note": "Livret national actuellement présenté par le parti ; date originale non établie."
+    },
+    {
+      "id": "lr-neuder-retraites-2025",
+      "title": "Yannick Neuder — Entretien sur les retraites",
+      "url": "https://republicains.fr/actualites/2025/11/14/retraites-cest-le-retour-du-reve-socialiste-des-annees-mitterrand/",
+      "publisher": "Les Républicains",
+      "documentDate": "2025-11-14",
+      "checkedAt": "2026-11-13",
+      "kind": "policy",
+      "note": "Entretien personnel du vice-président Yannick Neuder, repris sur le site."
+    },
+    {
+      "id": "lr-mercosur-2025",
+      "title": "Bruno Retailleau et les responsables LR s’opposent au Mercosur",
+      "url": "https://www.europe1.fr/politique/mercosur-le-patron-des-republicains-bruno-retailleau-appelle-emmanuel-macron-a-sortir-de-son-ambiguite-sur-le-traite-875297",
+      "publisher": "Europe 1",
+      "documentDate": "2025-12-16",
+      "checkedAt": "2026-11-13",
+      "kind": "report",
+      "note": "Compte rendu d’une prise de parole collective, avec déclaration directe du président sur la ligne du parti. Article mis à jour le 13 janvier 2026. Texte accessible dans l’index de recherche ; ouverture directe refusée (403)."
+    },
+    {
+      "id": "rn-legislatives-2024",
+      "title": "Projet du Rassemblement National — Législatives 2024",
+      "url": "https://rassemblementnational.fr/documents/202406-programme.pdf",
+      "publisher": "Rassemblement National",
+      "documentDate": null,
+      "checkedAt": "2026-11-13",
+      "kind": "programme",
+      "note": "Programme de 2024 du corpus antérieur. Nouvelle récupération impossible le 28 novembre 2026 ; positions conservées comme historiques et exclues du score."
+    },
+    {
+      "id": "rn-europe-2024",
+      "title": "Notre projet pour une Europe des nations",
+      "url": "https://www.rassemblementnational.fr/documents/202411-programme-europeennes.pdf",
+      "publisher": "Rassemblement National",
+      "documentDate": null,
+      "checkedAt": "2026-11-13",
+      "kind": "programme",
+      "note": "Programme de 2024 du corpus antérieur. Nouvelle récupération impossible le 28 novembre 2026 ; positions conservées comme historiques et exclues du score."
+    },
+    {
+      "id": "rn-budget-2026",
+      "title": "Contre-budget 2026",
+      "url": "https://www.rassemblementnational.fr/documents/GRN-CONTRE-BUDGET-2026.pdf",
+      "publisher": "Rassemblement National — groupe parlementaire",
+      "documentDate": "2025-10-23",
+      "checkedAt": "2026-11-13",
+      "kind": "policy",
+      "note": "Contre-budget du groupe parlementaire pour 2026, présenté en octobre 2025. Ne pas confondre avec le contre-budget 2027 ; historique, non scoré."
+    },
+    {
+      "id": "rn-proportionnelle",
+      "title": "Pour une démocratie réelle : proportionnelle",
+      "url": "https://rassemblementnational.fr/petition/pour-une-democratie-reelle-exigeons-la-proportionnelle-maintenant",
+      "publisher": "Rassemblement National",
+      "documentDate": null,
+      "checkedAt": "2026-11-28",
+      "kind": "policy",
+      "note": "Texte politique d’une pétition officielle ; date non affichée. Aucune signature ni transmission de données."
+    },
+    {
+      "id": "rn-mercosur",
+      "title": "Protégeons nos agriculteurs et notre souveraineté alimentaire",
+      "url": "https://rassemblementnational.fr/petition/protegeons-nos-agriculteurs-et-notre-souverainete-alimentaire",
+      "publisher": "Rassemblement National",
+      "documentDate": null,
+      "checkedAt": "2026-11-28",
+      "kind": "policy",
+      "note": "Texte politique officiel, date non affichée. Pétition consultée sans signature."
+    },
+    {
+      "id": "rn-party-budget-endorsement",
+      "title": "RN — Présentation du contre-budget 2026 dans le projet de gouvernement",
+      "url": "https://www.rassemblementnational.fr/",
+      "publisher": "Rassemblement National",
+      "documentDate": null,
+      "checkedAt": "2026-11-13",
+      "kind": "policy",
+      "note": "Ancienne référence à la page d’accueil, qui peut désormais présenter un autre millésime budgétaire. Ce lien dynamique ne valide aucune position actuelle."
+    }
+  ],
+  "positions": [
+    {
+      "actorId": "lfi",
+      "questionId": "E01",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "lfi-2027-economy2",
+        "lfi-2026-endorsement"
+      ],
+      "summary": "Rétablissement d’un ISF renforcé couvrant les grandes fortunes.",
+      "locator": "Mesures fiscales",
+      "reviewStatus": "assistant-reviewed",
+      "note": "Composante climatique prévue."
+    },
+    {
+      "actorId": "lfi",
+      "questionId": "E02",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "lfi-2027-economy2",
+        "lfi-2026-endorsement"
+      ],
+      "summary": "Relèvement immédiat du SMIC à 1 700 € net.",
+      "locator": "Mesures salariales",
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "actorId": "lfi",
+      "questionId": "E03",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "lfi-2027-social1",
+        "lfi-2026-endorsement"
+      ],
+      "summary": "Retour à un départ à 60 ans à taux plein.",
+      "locator": "Section retraites",
+      "reviewStatus": "assistant-reviewed",
+      "note": "Après 40 annuités; abrogation de la réforme à 64 ans."
+    },
+    {
+      "actorId": "lfi",
+      "questionId": "E04",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "lfi-2027-ecology2",
+        "lfi-2026-endorsement"
+      ],
+      "summary": "Les aides aux entreprises dépendent d’objectifs écologiques et sociaux.",
+      "locator": "Mesures industrielles",
+      "reviewStatus": "assistant-reviewed",
+      "note": "Remboursement prévu en cas de non-respect."
+    },
+    {
+      "actorId": "lfi",
+      "questionId": "I01",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "lfi-2027-institutions1",
+        "lfi-2026-endorsement"
+      ],
+      "summary": "Élection de l’Assemblée nationale à la proportionnelle.",
+      "locator": "Réforme parlementaire",
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "actorId": "lfi",
+      "questionId": "I02",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "lfi-2027-institutions1",
+        "lfi-2026-endorsement"
+      ],
+      "summary": "Constituante destinée à établir une VIe République.",
+      "locator": "Processus constituant",
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "actorId": "lfi",
+      "questionId": "I03",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "lfi-2027-institutions1",
+        "lfi-2026-endorsement"
+      ],
+      "summary": "Référendum citoyen permettant notamment de proposer ou abroger une loi.",
+      "locator": "Mesures de participation citoyenne",
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "actorId": "lfi",
+      "questionId": "I04",
+      "value": null,
+      "status": "unclear",
+      "sourceIds": [
+        "lfi-2027-institutions3",
+        "lfi-2026-endorsement"
+      ],
+      "summary": "Le texte réorganise communes et régions sans formule générale de transfert.",
+      "locator": "Organisation territoriale",
+      "reviewStatus": "historical",
+      "note": "Portée différente selon les compétences; ne pas déduire un transfert uniforme."
+    },
+    {
+      "actorId": "lfi",
+      "questionId": "C01",
+      "value": -1,
+      "status": "supported",
+      "sourceIds": [
+        "lfi-2027-ecology3",
+        "lfi-2026-endorsement"
+      ],
+      "summary": "Arrêt du programme de nouveaux EPR2.",
+      "locator": "Mesures énergétiques",
+      "reviewStatus": "assistant-reviewed",
+      "note": "Le traitement des réacteurs existants relève d’une trajectoire distincte."
+    },
+    {
+      "actorId": "lfi",
+      "questionId": "C04",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "lfi-2027-ecology1",
+        "lfi-2026-endorsement"
+      ],
+      "summary": "Lois et institutions organisant une planification écologique nationale.",
+      "locator": "Dispositif de planification",
+      "reviewStatus": "assistant-reviewed",
+      "note": "Déclinaison territoriale également prévue."
+    },
+    {
+      "actorId": "lfi",
+      "questionId": "S01",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "lfi-2027-world3",
+        "lfi-2026-endorsement"
+      ],
+      "summary": "Régularisation des travailleurs sans papiers.",
+      "locator": "Mesures migratoires",
+      "reviewStatus": "assistant-reviewed",
+      "note": "Proposition plus large que les seuls métiers en tension."
+    },
+    {
+      "actorId": "lfi",
+      "questionId": "S03",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "lfi-2027-social2",
+        "lfi-2026-endorsement"
+      ],
+      "summary": "Droit constitutionnel à l’assistance pour une fin de vie choisie.",
+      "locator": "Mesures relatives à la fin de vie",
+      "reviewStatus": "assistant-reviewed",
+      "note": "Accès aux soins palliatifs également garanti."
+    },
+    {
+      "actorId": "lfi",
+      "questionId": "S04",
+      "value": null,
+      "status": "conditional",
+      "sourceIds": [
+        "lfi-2027-future2",
+        "lfi-2026-endorsement"
+      ],
+      "summary": "Conscription écologique obligatoire comportant une formation militaire initiale.",
+      "locator": "Dernière section du chapitre",
+      "reviewStatus": "historical",
+      "note": "Objection de conscience prévue; spécialisation militaire volontaire. Ne correspond pas exactement au retour du service militaire classique."
+    },
+    {
+      "actorId": "lfi",
+      "questionId": "F02",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "lfi-2027-world2",
+        "lfi-2026-endorsement"
+      ],
+      "summary": "Retrait immédiat du commandement intégré de l’OTAN.",
+      "locator": "Mesures sur les alliances",
+      "reviewStatus": "assistant-reviewed",
+      "note": "Le programme prévoit ensuite une sortie de l’alliance."
+    },
+    {
+      "actorId": "lfi",
+      "questionId": "F03",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "lfi-2027-world3",
+        "lfi-2026-endorsement"
+      ],
+      "summary": "Objectif d’aide publique à 0,7 % du revenu national brut.",
+      "locator": "Coopérations internationales et Afrique",
+      "reviewStatus": "assistant-reviewed",
+      "note": "La question porte désormais sur le seuil explicite, sans supposer une variation par rapport à un budget de référence."
+    },
+    {
+      "actorId": "lfi",
+      "questionId": "F04",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "lfi-2027-world1",
+        "lfi-2026-endorsement"
+      ],
+      "summary": "Refus du Mercosur et mobilisation des moyens de blocage européens.",
+      "locator": "Politique commerciale européenne",
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "actorId": "ps",
+      "questionId": "E01",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "ps-project-societe"
+      ],
+      "summary": "La taxe Zucman proposée porte sur les grandes fortunes et comprend leurs participations financières ; elle répond au principe large de la question.",
+      "locator": "Refaire société > Imposer la justice fiscale > Rétablir la justice dans la fiscalité du patrimoine, deux premières propositions",
+      "reviewStatus": "assistant-reviewed",
+      "note": "Seuil de patrimoine de 100 millions d’euros, taux de 2 % ; paiement en actions prévu pour les patrimoines non liquides."
+    },
+    {
+      "actorId": "ps",
+      "questionId": "E02",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "ps-project-libres"
+      ],
+      "summary": "Relèvement proposé du SMIC à 1 690 € net.",
+      "locator": "Mesures salariales",
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "actorId": "ps",
+      "questionId": "E03",
+      "value": -1,
+      "status": "supported",
+      "sourceIds": [
+        "ps-project-libres"
+      ],
+      "summary": "Le projet conserve explicitement un âge légal général de 62 ans, supérieur au seuil de 60 ans posé dans la question.",
+      "locator": "Vivre libres > Pouvoir profiter de sa retraite > Propositions, premier point et paragraphe suivant",
+      "reviewStatus": "assistant-reviewed",
+      "note": "Abrogation de la réforme Borne ; système proposé avec 43 annuités et réductions liées à la pénibilité."
+    },
+    {
+      "actorId": "ps",
+      "questionId": "E04",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "ps-project-libres"
+      ],
+      "summary": "Aides aux entreprises subordonnées notamment à des critères environnementaux.",
+      "locator": "Politique industrielle",
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "actorId": "ps",
+      "questionId": "I01",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "ps-project-societe"
+      ],
+      "summary": "Proportionnelle législative inspirée du système allemand.",
+      "locator": "Réforme des institutions",
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "actorId": "ps",
+      "questionId": "I03",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "ps-project-societe"
+      ],
+      "summary": "Création d’un référendum d’initiative citoyenne.",
+      "locator": "Participation citoyenne",
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "actorId": "ps",
+      "questionId": "I04",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "ps-project-societe"
+      ],
+      "summary": "Compétences territoriales et pouvoirs réglementaires locaux élargis.",
+      "locator": "Décentralisation",
+      "reviewStatus": "assistant-reviewed",
+      "note": "Une nouvelle compétence alimentaire départementale est notamment proposée."
+    },
+    {
+      "actorId": "ps",
+      "questionId": "C01",
+      "value": null,
+      "status": "unclear",
+      "sourceIds": [
+        "ps-project-libres"
+      ],
+      "summary": "Renouvellement partiel du parc nucléaire évoqué.",
+      "locator": "Politique énergétique",
+      "reviewStatus": "historical",
+      "note": "Le passage ne précise pas assez la construction de nouveaux réacteurs pour coder la question."
+    },
+    {
+      "actorId": "ps",
+      "questionId": "C02",
+      "value": null,
+      "status": "conditional",
+      "sourceIds": [
+        "ps-project-libres"
+      ],
+      "summary": "Élimination des substances dangereuses, dont le glyphosate.",
+      "locator": "Agriculture et substances chimiques",
+      "reviewStatus": "historical",
+      "note": "Condition explicite d’informations crédibles sur leur dangerosité."
+    },
+    {
+      "actorId": "ps",
+      "questionId": "C04",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "ps-project-nature"
+      ],
+      "summary": "Planification écologique nationale articulée aux politiques territoriales.",
+      "locator": "Gouvernance de la transition",
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "actorId": "ps",
+      "questionId": "S03",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "ps-project-securites"
+      ],
+      "summary": "Loi sur le choix de sa fin de vie avec aide à mourir.",
+      "locator": "Organisation de la santé",
+      "reviewStatus": "assistant-reviewed",
+      "note": "Accompagnement des professionnels et prise en compte des directives anticipées."
+    },
+    {
+      "actorId": "ps",
+      "questionId": "F01",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "ps-project-libres"
+      ],
+      "summary": "Dettes communes pour des projets industriels européens.",
+      "locator": "Coopérations industrielles européennes",
+      "reviewStatus": "assistant-reviewed",
+      "note": "Emprunts ad hoc pour ces investissements."
+    },
+    {
+      "actorId": "ps",
+      "questionId": "F03",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "ps-project-monde"
+      ],
+      "summary": "Augmentation de l’APD jusqu’à 0,7 % du RNB.",
+      "locator": "Coopération internationale",
+      "reviewStatus": "assistant-reviewed",
+      "note": "Priorité aux dons."
+    },
+    {
+      "actorId": "ps",
+      "questionId": "F04",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "ps-mercosur-2025"
+      ],
+      "summary": "Opposition à l’accord et demande d’un veto français.",
+      "locator": "Premier paragraphe et appel au veto",
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "actorId": "eelv",
+      "questionId": "E01",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "eelv-project-2026"
+      ],
+      "summary": "ISF rétabli.",
+      "locator": "p.66, 17.1",
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "actorId": "eelv",
+      "questionId": "E02",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "eelv-project-2026"
+      ],
+      "summary": "SMIC porté à 2 000 € brut.",
+      "locator": "p.55, 13.1",
+      "reviewStatus": "assistant-reviewed",
+      "note": "Dès 2027."
+    },
+    {
+      "actorId": "eelv",
+      "questionId": "E03",
+      "value": null,
+      "status": "conditional",
+      "sourceIds": [
+        "eelv-project-2026"
+      ],
+      "summary": "62 ans; objectif de 60 ans.",
+      "locator": "p.116, 31.1",
+      "reviewStatus": "historical",
+      "note": "Carrières spécifiques prioritaires."
+    },
+    {
+      "actorId": "eelv",
+      "questionId": "E04",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "eelv-project-2026"
+      ],
+      "summary": "Aides conditionnées à des critères climatiques.",
+      "locator": "p.61, 15.7",
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "actorId": "eelv",
+      "questionId": "I01",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "eelv-project-2026"
+      ],
+      "summary": "Proportionnelle intégrale aux législatives.",
+      "locator": "p.162, 49.1",
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "actorId": "eelv",
+      "questionId": "I02",
+      "value": null,
+      "status": "unclear",
+      "sourceIds": [
+        "eelv-project-2026"
+      ],
+      "summary": "Constituante écologique.",
+      "locator": "p.159, 48.1",
+      "reviewStatus": "historical",
+      "note": "Appellation VIe non retenue."
+    },
+    {
+      "actorId": "eelv",
+      "questionId": "I03",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "eelv-project-2026"
+      ],
+      "summary": "RIC national de proposition ou d’abrogation.",
+      "locator": "p.161, 48.10",
+      "reviewStatus": "assistant-reviewed",
+      "note": "Contrôle de constitutionnalité."
+    },
+    {
+      "actorId": "eelv",
+      "questionId": "I04",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "eelv-project-2026"
+      ],
+      "summary": "Autonomies réglementaire et fiscale locales renforcées.",
+      "locator": "p.160, 48.6",
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "actorId": "eelv",
+      "questionId": "C01",
+      "value": -1,
+      "status": "supported",
+      "sourceIds": [
+        "eelv-project-2026"
+      ],
+      "summary": "Abandon des nouveaux EPR2 et SMR.",
+      "locator": "p.17, 1.7",
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "actorId": "eelv",
+      "questionId": "C03",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "eelv-project-2026"
+      ],
+      "summary": "Nouvelles voitures exclusivement sans émission dès 2035.",
+      "locator": "p.23, transport",
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "actorId": "eelv",
+      "questionId": "C04",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "eelv-project-2026"
+      ],
+      "summary": "Planification écologique nationale.",
+      "locator": "p.30, 5.4",
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "actorId": "eelv",
+      "questionId": "S01",
+      "value": null,
+      "status": "conditional",
+      "sourceIds": [
+        "eelv-project-2026"
+      ],
+      "summary": "Régularisation selon critères.",
+      "locator": "p.178, 56.2",
+      "reviewStatus": "historical",
+      "note": "Critères de séjour et travail."
+    },
+    {
+      "actorId": "eelv",
+      "questionId": "S03",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "eelv-project-2026"
+      ],
+      "summary": "Légalisation de l’aide active à mourir.",
+      "locator": "p.130, fin de vie",
+      "reviewStatus": "assistant-reviewed",
+      "note": "Encadrement légal."
+    },
+    {
+      "actorId": "eelv",
+      "questionId": "F01",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "eelv-project-2026"
+      ],
+      "summary": "Emprunts communs pour les investissements européens.",
+      "locator": "p.190, 60.5",
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "actorId": "eelv",
+      "questionId": "F03",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "eelv-project-2026"
+      ],
+      "summary": "Trajectoire vers une aide représentant 0,7 % du PNB.",
+      "locator": "p.205, 65.7",
+      "reviewStatus": "assistant-reviewed",
+      "note": "Le document emploie « PNB » ; les autres sources emploient « RNB »."
+    },
+    {
+      "actorId": "eelv",
+      "questionId": "F04",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "eelv-project-2026"
+      ],
+      "summary": "Refus de l’accord Mercosur.",
+      "locator": "p.64",
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "actorId": "pp",
+      "questionId": "E02",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "pp-acte1"
+      ],
+      "summary": "SMIC porté à 1 600 € net.",
+      "locator": "p.40, §16",
+      "reviewStatus": "assistant-reviewed",
+      "note": "Progressivement sur deux ans."
+    },
+    {
+      "actorId": "pp",
+      "questionId": "E03",
+      "value": null,
+      "status": "conditional",
+      "sourceIds": [
+        "pp-acte1"
+      ],
+      "summary": "Départs à 60 ans pour certaines carrières.",
+      "locator": "p.43, §19",
+      "reviewStatus": "historical",
+      "note": "Carrières pénibles uniquement."
+    },
+    {
+      "actorId": "pp",
+      "questionId": "I01",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "pp-acte1"
+      ],
+      "summary": "Proportionnelle législative.",
+      "locator": "p.46, §20",
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "actorId": "pp",
+      "questionId": "I02",
+      "value": null,
+      "status": "unclear",
+      "sourceIds": [
+        "pp-acte1"
+      ],
+      "summary": "Processus citoyen préparant une nouvelle constitution.",
+      "locator": "p.46, §20",
+      "reviewStatus": "assistant-reviewed",
+      "note": "VIe République non explicitée."
+    },
+    {
+      "actorId": "pp",
+      "questionId": "I03",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "pp-acte1"
+      ],
+      "summary": "Initiatives citoyennes permettant des référendums nationaux.",
+      "locator": "p.47, §21",
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "actorId": "pp",
+      "questionId": "I04",
+      "value": null,
+      "status": "unclear",
+      "sourceIds": [
+        "pp-acte1"
+      ],
+      "summary": "Pouvoirs fiscaux locaux accrus et compétences clarifiées.",
+      "locator": "p.47, §21",
+      "reviewStatus": "assistant-reviewed",
+      "note": "Pas de transfert général explicite."
+    },
+    {
+      "actorId": "pp",
+      "questionId": "C01",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "pp-acte1"
+      ],
+      "summary": "Construction de nouvelles unités nucléaires.",
+      "locator": "p.17, §6",
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "actorId": "pp",
+      "questionId": "S01",
+      "value": null,
+      "status": "conditional",
+      "sourceIds": [
+        "pp-acte1"
+      ],
+      "summary": "Simplification des régularisations, sans critères nouveaux suffisamment précisés.",
+      "locator": "p.82, chantier 41",
+      "reviewStatus": "historical",
+      "note": "Portée juridique incertaine ; exclu du calcul."
+    },
+    {
+      "actorId": "pp",
+      "questionId": "F01",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "pp-acte1"
+      ],
+      "summary": "Emprunt commun pour un fonds européen de défense.",
+      "locator": "p.11, §2",
+      "reviewStatus": "assistant-reviewed",
+      "note": "500 milliards d’euros."
+    },
+    {
+      "actorId": "pp",
+      "questionId": "F03",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "pp-acte1"
+      ],
+      "summary": "Programmation annuelle pour atteindre 0,7 % du RNB.",
+      "locator": "p.83, §42",
+      "reviewStatus": "assistant-reviewed",
+      "note": "Objectif progressif ; aucun calendrier précis codé ici."
+    },
+    {
+      "actorId": "pp",
+      "questionId": "F04",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "pp-acte1"
+      ],
+      "summary": "Opposition explicite à l’accord Mercosur.",
+      "locator": "p.34, §14",
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "actorId": "pcf",
+      "questionId": "E02",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "pcf-council-2026-05"
+      ],
+      "summary": "Hausse immédiate du SMIC de 5 %, puis objectif de 2 200 € brut.",
+      "locator": "Mesures salariales",
+      "reviewStatus": "assistant-reviewed",
+      "note": "Objectif annoncé de 2 200 € brut."
+    },
+    {
+      "actorId": "pcf",
+      "questionId": "E03",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "pcf-congress-2026"
+      ],
+      "summary": "Retraite à taux plein à 60 ans.",
+      "locator": "p. 28, section 1.5",
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "actorId": "pcf",
+      "questionId": "I01",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "pcf-congress-2026"
+      ],
+      "summary": "Proportionnelle pour assurer la représentation parlementaire.",
+      "locator": "p. 35, partie II",
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "actorId": "pcf",
+      "questionId": "I03",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "pcf-congress-2026"
+      ],
+      "summary": "Référendum d’initiative citoyenne encadré.",
+      "locator": "p. 35, partie II",
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "actorId": "pcf",
+      "questionId": "C01",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "pcf-council-2026-05"
+      ],
+      "summary": "Programme de nouveaux réacteurs nucléaires.",
+      "locator": "Mesures énergétiques",
+      "reviewStatus": "assistant-reviewed",
+      "note": "Développement des renouvelables également proposé."
+    },
+    {
+      "actorId": "pcf",
+      "questionId": "S01",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "pcf-congress-2026"
+      ],
+      "summary": "Régularisation des travailleurs sans papiers.",
+      "locator": "p. 39, partie II",
+      "reviewStatus": "assistant-reviewed",
+      "note": "Portée plus large que les seuls métiers en tension."
+    },
+    {
+      "actorId": "pcf",
+      "questionId": "F02",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "pcf-council-2026-05"
+      ],
+      "summary": "Sortie de l’OTAN proposée.",
+      "locator": "Paragraphe sur la sécurité collective",
+      "reviewStatus": "assistant-reviewed",
+      "note": "Portée plus large que le seul commandement intégré."
+    },
+    {
+      "actorId": "pcf",
+      "questionId": "F04",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "pcf-agriculture-2026"
+      ],
+      "summary": "Suspension de l’accord UE-Mercosur demandée.",
+      "locator": "Troisième paragraphe",
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "actorId": "lfi",
+      "questionId": "C02",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "lfi-2027-health-plan",
+        "lfi-2027-health-attribution",
+        "lfi-2026-endorsement"
+      ],
+      "summary": "Interdiction immédiate du glyphosate dans le plan santé.",
+      "locator": "p.29, section 2.5",
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "actorId": "pp",
+      "questionId": "C02",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "pp-acte1"
+      ],
+      "summary": "Interdiction du glyphosate.",
+      "locator": "p.35, chantier 15",
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "actorId": "renaissance",
+      "questionId": "C01",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "re-convention-economie-2025"
+      ],
+      "summary": "Prévoit 14 EPR et une accélération des petits réacteurs.",
+      "locator": "Page PDF 15",
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "actorId": "renaissance",
+      "questionId": "F01",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "re-convention-economie-2025"
+      ],
+      "summary": "Envisage une dette européenne pour financer le soutien européen à l’innovation.",
+      "locator": "Page PDF 18",
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "actorId": "renaissance",
+      "questionId": "I04",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "re-convention-economie-2025"
+      ],
+      "summary": "Propose de décentraliser MaPrimeRénov aux collectivités par expérimentation.",
+      "locator": "Page PDF 54",
+      "reviewStatus": "assistant-reviewed",
+      "note": "Transfert expérimental dans la rénovation énergétique, avec objectifs contractuels ; aucun transfert général déduit."
+    },
+    {
+      "actorId": "renaissance",
+      "questionId": "C04",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "re-convention-economie-2025"
+      ],
+      "summary": "Demande de préparer la planification écologique nationale pour 2030–2040.",
+      "locator": "Page PDF 56",
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "actorId": "renaissance",
+      "questionId": "E04",
+      "value": null,
+      "status": "conditional",
+      "sourceIds": [
+        "re-convention-economie-2025"
+      ],
+      "summary": "Conditionne certains avantages industriels à des objectifs climatiques.",
+      "locator": "Pages PDF 15 et 74",
+      "reviewStatus": "historical",
+      "note": "Champ sectoriel : électricité industrielle et avantages fiscaux des zones de transition. Ne démontre pas une conditionnalité générale de toutes les aides."
+    },
+    {
+      "actorId": "modem",
+      "questionId": "C01",
+      "value": null,
+      "status": "unclear",
+      "sourceIds": [
+        "modem-congres-2024"
+      ],
+      "summary": "Réaffirme la construction de nouveaux réacteurs avec les moyens industriels nécessaires.",
+      "locator": "Page imprimée 22 ; PDF 13",
+      "reviewStatus": "historical",
+      "note": "Livret de contributions au congrès : adoption collective de cette proposition à confirmer avant inclusion au calcul. Attribution collective ou portée non suffisante pour un score de parti."
+    },
+    {
+      "actorId": "modem",
+      "questionId": "I01",
+      "value": null,
+      "status": "unclear",
+      "sourceIds": [
+        "modem-congres-2024"
+      ],
+      "summary": "Défend une proportionnelle départementale ou un système mixte.",
+      "locator": "Page imprimée 39 ; PDF 21",
+      "reviewStatus": "historical",
+      "note": "Les modalités restent ouvertes ; les deux variantes comprennent une part proportionnelle. Livret de contributions au congrès : adoption collective de cette proposition à confirmer avant inclusion au calcul. Attribution collective ou portée non suffisante pour un score de parti."
+    },
+    {
+      "actorId": "modem",
+      "questionId": "I04",
+      "value": null,
+      "status": "conditional",
+      "sourceIds": [
+        "modem-congres-2024"
+      ],
+      "summary": "Souhaite davantage d’initiative locale et une organisation décentralisée.",
+      "locator": "Page imprimée 41 ; PDF 22",
+      "reviewStatus": "historical",
+      "note": "Le passage ne précise pas un nouveau transfert de compétences ; financement pluriannuel et adaptation locale ne suffisent pas à établir sa portée."
+    },
+    {
+      "actorId": "modem",
+      "questionId": "C04",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "modem-bayrou-congres-2024"
+      ],
+      "summary": "Le discours du congrès soutient explicitement la planification écologique.",
+      "locator": "Paragraphes précédant le chapitre consacré à la démocratie",
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "actorId": "modem",
+      "questionId": "S01",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "modem-millienne-immigration-2023"
+      ],
+      "summary": "Le porte-parole soutient des régularisations pour les travailleurs des métiers en tension.",
+      "locator": "Première section thématique",
+      "reviewStatus": "assistant-reviewed",
+      "note": "Examen individuel, activité déclarée, cotisations et intégration ; le soutien ne vaut pas régularisation automatique."
+    },
+    {
+      "actorId": "modem",
+      "questionId": "E01",
+      "value": null,
+      "status": "conditional",
+      "sourceIds": [
+        "modem-fesneau-fortune-2025"
+      ],
+      "summary": "Propose une fortune imposable élargie mais exclut le patrimoine productif.",
+      "locator": "Réponse sur la justice fiscale",
+      "reviewStatus": "historical",
+      "note": "L’assiette financière exacte et le caractère collectif du programme partisan nécessitent confirmation ; opposition à Zucman distincte de la question posée."
+    },
+    {
+      "actorId": "modem",
+      "questionId": "C02",
+      "value": null,
+      "status": "conditional",
+      "sourceIds": [
+        "modem-florennes-2023"
+      ],
+      "summary": "La porte-parole soutient la suppression lorsque des alternatives existent.",
+      "locator": "Section Glyphosate",
+      "reviewStatus": "historical",
+      "note": "Maintien envisagé pour les agriculteurs sans substitut ; pas d’interdiction générale établie."
+    },
+    {
+      "actorId": "modem",
+      "questionId": "I03",
+      "value": null,
+      "status": "unclear",
+      "sourceIds": [
+        "modem-florennes-2023"
+      ],
+      "summary": "Le texte traite du référendum d’initiative partagée, mécanisme différent du RIC.",
+      "locator": "Section Référendum d’initiative partagée",
+      "reviewStatus": "historical",
+      "note": "Ne pas convertir une position sur le RIP en position sur une initiative citoyenne autonome."
+    },
+    {
+      "actorId": "modem",
+      "questionId": "S03",
+      "value": null,
+      "status": "unclear",
+      "sourceIds": [
+        "modem-bayrou-fin-vie-2026"
+      ],
+      "summary": "Une opposition personnelle du président ne démontre pas une position collective du parti.",
+      "locator": "Première séquence consacrée à la fin de vie",
+      "reviewStatus": "historical",
+      "note": "Ni unanimité, ni consigne partisane établie dans cette source."
+    },
+    {
+      "actorId": "horizons",
+      "questionId": "I02",
+      "value": -1,
+      "status": "supported",
+      "sourceIds": [
+        "horizons-manifeste"
+      ],
+      "summary": "Le manifeste choisit explicitement le cadre institutionnel de la Ve République.",
+      "locator": "Principe 8",
+      "reviewStatus": "assistant-reviewed",
+      "note": "Codage fondé sur la défense explicite du régime existant ; le texte ne se prononce pas sur chaque réforme constitutionnelle."
+    },
+    {
+      "actorId": "horizons",
+      "questionId": "I04",
+      "value": null,
+      "status": "conditional",
+      "sourceIds": [
+        "horizons-manifeste"
+      ],
+      "summary": "Défend une République décentralisée et une répartition plus efficace des compétences.",
+      "locator": "Principe 8",
+      "reviewStatus": "assistant-reviewed",
+      "note": "Ne précise pas quelles compétences supplémentaires seraient transférées."
+    },
+    {
+      "actorId": "horizons",
+      "questionId": "E03",
+      "value": null,
+      "status": "unclear",
+      "sourceIds": [
+        "philippe-retraites-2027"
+      ],
+      "summary": "Philippe refuse personnellement l’âge général de 60 ans ; la source relève de sa candidature.",
+      "locator": "Question sur le refus de la retraite à 60 ans",
+      "reviewStatus": "historical",
+      "note": "Opposition du candidat documentée ; non transférée automatiquement au parti."
+    },
+    {
+      "actorId": "horizons",
+      "questionId": "C01",
+      "value": null,
+      "status": "unclear",
+      "sourceIds": [
+        "philippe-energie-2027"
+      ],
+      "summary": "Le programme du candidat prévoit quatorze nouveaux EPR.",
+      "locator": "Questions consacrées au nucléaire",
+      "reviewStatus": "historical",
+      "note": "Programme de Philippe ; adoption collective distincte non établie."
+    },
+    {
+      "actorId": "horizons",
+      "questionId": "S04",
+      "value": null,
+      "status": "unclear",
+      "sourceIds": [
+        "philippe-defense-2027"
+      ],
+      "summary": "La proposition du candidat ne vaut pas position collective du parti.",
+      "locator": "Questions sur le service militaire",
+      "reviewStatus": "historical",
+      "note": "L’ancienne description d’un service volontaire est obsolète. La page du candidat décrit un service national obligatoire avec une option civile ; cela ne suffit pas à établir un service militaire obligatoire."
+    },
+    {
+      "actorId": "udi",
+      "questionId": "I01",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "udi-proportionnelle-2025"
+      ],
+      "summary": "Les variantes présentées par le parti comportent toutes une part proportionnelle.",
+      "locator": "Paragraphes 3 à 5",
+      "reviewStatus": "assistant-reviewed",
+      "note": "Désaccord interne sur la formule, pas sur le principe minimal posé."
+    },
+    {
+      "actorId": "udi",
+      "questionId": "I04",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "udi-federalisme-2025"
+      ],
+      "summary": "Propose de confier notamment logement, santé et emploi à des parlements régionaux.",
+      "locator": "Premier paragraphe",
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "actorId": "udi",
+      "questionId": "C01",
+      "value": null,
+      "status": "unclear",
+      "sourceIds": [
+        "udi-nucleaire-2023"
+      ],
+      "summary": "Le soutien à la filière ne précise pas un programme français de nouveaux réacteurs.",
+      "locator": "Premières deux réponses",
+      "reviewStatus": "historical",
+      "note": "Ne pas assimiler une orientation industrielle favorable au nucléaire à un engagement précis de construction."
+    },
+    {
+      "actorId": "udi",
+      "questionId": "S03",
+      "value": null,
+      "status": "unclear",
+      "sourceIds": [
+        "udi-henno-fin-vie-2024"
+      ],
+      "summary": "La tribune d’un responsable ne suffit pas à établir la position collective.",
+      "locator": "Fin de la tribune",
+      "reviewStatus": "historical",
+      "note": "Sujet explicitement associé à la conscience individuelle."
+    },
+    {
+      "actorId": "lr",
+      "questionId": "I01",
+      "value": -1,
+      "status": "supported",
+      "sourceIds": [
+        "lr-proportionnelle-2025"
+      ],
+      "summary": "Opposition explicite et unanime du Bureau politique.",
+      "locator": "Premier paragraphe",
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "actorId": "lr",
+      "questionId": "C01",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "lr-electricite-2026"
+      ],
+      "summary": "Prévoit de mener à terme les six EPR2 déjà programmés.",
+      "locator": "Page PDF 13 ; proposition 2",
+      "reviewStatus": "historical",
+      "note": "Huit réacteurs supplémentaires subordonnés aux résultats des six premiers ; construction initiale soutenue explicitement."
+    },
+    {
+      "actorId": "lr",
+      "questionId": "C03",
+      "value": -1,
+      "status": "supported",
+      "sourceIds": [
+        "lr-energie-2025"
+      ],
+      "summary": "Les dirigeants demandent de sortir de la trajectoire imposant une technologie automobile en 2035.",
+      "locator": "Paragraphe suivant le principe de neutralité technologique",
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "actorId": "lr",
+      "questionId": "I04",
+      "value": null,
+      "status": "conditional",
+      "sourceIds": [
+        "lr-logement-2026"
+      ],
+      "summary": "Souhaite renforcer la décision des maires en matière d’urbanisme.",
+      "locator": "Pages PDF 11–16",
+      "reviewStatus": "historical",
+      "note": "Le texte réforme l’exercice d’une compétence existante ; un transfert général de compétences supplémentaires n’est pas établi."
+    },
+    {
+      "actorId": "lr",
+      "questionId": "E03",
+      "value": null,
+      "status": "unclear",
+      "sourceIds": [
+        "lr-neuder-retraites-2025"
+      ],
+      "summary": "Un vice-président critique les 60 ans, sans décision collective exposée ici.",
+      "locator": "Réponse évoquant le retour aux années Mitterrand",
+      "reviewStatus": "historical",
+      "note": "La publication sur le site ne suffit pas à transformer chaque opinion individuelle en programme du parti."
+    },
+    {
+      "actorId": "lr",
+      "questionId": "F04",
+      "value": null,
+      "status": "unclear",
+      "sourceIds": [
+        "lr-mercosur-2025"
+      ],
+      "summary": "Le président présente l’opposition au traité comme une position collective constante.",
+      "locator": "Déclaration devant les responsables parlementaires LR",
+      "reviewStatus": "historical",
+      "note": "Vérification primaire complémentaire souhaitable : le texte consultable est le compte rendu de presse, pas un communiqué. Attribution collective ou portée non suffisante pour un score de parti."
+    },
+    {
+      "actorId": "rn",
+      "questionId": "E01",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "rn-legislatives-2024"
+      ],
+      "summary": "Remplace l’IFI par un impôt sur la fortune financière.",
+      "locator": "Page imprimée 21 ; PDF 11",
+      "reviewStatus": "historical",
+      "note": "Soutien au principe d’imposer le patrimoine financier ; pas une reprise identique de l’ancien ISF."
+    },
+    {
+      "actorId": "rn",
+      "questionId": "E02",
+      "value": null,
+      "status": "unclear",
+      "sourceIds": [
+        "rn-legislatives-2024"
+      ],
+      "summary": "Propose des incitations aux hausses salariales, sans hausse discrétionnaire du SMIC précisée.",
+      "locator": "Page imprimée 14 ; PDF 8",
+      "reviewStatus": "historical"
+    },
+    {
+      "actorId": "rn",
+      "questionId": "E03",
+      "value": null,
+      "status": "unclear",
+      "sourceIds": [
+        "rn-legislatives-2024"
+      ],
+      "summary": "Annonce un système progressif selon carrière et pénibilité, sans âge général de 60 ans.",
+      "locator": "Page imprimée 14 ; PDF 8",
+      "reviewStatus": "historical"
+    },
+    {
+      "actorId": "rn",
+      "questionId": "I03",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "rn-legislatives-2024"
+      ],
+      "summary": "Prévoit un RIC législatif constitutionnel.",
+      "locator": "Page imprimée 15 ; PDF 8",
+      "reviewStatus": "historical"
+    },
+    {
+      "actorId": "rn",
+      "questionId": "I04",
+      "value": null,
+      "status": "unclear",
+      "sourceIds": [
+        "rn-legislatives-2024"
+      ],
+      "summary": "Souhaite renforcer les élus de proximité, sans préciser les transferts.",
+      "locator": "Page imprimée 18 ; PDF 10",
+      "reviewStatus": "historical"
+    },
+    {
+      "actorId": "rn",
+      "questionId": "C01",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "rn-legislatives-2024"
+      ],
+      "summary": "Prévoit une relance par des EPR, petits réacteurs et réacteurs rapides.",
+      "locator": "Page imprimée 15 ; PDF 8",
+      "reviewStatus": "historical"
+    },
+    {
+      "actorId": "rn",
+      "questionId": "C03",
+      "value": -1,
+      "status": "supported",
+      "sourceIds": [
+        "rn-legislatives-2024"
+      ],
+      "summary": "Demande d’abandonner l’interdiction des voitures thermiques en 2035.",
+      "locator": "Page imprimée 13 ; PDF 7",
+      "reviewStatus": "historical"
+    },
+    {
+      "actorId": "rn",
+      "questionId": "S02",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "rn-legislatives-2024"
+      ],
+      "summary": "Réserve les allocations familiales aux Français.",
+      "locator": "Page imprimée 11 ; PDF 6",
+      "reviewStatus": "historical",
+      "note": "D’autres prestations relèvent d’une durée de travail, distinction conservée."
+    },
+    {
+      "actorId": "rn",
+      "questionId": "F01",
+      "value": -1,
+      "status": "supported",
+      "sourceIds": [
+        "rn-europe-2024"
+      ],
+      "summary": "Demande l’arrêt des nouveaux emprunts souscrits par la Commission européenne.",
+      "locator": "Page imprimée 13 ; PDF 7",
+      "reviewStatus": "historical"
+    },
+    {
+      "actorId": "rn",
+      "questionId": "F03",
+      "value": null,
+      "status": "unclear",
+      "sourceIds": [
+        "rn-budget-2026",
+        "rn-party-budget-endorsement"
+      ],
+      "summary": "La baisse budgétaire archivée ne fixe pas une position sur le seuil de 0,7 %.",
+      "locator": "Page PDF 7 ; tableau des économies",
+      "reviewStatus": "historical",
+      "note": "Contre-budget du groupe pour 2026 : document historique distinct du contre-budget 2027. Exclu du calcul ; ni une baisse ni une hausse ne répondent seules au seuil demandé."
+    },
+    {
+      "actorId": "rn",
+      "questionId": "I01",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "rn-proportionnelle"
+      ],
+      "summary": "Le parti demande explicitement la proportionnelle aux législatives.",
+      "locator": "Titre et présentation",
+      "reviewStatus": "assistant-reviewed"
+    },
+    {
+      "actorId": "rn",
+      "questionId": "F04",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "rn-mercosur"
+      ],
+      "summary": "Demande l’abandon immédiat de l’accord.",
+      "locator": "Liste des demandes, premier point",
+      "reviewStatus": "assistant-reviewed"
+    }
+  ]
+}

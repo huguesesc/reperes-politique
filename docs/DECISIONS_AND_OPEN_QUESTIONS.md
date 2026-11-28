@@ -1,5 +1,9 @@
 # Decisions and open questions
 
+## Website implementation update — 28 November 2026
+
+The owner subsequently requested the website build. Its first implementation uses React, Vite and TypeScript, with 20 original questions in five themes and the 11-party exploratory corpus. It compares two to four explicitly selected parties, preserves the shared-evidence 8-question/3-theme threshold, and keeps responses in the browser with export and reset. The source repository and Site remain private. These are the current implementation decisions, open to justified revision; statements below about undecided technology or missing implementation authorization describe the earlier handoff.
+
 ## Established by the user's request
 
 - Build a French political questionnaire/programme comparator inspired by 12axes.

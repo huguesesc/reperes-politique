@@ -1,5 +1,7 @@
 # Repères — product background
 
+> **Update, 28 November 2026:** Hugues subsequently authorized building the website. The original React/Vite/TypeScript implementation is documented in [README](../README.md), [WEB_METHOD](WEB_METHOD.md) and [WEB_CORPUS_NOTES](WEB_CORPUS_NOTES.md). References below to a documentation-only delivery describe the preceding handoff, not the current implementation scope.
+
 Prepared **28 November 2026**. This document explains the project for a future local agent. It belongs to a documentation handoff; the earlier application's code and Git history are outside this repository.
 
 ## 1. The user's goal

@@ -2,15 +2,15 @@
 
 ## Current scope
 
-- This repository is a documentation-only handoff requested by Hugues on 28 November 2026. Do not assume application code, dependencies, tests or a development server are present.
-- Read `START_HERE.md`, `docs/HANDOFF_STATUS.md` and the active task brief before starting. Begin with the reference study unless the owner gives another assignment.
-- The documentation-only state applies to this handoff. A later explicit implementation assignment may add original application code; it should not be blocked by treating this sentence as a permanent prohibition.
+- Hugues explicitly authorized building the website on 28 November 2026, after the documentation handoff. This repository now contains an original React/Vite/TypeScript application and its research background.
+- Read `START_HERE.md`, `docs/HANDOFF_STATUS.md` and the active task brief before starting. Use `npm run dev`, `npm test` and `npm run build` for the application.
+- The requested full reference study remains a separate task. The implementation uses the scoped observations in `docs/WEB_REFERENCE_FINDINGS.md`; it does not claim that REA has been run.
 - Keep the repository private unless the owner explicitly changes its audience. Use a feature branch and a worktree for substantive changes; keep commits reviewable.
 
 ## Evidence and methodology
 
 - Distinguish user requirements, observed evidence, inference, proposals and unresolved questions.
-- The political-source research cutoff is 27 November 2026. Preserve retrieval, printed-document, publication, update and event dates separately; keep month precision and unknown dates.
+- The background source inventory was researched through 27 November 2026. The website corpus records its own later review date and cutoff. Preserve retrieval, printed-document, publication, update and event dates separately; keep month precision and unknown dates.
 - Research dossiers can group related material. Each document's actual author and endorsement evidence govern attribution. A candidate, party, coalition and parliamentary group are not interchangeable.
 - Never invent party positions, source dates, endorsement, publication completeness, human review or successful testing.
 - Use accessible primary sources and precise locators for scored positions. Keep conditional, conflicting, historical and insufficient evidence visible; do not replace it with a neutral score.
@@ -28,7 +28,7 @@
 
 ## Data and delivery
 
-- Future questionnaire responses should remain on the respondent's device by default, with export and reset. Do not add response telemetry by default.
+- Questionnaire responses remain on the respondent's device by default, with export and reset. Do not add response telemetry by default.
 - Preserve links, metadata, short original paraphrases and locators. Do not redistribute complete third-party programmes in the repository.
 - Link research claims to sources. Keep source observations distinct from independent assessments of legal or budget feasibility.
 - Do not send messages to third parties without explicit user authorization. Routine local edits, read-only research and the work specified in the active assignment do not require repeated permission.

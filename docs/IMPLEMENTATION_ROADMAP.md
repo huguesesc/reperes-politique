@@ -1,5 +1,7 @@
 # From reference study to an original first increment
 
+> **Update, 28 November 2026:** The owner has authorized implementation. The first original website uses React/Vite/TypeScript and the corpus/method in [WEB_CORPUS_NOTES](WEB_CORPUS_NOTES.md) and [WEB_METHOD](WEB_METHOD.md). The full REA study remains pending; the bounded reference observations are in [WEB_REFERENCE_FINDINGS](WEB_REFERENCE_FINDINGS.md). Earlier sequencing and authorization statements below record the preceding handoff and do not block the active build.
+
 This is a proposed delivery sequence, not a claim that implementation is included in this repository. The immediate assigned task is the [reference study](LOCAL_AGENT_REFERENCE_STUDY.md). The user can authorize the subsequent implementation in the local agent's active mission.
 
 ## 1. Finish a bounded reference study
