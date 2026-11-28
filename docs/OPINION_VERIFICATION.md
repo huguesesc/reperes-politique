@@ -51,3 +51,7 @@ The checks establish the recorded application behavior and structural data contr
 Evidence coverage is materially incomplete, particularly for comparisons among centre and right parties. See [OPINION_EVIDENCE.md](OPINION_EVIDENCE.md) for exact per-path coverage. No threshold was reduced to create more rankings. The results page received only path, scope and method compatibility changes; the fuller analytical redesign remains a later task requested by the owner.
 
 Publication completed successfully as Site version 2; the saved version records the exact deployed source commit, and its terminal deployment status is `succeeded`. The matching application tree was published to private GitHub. These receipts establish publication; the preview journeys are not an authenticated production test. Exact source, tree, GitHub and deployment identifiers are recorded in [HANDOFF_STATUS.md](HANDOFF_STATUS.md).
+
+## Evidence review branch, 28 November 2026
+
+The [document review and coverage table](EVIDENCE_REVIEW_2026-11-28.md) records the additional source readings and the four source-selection scenarios. Application validation for the data revision passed all 73 automated tests and the production build. These checks cover software behavior and data contracts. The new political mappings await independent editorial review.
