@@ -1,5 +1,13 @@
 # Repères v0.3 — verification
 
+## Workshop and comparison increment · 29 November 2026
+
+The final build passed TypeScript and Vite. All 84 automated tests passed across five files. New checks cover the real-score sensitivity calculation against full re-scoring, eligibility gates, the published-plan filter, workshop corpus attribution and uniqueness, neutral answers, skips, export privacy, and selection-specific follow-up questions.
+
+A browser walkthrough exercised the home link, the complete 12-item workshop, source views for both parties and campaigns, the export control and reset. A separate synthetic main-questionnaire session selected LFI and PS, verified the partial-coverage consensus message, followed the documented retirement disagreement into the 90-question path, answered it, and verified that it then appeared as a difference on the results page. No real respondent data or comprehension statistics were collected.
+
+## Earlier questionnaire increment
+
 Recorded on 28 November 2026 for the opinion questionnaire increment. The earlier 20-question release is documented separately in [WEB_VERIFICATION.md](WEB_VERIFICATION.md). Release identifiers and actual publication status belong in [HANDOFF_STATUS.md](HANDOFF_STATUS.md).
 
 ## Automated checks

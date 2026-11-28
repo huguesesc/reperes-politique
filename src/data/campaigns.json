@@ -1,0 +1,1681 @@
+{
+  "actors": [
+    {
+      "id": "cand-philippe",
+      "name": "Édouard Philippe",
+      "shortName": "Philippe",
+      "kind": "candidate",
+      "color": "#356681",
+      "description": "Programme présidentiel et réponses thématiques publiés par sa campagne."
+    },
+    {
+      "id": "cand-attal",
+      "name": "Gabriel Attal",
+      "shortName": "Attal",
+      "kind": "candidate",
+      "color": "#95662b",
+      "description": "Mesures présidentielles de Gabriel Attal sur les retraites et la politique européenne."
+    },
+    {
+      "id": "cand-retailleau",
+      "name": "Bruno Retailleau",
+      "shortName": "Retailleau",
+      "kind": "candidate",
+      "color": "#295783",
+      "description": "Projet présidentiel et réponses du candidat sur les retraites et l’énergie."
+    },
+    {
+      "id": "cand-lepen",
+      "name": "Marine Le Pen",
+      "shortName": "Le Pen",
+      "kind": "candidate",
+      "color": "#23466e",
+      "description": "Propositions de campagne sur le budget et les retraites. Les documents précisent les personnes qui les ont présentées avec elle."
+    },
+    {
+      "id": "cand-glucksmann",
+      "name": "Raphaël Glucksmann",
+      "shortName": "Glucksmann",
+      "kind": "candidate",
+      "color": "#976156",
+      "description": "Le plan écologique de sa campagne est cosigné avec Yannick Jadot."
+    },
+    {
+      "id": "cand-lisnard",
+      "name": "David Lisnard",
+      "shortName": "Lisnard",
+      "kind": "candidate",
+      "color": "#287972",
+      "description": "Projet de Nouvelle Énergie présenté comme porté par David Lisnard et tribune signée sur les retraites."
+    },
+    {
+      "id": "cand-tondelier",
+      "name": "Marine Tondelier",
+      "shortName": "Tondelier",
+      "kind": "candidate",
+      "color": "#458445",
+      "description": "Sa campagne présente le projet collectif des Écologistes, « 557 mesures », sous la rubrique « Le programme » et le complète par des livrets thématiques."
+    },
+    {
+      "id": "cand-zemmour",
+      "name": "Éric Zemmour",
+      "shortName": "Zemmour",
+      "kind": "candidate",
+      "color": "#484873",
+      "description": "Priorités publiées sur sa plateforme personnelle de campagne."
+    },
+    {
+      "id": "cand-melenchon",
+      "name": "Jean-Luc Mélenchon",
+      "shortName": "Mélenchon",
+      "kind": "candidate",
+      "color": "#ad3c42",
+      "description": "Sa campagne publie le programme collectif L’Avenir en commun et ses plans thématiques pour la présidentielle de 2027."
+    },
+    {
+      "id": "cand-dupont-aignan",
+      "name": "Nicolas Dupont-Aignan",
+      "shortName": "Dupont-Aignan",
+      "kind": "candidate",
+      "color": "#4c5983",
+      "description": "Projet économique présenté par le candidat avec plusieurs responsables de Debout la France."
+    },
+    {
+      "id": "cand-roussel",
+      "name": "Fabien Roussel",
+      "shortName": "Roussel",
+      "kind": "candidate",
+      "color": "#9b4144",
+      "description": "Discours prononcés par Fabien Roussel et publiés par le Parti communiste français en août et septembre 2026."
+    }
+  ],
+  "sources": [
+    {
+      "id": "camp-src-melenchon-platform",
+      "title": "Découvrir L’Avenir en commun",
+      "url": "https://melenchon2027.fr/programme/decouvrir",
+      "publisher": "Campagne de Jean-Luc Mélenchon",
+      "documentDate": null,
+      "checkedAt": "2026-11-28",
+      "kind": "Pièce d’attribution",
+      "note": "Le site présidentiel présente les chapitres du programme et les complète par des plans thématiques."
+    },
+    {
+      "id": "camp-src-tondelier-platform",
+      "title": "Le programme de Marine Tondelier",
+      "url": "https://marinetondelier.fr/",
+      "publisher": "Campagne de Marine Tondelier",
+      "documentDate": null,
+      "checkedAt": "2026-11-28",
+      "kind": "Pièce d’attribution",
+      "note": "Dans « Le programme », le lien « 557 mesures » renvoie au Projet 2027 des Écologistes."
+    },
+    {
+      "id": "camp-src-tondelier-travail",
+      "title": "Les livrets thématiques de Marine Tondelier",
+      "url": "https://marinetondelier.fr/livrets-thematiques",
+      "publisher": "Campagne de Marine Tondelier",
+      "documentDate": null,
+      "checkedAt": "2026-11-28",
+      "kind": "candidate",
+      "note": "Le livret sur le travail précise le niveau de SMIC brut proposé pour 2027."
+    },
+    {
+      "id": "camp-src-nda-attribution",
+      "title": "Conférence de presse sur le projet économique",
+      "url": "https://www.debout-la-france.fr/evenement/conference-de-presse-sur-le-projet-economique-le-12-11-2026/",
+      "publisher": "Debout la France",
+      "documentDate": null,
+      "checkedAt": "2026-11-28",
+      "kind": "Pièce d’attribution",
+      "note": "Présentation du projet par Nicolas Dupont-Aignan et ses co-présentateurs le 12 novembre 2026."
+    },
+    {
+      "id": "camp-src-retailleau-faq",
+      "title": "Les réponses de Bruno Retailleau sur son projet",
+      "url": "https://www.avecretailleau.fr/projet/faq",
+      "publisher": "Campagne de Bruno Retailleau",
+      "documentDate": null,
+      "checkedAt": "2026-11-28",
+      "kind": "candidate",
+      "note": "Les réponses 6 et 10 mentionnent la relance des six EPR2."
+    },
+    {
+      "id": "camp-src-lepen-budget",
+      "title": "Plan de redressement budgétaire",
+      "url": "https://www.marinelepen.com/actualites/marine-le-pen-presente-un-plan-de-redressement-budgetaire-pour-la-france",
+      "publisher": "Campagne de Marine Le Pen",
+      "documentDate": null,
+      "checkedAt": "2026-11-28",
+      "kind": "candidate",
+      "note": "Présentation de Marine Le Pen avec Jordan Bardella et Jean-Philippe Tanguy."
+    },
+    {
+      "id": "camp-src-philippe-logement",
+      "title": "Programme logement",
+      "url": "https://www.edouardphilippe.fr/programme/logement",
+      "publisher": "Campagne d’Édouard Philippe",
+      "documentDate": null,
+      "checkedAt": "2026-11-28",
+      "kind": "candidate",
+      "note": "Mise à jour affichée le 20 novembre 2026."
+    },
+    {
+      "id": "camp-src-philippe-budget",
+      "title": "Programme de finances publiques",
+      "url": "https://www.edouardphilippe.fr/programme/comptes-publics",
+      "publisher": "Campagne d’Édouard Philippe",
+      "documentDate": null,
+      "checkedAt": "2026-11-28",
+      "kind": "candidate",
+      "note": "Mise à jour affichée le 18 novembre 2026."
+    },
+    {
+      "id": "camp-src-reconquete-02",
+      "title": "Nos priorités pour les Français",
+      "url": "https://www.ericzemmour.fr/priorites",
+      "publisher": "Éric Zemmour",
+      "documentDate": null,
+      "checkedAt": "2026-11-28",
+      "kind": "Priorités du candidat",
+      "note": ""
+    },
+    {
+      "id": "camp-src-philippe-defense-2027",
+      "title": "Avec Édouard 2027 — Défense",
+      "url": "https://www.edouardphilippe.fr/programme/defense",
+      "publisher": "Avec Édouard 2027",
+      "documentDate": null,
+      "checkedAt": "2026-11-13",
+      "kind": "candidate",
+      "note": "Programme du candidat ; dernière mise à jour affichée le 12 novembre 2026."
+    },
+    {
+      "id": "camp-src-philippe-energie-2027",
+      "title": "Avec Édouard 2027 — Énergie",
+      "url": "https://www.edouardphilippe.fr/programme/energie",
+      "publisher": "Avec Édouard 2027",
+      "documentDate": null,
+      "checkedAt": "2026-11-13",
+      "kind": "candidate",
+      "note": "Programme du candidat ; dernière mise à jour affichée le 12 novembre 2026."
+    },
+    {
+      "id": "camp-src-philippe-retraites-2027",
+      "title": "Avec Édouard 2027 — Retraites",
+      "url": "https://www.edouardphilippe.fr/programme/retraites",
+      "publisher": "Avec Édouard 2027",
+      "documentDate": null,
+      "checkedAt": "2026-11-13",
+      "kind": "candidate",
+      "note": "Programme du candidat Édouard Philippe, dernière mise à jour affichée le 12 novembre 2026. Pas une adoption collective d’Horizons démontrée."
+    },
+    {
+      "id": "camp-src-bruno-retailleau-06",
+      "title": "Pouvoir partir dès 63 ans, à 65 ans pour un taux plein garanti",
+      "url": "https://www.avecretailleau.fr/projet/mesure/d",
+      "publisher": "Bruno Retailleau",
+      "documentDate": null,
+      "checkedAt": "2026-11-28",
+      "kind": "candidate",
+      "note": ""
+    },
+    {
+      "id": "camp-src-marine-le-pen-01",
+      "title": "Marine Le Pen présente sa réforme pour réparer le système de retraites",
+      "url": "https://www.marinelepen.com/actualites/marine-le-pen-presente-sa-reforme-pour-reparer-le-systeme-de-retraites",
+      "publisher": "Marine Le Pen, avec Jordan Bardella et Jean-Philippe Tanguy",
+      "documentDate": "2026-11-24",
+      "checkedAt": "2026-11-28",
+      "kind": "candidate",
+      "note": ""
+    },
+    {
+      "id": "camp-src-att-ia",
+      "title": "Politique européenne commune de l’IA",
+      "url": "https://attalpresident.fr/programme/mesures/politique-ia-europeenne-commune",
+      "publisher": "Campagne Gabriel Attal",
+      "documentDate": null,
+      "checkedAt": "2026-11-28",
+      "kind": "candidate",
+      "note": ""
+    },
+    {
+      "id": "camp-src-att-ret",
+      "title": "Retraites – durée de cotisation",
+      "url": "https://attalpresident.fr/programme/mesures/retraite-duree-cotisation",
+      "publisher": "Campagne Gabriel Attal",
+      "documentDate": null,
+      "checkedAt": "2026-11-28",
+      "kind": "candidate",
+      "note": ""
+    },
+    {
+      "id": "camp-src-glucksmann-01",
+      "title": "Révolution écologique — les premiers 100 jours, première partie",
+      "url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf",
+      "publisher": "Raphaël Glucksmann et Yannick Jadot",
+      "documentDate": null,
+      "checkedAt": "2026-11-28",
+      "kind": "candidate",
+      "note": "Plan écologique présenté conjointement par Raphaël Glucksmann et Yannick Jadot en novembre 2026."
+    },
+    {
+      "id": "camp-src-david-lisnard-01",
+      "title": "Pour une réforme des retraites qui réconcilie les générations",
+      "url": "https://www.unenouvelleenergie.fr/pour-une-reforme-des-retraites-qui-reconcilie-les-generations/",
+      "publisher": "David Lisnard",
+      "documentDate": "2026-11-17",
+      "checkedAt": "2026-11-28",
+      "kind": "Tribune signée",
+      "note": ""
+    },
+    {
+      "id": "camp-src-lfi-2027-economy2",
+      "title": "Une économie au service des besoins, chapitre 2",
+      "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
+      "publisher": "La France insoumise / campagne Mélenchon 2027",
+      "documentDate": null,
+      "checkedAt": "2026-11-28",
+      "kind": "programme",
+      "note": "Édition et compléments de L’Avenir en commun liés à 2027. Date de publication propre à cette page non établie ; attribution collective documentée séparément."
+    },
+    {
+      "id": "camp-src-lfi-2027-social1",
+      "title": "Mettre en sécurité sociale, chapitre 1",
+      "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre1",
+      "publisher": "La France insoumise / campagne Mélenchon 2027",
+      "documentDate": null,
+      "checkedAt": "2026-11-28",
+      "kind": "programme",
+      "note": "Édition et compléments de L’Avenir en commun liés à 2027. Date de publication propre à cette page non établie ; attribution collective documentée séparément."
+    },
+    {
+      "id": "camp-src-lfi-2027-ecology2",
+      "title": "Pour une bifurcation écologique et sociale, chapitre 2",
+      "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre2",
+      "publisher": "La France insoumise / campagne Mélenchon 2027",
+      "documentDate": null,
+      "checkedAt": "2026-11-28",
+      "kind": "programme",
+      "note": "Édition et compléments de L’Avenir en commun liés à 2027. Date de publication propre à cette page non établie ; attribution collective documentée séparément."
+    },
+    {
+      "id": "camp-src-lfi-2027-institutions1",
+      "title": "Fonder la 6e République, chapitre 1",
+      "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre1",
+      "publisher": "La France insoumise / campagne Mélenchon 2027",
+      "documentDate": null,
+      "checkedAt": "2026-11-28",
+      "kind": "programme",
+      "note": "Édition et compléments de L’Avenir en commun liés à 2027. Date de publication propre à cette page non établie ; attribution collective documentée séparément."
+    },
+    {
+      "id": "camp-src-lfi-2027-ecology3",
+      "title": "Pour une bifurcation écologique et sociale, chapitre 3",
+      "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+      "publisher": "La France insoumise / campagne Mélenchon 2027",
+      "documentDate": null,
+      "checkedAt": "2026-11-28",
+      "kind": "programme",
+      "note": "Édition et compléments de L’Avenir en commun liés à 2027. Date de publication propre à cette page non établie ; attribution collective documentée séparément."
+    },
+    {
+      "id": "camp-src-lfi-2027-ecology1",
+      "title": "Pour une bifurcation écologique et sociale, chapitre 1",
+      "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre1",
+      "publisher": "La France insoumise / campagne Mélenchon 2027",
+      "documentDate": null,
+      "checkedAt": "2026-11-28",
+      "kind": "programme",
+      "note": "Édition et compléments de L’Avenir en commun liés à 2027. Date de publication propre à cette page non établie ; attribution collective documentée séparément."
+    },
+    {
+      "id": "camp-src-lfi-2027-world3",
+      "title": "Un monde ordonné, chapitre 3",
+      "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre3",
+      "publisher": "La France insoumise / campagne Mélenchon 2027",
+      "documentDate": null,
+      "checkedAt": "2026-11-28",
+      "kind": "programme",
+      "note": "Édition et compléments de L’Avenir en commun liés à 2027. Date de publication propre à cette page non établie ; attribution collective documentée séparément."
+    },
+    {
+      "id": "camp-src-lfi-2027-social2",
+      "title": "Mettre en sécurité sociale, chapitre 2",
+      "url": "https://melenchon2027.fr/programme/livre/mettre-en-securite-sociale/chapitre2",
+      "publisher": "La France insoumise / campagne Mélenchon 2027",
+      "documentDate": null,
+      "checkedAt": "2026-11-28",
+      "kind": "programme",
+      "note": "Édition et compléments de L’Avenir en commun liés à 2027. Date de publication propre à cette page non établie ; attribution collective documentée séparément."
+    },
+    {
+      "id": "camp-src-lfi-2027-world2",
+      "title": "Un monde ordonné, chapitre 2",
+      "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre2",
+      "publisher": "La France insoumise / campagne Mélenchon 2027",
+      "documentDate": null,
+      "checkedAt": "2026-11-28",
+      "kind": "programme",
+      "note": "Édition et compléments de L’Avenir en commun liés à 2027. Date de publication propre à cette page non établie ; attribution collective documentée séparément."
+    },
+    {
+      "id": "camp-src-lfi-2027-world1",
+      "title": "Un monde ordonné, chapitre 1",
+      "url": "https://melenchon2027.fr/programme/livre/un-monde-ordonne/chapitre1",
+      "publisher": "La France insoumise / campagne Mélenchon 2027",
+      "documentDate": null,
+      "checkedAt": "2026-11-28",
+      "kind": "programme",
+      "note": "Édition et compléments de L’Avenir en commun liés à 2027. Date de publication propre à cette page non établie ; attribution collective documentée séparément."
+    },
+    {
+      "id": "camp-src-eelv-project-2026",
+      "title": "Pour une prospérité écologique — programme de juillet 2026",
+      "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf",
+      "publisher": "Les Écologistes",
+      "documentDate": "2026-07",
+      "checkedAt": "2026-11-28",
+      "kind": "programme",
+      "note": "Le PDF porte la mention juillet 2026. Les livrets publiés ensuite ne sont pas intégrés dans cette première table de positions."
+    },
+    {
+      "id": "camp-src-lfi-2027-health-plan",
+      "title": "Reconstruire notre système de santé — plan thématique, édition 2027",
+      "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+      "publisher": "La France insoumise / campagne Mélenchon 2027",
+      "documentDate": null,
+      "checkedAt": "2026-11-28",
+      "kind": "programme",
+      "note": "Édition et compléments de L’Avenir en commun liés à 2027. Date de publication propre à cette page non établie ; attribution collective documentée séparément."
+    },
+    {
+      "id": "camp-src-lfi-2027-health-attribution",
+      "title": "Présentation officielle du plan santé",
+      "url": "https://melenchon2027.fr/programme/plans-thematiques/sante/",
+      "publisher": "La France insoumise / campagne Mélenchon 2027",
+      "documentDate": null,
+      "checkedAt": "2026-11-28",
+      "kind": "programme",
+      "note": "Édition et compléments de L’Avenir en commun liés à 2027. Date de publication propre à cette page non établie ; attribution collective documentée séparément."
+    },
+    {
+      "id": "camp-src-lfi-2027-future2",
+      "title": "Le goût du futur, chapitre 2",
+      "url": "https://melenchon2027.fr/programme/livre/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/chapitre2/",
+      "publisher": "La France insoumise / campagne Mélenchon 2027",
+      "documentDate": null,
+      "checkedAt": "2026-11-28",
+      "kind": "programme",
+      "note": "Édition et compléments de L’Avenir en commun liés à 2027. Date de publication propre à cette page non établie ; attribution collective documentée séparément."
+    },
+    {
+      "id": "camp-src-debout-la-france-02",
+      "title": "Économie et finances — produire en France et récompenser le travail",
+      "url": "https://www.debout-la-france.fr/wp-content/uploads/2026/11/Programme-et-plan-de-financement-economique.pdf",
+      "publisher": "Debout la France, projet économique présenté par Nicolas Dupont-Aignan et son équipe",
+      "documentDate": null,
+      "checkedAt": "2026-11-28",
+      "kind": "programme",
+      "note": ""
+    },
+    {
+      "id": "camp-src-nouvelle-energie-01",
+      "title": "Le programme de Nouvelle Énergie pour 2027",
+      "url": "https://www.unenouvelleenergie.fr/notre-programme/",
+      "publisher": "Nouvelle Énergie, projet porté par David Lisnard",
+      "documentDate": null,
+      "checkedAt": "2026-11-28",
+      "kind": "programme",
+      "note": ""
+    },
+    {
+      "id": "camp-src-roussel-fete",
+      "title": "Discours de Fabien Roussel à la Fête de l’Humanité",
+      "url": "https://www.pcf.fr/fete_de_lhumanite_2026_discours_de_fabien_roussel",
+      "publisher": "Fabien Roussel, discours publié par le PCF",
+      "documentDate": "2026-09-15",
+      "checkedAt": "2026-11-28",
+      "kind": "Discours du candidat",
+      "note": "Date de publication de la transcription officielle."
+    },
+    {
+      "id": "camp-src-roussel-universite",
+      "title": "Discours de Fabien Roussel à l’université d’été 2026",
+      "url": "https://www.pcf.fr/ue_26_discours_fr",
+      "publisher": "Fabien Roussel, discours publié par le PCF",
+      "documentDate": "2026-08-26",
+      "checkedAt": "2026-11-28",
+      "kind": "Discours du candidat",
+      "note": "Date de publication de la transcription officielle."
+    }
+  ],
+  "positions": [
+    {
+      "actorId": "cand-zemmour",
+      "questionId": "S02",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "camp-src-reconquete-02"
+      ],
+      "summary": "Zemmour veut réserver des aides non contributives et les allocations familiales aux Français.",
+      "locator": "Priorité 2, aides et logement",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Attribution à la plateforme de Zemmour ; la marque du parti figure aussi sur la page."
+    },
+    {
+      "actorId": "cand-zemmour",
+      "questionId": "S_RIGHTS_30",
+      "value": -1,
+      "status": "supported",
+      "sourceIds": [
+        "camp-src-reconquete-02"
+      ],
+      "summary": "Ses priorités donnent la préséance à la nationalité pour plusieurs droits sociaux.",
+      "locator": "Priorité 2, préférence nationale",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "La comparaison entre critères est explicite dans ce texte de campagne."
+    },
+    {
+      "actorId": "cand-zemmour",
+      "questionId": "E01",
+      "value": -1,
+      "status": "supported",
+      "sourceIds": [
+        "camp-src-reconquete-02"
+      ],
+      "summary": "Zemmour propose la suppression de l’impôt sur la fortune.",
+      "locator": "Priorité 4, fiscalité",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Cette proposition exclut un rétablissement de l’impôt incluant le patrimoine financier."
+    },
+    {
+      "actorId": "cand-philippe",
+      "questionId": "S_DUTIES_30",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "camp-src-philippe-defense-2027"
+      ],
+      "summary": "Philippe propose un service universel obligatoire avec le choix entre une mission civile et une mission militaire.",
+      "locator": "Programme Défense, FAQ sur le service national",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "L’élément obligatoire est l’engagement national."
+    },
+    {
+      "actorId": "cand-philippe",
+      "questionId": "S04",
+      "value": -1,
+      "status": "supported",
+      "sourceIds": [
+        "camp-src-philippe-defense-2027"
+      ],
+      "summary": "Selon le candidat, les jeunes pourraient opter pour un service civil au lieu de servir dans l’armée.",
+      "locator": "Programme Défense, FAQ sur l’obligation militaire",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "La voie militaire est facultative dans un dispositif national obligatoire."
+    },
+    {
+      "actorId": "cand-philippe",
+      "questionId": "C01",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "camp-src-philippe-energie-2027"
+      ],
+      "summary": "Philippe propose huit EPR supplémentaires aux six prévus.",
+      "locator": "Programme Énergie, FAQ sur le nombre de réacteurs",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Le passage appartient au candidat."
+    },
+    {
+      "actorId": "cand-philippe",
+      "questionId": "E03",
+      "value": -1,
+      "status": "supported",
+      "sourceIds": [
+        "camp-src-philippe-retraites-2027"
+      ],
+      "summary": "Philippe refuse l’âge général de soixante ans et prévoit des départs anticipés pour certaines situations.",
+      "locator": "Programme Retraites, FAQ sur le départ à 60 ans",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Le projet distingue âge général et exceptions."
+    },
+    {
+      "actorId": "cand-retailleau",
+      "questionId": "E_RETIRE_60",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "camp-src-bruno-retailleau-06"
+      ],
+      "summary": "Retailleau veut ajuster le temps travaillé à la longévité pour financer les retraites.",
+      "locator": "Mesure 108, lien avec l’espérance de vie",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Le lien démographique et financier est explicite."
+    },
+    {
+      "actorId": "cand-retailleau",
+      "questionId": "E03",
+      "value": -1,
+      "status": "supported",
+      "sourceIds": [
+        "camp-src-bruno-retailleau-06"
+      ],
+      "summary": "Le candidat prévoit un départ de droit commun à partir de 63 ans et un taux plein à 65 ans.",
+      "locator": "Mesure 108, barème de départ",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Les âges généraux proposés écartent 60 ans."
+    },
+    {
+      "actorId": "cand-lepen",
+      "questionId": "E03",
+      "value": null,
+      "status": "unclear",
+      "sourceIds": [
+        "camp-src-marine-le-pen-01"
+      ],
+      "summary": "La candidate rejette la retraite pleine à soixante ans pour tous et module les âges selon le début de carrière.",
+      "locator": "Projet présenté le 17 novembre, premier emploi et trimestres",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "interpretive",
+      "rationale": "Il faut distinguer taux plein, âge d’ouverture des droits et situations de carrière."
+    },
+    {
+      "actorId": "cand-attal",
+      "questionId": "F01",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "camp-src-att-ia"
+      ],
+      "summary": "Attal mobiliserait un emprunt européen commun pour financer une politique d’IA.",
+      "locator": "Programme IA, financement de la PIAC",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "La dette commune, son niveau et sa destination sont explicites."
+    },
+    {
+      "actorId": "cand-attal",
+      "questionId": "F_EU_30",
+      "value": null,
+      "status": "unclear",
+      "sourceIds": [
+        "camp-src-att-ia"
+      ],
+      "summary": "Le candidat veut créer une politique européenne commune de l’intelligence artificielle.",
+      "locator": "Programme IA, proposition de politique commune",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "interpretive",
+      "rationale": "La proposition traite de l’IA seule. Elle ne hiérarchise pas les décisions communes pour les politiques européennes en général."
+    },
+    {
+      "actorId": "cand-attal",
+      "questionId": "E03",
+      "value": -1,
+      "status": "supported",
+      "sourceIds": [
+        "camp-src-att-ret"
+      ],
+      "summary": "Attal supprimerait la règle d’âge légal et conserverait la durée de cotisation.",
+      "locator": "Programme retraites, système universel",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Cette proposition est incompatible avec la fixation d’un âge légal général à 60 ans."
+    },
+    {
+      "actorId": "cand-glucksmann",
+      "questionId": "C_PLAN_30",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "camp-src-glucksmann-01"
+      ],
+      "summary": "Le plan cosigné avec Yannick Jadot propose une loi pluriannuelle orientant les investissements des ménages, des industriels et des collectivités.",
+      "locator": "PDF p. 8, loi de programmation écologique sur cinq ans",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Il s’agit d’une direction nationale multisectorielle, dans le document de campagne. Le plan est cosigné avec Yannick Jadot."
+    },
+    {
+      "actorId": "cand-glucksmann",
+      "questionId": "C04",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "camp-src-glucksmann-01"
+      ],
+      "summary": "La campagne prévoit de programmer sur cinq ans le financement public de la transition.",
+      "locator": "PDF p. 8, programmation des moyens financiers et réglementaires",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Le cadre national et son horizon sont explicitement fixés. Le plan est cosigné avec Yannick Jadot."
+    },
+    {
+      "actorId": "cand-lisnard",
+      "questionId": "E03",
+      "value": -1,
+      "status": "supported",
+      "sourceIds": [
+        "camp-src-david-lisnard-01"
+      ],
+      "summary": "Lisnard rejette la retraite à 60 ans en invoquant ses conséquences financières.",
+      "locator": "Tribune du 17 novembre, paragraphe sur la retraite à soixante ans",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Il s’agit d’une position personnelle, publiée dans une tribune."
+    },
+    {
+      "actorId": "cand-melenchon",
+      "questionId": "E01",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "camp-src-lfi-2027-economy2",
+        "camp-src-melenchon-platform"
+      ],
+      "summary": "Rétablissement d’un ISF renforcé couvrant les grandes fortunes.",
+      "locator": "Mesures fiscales",
+      "reviewStatus": "assistant-reviewed",
+      "note": "Composante climatique prévue.",
+      "mappingKind": "direct"
+    },
+    {
+      "actorId": "cand-melenchon",
+      "questionId": "E02",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "camp-src-lfi-2027-economy2",
+        "camp-src-melenchon-platform"
+      ],
+      "summary": "Relèvement immédiat du SMIC à 1 700 € net.",
+      "locator": "Mesures salariales",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct"
+    },
+    {
+      "actorId": "cand-melenchon",
+      "questionId": "E03",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "camp-src-lfi-2027-social1",
+        "camp-src-melenchon-platform"
+      ],
+      "summary": "Retour à un départ à 60 ans à taux plein.",
+      "locator": "Section retraites",
+      "reviewStatus": "assistant-reviewed",
+      "note": "Après 40 annuités; abrogation de la réforme à 64 ans.",
+      "mappingKind": "direct"
+    },
+    {
+      "actorId": "cand-melenchon",
+      "questionId": "E04",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "camp-src-lfi-2027-ecology2",
+        "camp-src-melenchon-platform"
+      ],
+      "summary": "Les aides aux entreprises dépendent d’objectifs écologiques et sociaux.",
+      "locator": "Mesures industrielles",
+      "reviewStatus": "assistant-reviewed",
+      "note": "Remboursement prévu en cas de non-respect.",
+      "mappingKind": "direct"
+    },
+    {
+      "actorId": "cand-melenchon",
+      "questionId": "I01",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "camp-src-lfi-2027-institutions1",
+        "camp-src-melenchon-platform"
+      ],
+      "summary": "Élection de l’Assemblée nationale à la proportionnelle.",
+      "locator": "Réforme parlementaire",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct"
+    },
+    {
+      "actorId": "cand-melenchon",
+      "questionId": "I02",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "camp-src-lfi-2027-institutions1",
+        "camp-src-melenchon-platform"
+      ],
+      "summary": "Constituante destinée à établir une VIe République.",
+      "locator": "Processus constituant",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct"
+    },
+    {
+      "actorId": "cand-melenchon",
+      "questionId": "I03",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "camp-src-lfi-2027-institutions1",
+        "camp-src-melenchon-platform"
+      ],
+      "summary": "Référendum citoyen permettant notamment de proposer ou abroger une loi.",
+      "locator": "Mesures de participation citoyenne",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct"
+    },
+    {
+      "actorId": "cand-melenchon",
+      "questionId": "C01",
+      "value": -1,
+      "status": "supported",
+      "sourceIds": [
+        "camp-src-lfi-2027-ecology3",
+        "camp-src-melenchon-platform"
+      ],
+      "summary": "Arrêt du programme de nouveaux EPR2.",
+      "locator": "Mesures énergétiques",
+      "reviewStatus": "assistant-reviewed",
+      "note": "Le traitement des réacteurs existants relève d’une trajectoire distincte.",
+      "mappingKind": "direct"
+    },
+    {
+      "actorId": "cand-melenchon",
+      "questionId": "C04",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "camp-src-lfi-2027-ecology1",
+        "camp-src-melenchon-platform"
+      ],
+      "summary": "Lois et institutions organisant une planification écologique nationale.",
+      "locator": "Dispositif de planification",
+      "reviewStatus": "assistant-reviewed",
+      "note": "Déclinaison territoriale également prévue.",
+      "mappingKind": "direct"
+    },
+    {
+      "actorId": "cand-melenchon",
+      "questionId": "S01",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "camp-src-lfi-2027-world3",
+        "camp-src-melenchon-platform"
+      ],
+      "summary": "Régularisation des travailleurs sans papiers.",
+      "locator": "Mesures migratoires",
+      "reviewStatus": "assistant-reviewed",
+      "note": "Proposition plus large que les seuls métiers en tension.",
+      "mappingKind": "direct"
+    },
+    {
+      "actorId": "cand-melenchon",
+      "questionId": "S03",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "camp-src-lfi-2027-social2",
+        "camp-src-melenchon-platform"
+      ],
+      "summary": "Droit constitutionnel à l’assistance pour une fin de vie choisie.",
+      "locator": "Mesures relatives à la fin de vie",
+      "reviewStatus": "assistant-reviewed",
+      "note": "Accès aux soins palliatifs également garanti.",
+      "mappingKind": "direct"
+    },
+    {
+      "actorId": "cand-melenchon",
+      "questionId": "F02",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "camp-src-lfi-2027-world2",
+        "camp-src-melenchon-platform"
+      ],
+      "summary": "Retrait immédiat du commandement intégré de l’OTAN.",
+      "locator": "Mesures sur les alliances",
+      "reviewStatus": "assistant-reviewed",
+      "note": "Le programme prévoit ensuite une sortie de l’alliance.",
+      "mappingKind": "direct"
+    },
+    {
+      "actorId": "cand-melenchon",
+      "questionId": "F03",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "camp-src-lfi-2027-world3",
+        "camp-src-melenchon-platform"
+      ],
+      "summary": "Objectif d’aide publique à 0,7 % du revenu national brut.",
+      "locator": "Coopérations internationales et Afrique",
+      "reviewStatus": "assistant-reviewed",
+      "note": "La question porte désormais sur le seuil explicite, sans supposer une variation par rapport à un budget de référence.",
+      "mappingKind": "direct"
+    },
+    {
+      "actorId": "cand-melenchon",
+      "questionId": "F04",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "camp-src-lfi-2027-world1",
+        "camp-src-melenchon-platform"
+      ],
+      "summary": "Refus du Mercosur et mobilisation des moyens de blocage européens.",
+      "locator": "Politique commerciale européenne",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct"
+    },
+    {
+      "actorId": "cand-tondelier",
+      "questionId": "E01",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "camp-src-eelv-project-2026",
+        "camp-src-tondelier-platform"
+      ],
+      "summary": "ISF rétabli.",
+      "locator": "p.66, 17.1",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct"
+    },
+    {
+      "actorId": "cand-tondelier",
+      "questionId": "E02",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "camp-src-eelv-project-2026",
+        "camp-src-tondelier-platform",
+        "camp-src-tondelier-travail"
+      ],
+      "summary": "SMIC porté à 2 000 € brut.",
+      "locator": "p.55, 13.1",
+      "reviewStatus": "assistant-reviewed",
+      "note": "Dès 2027.",
+      "mappingKind": "direct"
+    },
+    {
+      "actorId": "cand-tondelier",
+      "questionId": "E04",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "camp-src-eelv-project-2026",
+        "camp-src-tondelier-platform"
+      ],
+      "summary": "Aides conditionnées à des critères climatiques.",
+      "locator": "p.61, 15.7",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct"
+    },
+    {
+      "actorId": "cand-tondelier",
+      "questionId": "I01",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "camp-src-eelv-project-2026",
+        "camp-src-tondelier-platform"
+      ],
+      "summary": "Proportionnelle intégrale aux législatives.",
+      "locator": "p.162, 49.1",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct"
+    },
+    {
+      "actorId": "cand-tondelier",
+      "questionId": "I03",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "camp-src-eelv-project-2026",
+        "camp-src-tondelier-platform"
+      ],
+      "summary": "RIC national de proposition ou d’abrogation.",
+      "locator": "p.161, 48.10",
+      "reviewStatus": "assistant-reviewed",
+      "note": "Contrôle de constitutionnalité.",
+      "mappingKind": "direct"
+    },
+    {
+      "actorId": "cand-tondelier",
+      "questionId": "I04",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "camp-src-eelv-project-2026",
+        "camp-src-tondelier-platform"
+      ],
+      "summary": "Autonomies réglementaire et fiscale locales renforcées.",
+      "locator": "p.160, 48.6",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct"
+    },
+    {
+      "actorId": "cand-tondelier",
+      "questionId": "C01",
+      "value": -1,
+      "status": "supported",
+      "sourceIds": [
+        "camp-src-eelv-project-2026",
+        "camp-src-tondelier-platform"
+      ],
+      "summary": "Abandon des nouveaux EPR2 et SMR.",
+      "locator": "p.17, 1.7",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct"
+    },
+    {
+      "actorId": "cand-tondelier",
+      "questionId": "C03",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "camp-src-eelv-project-2026",
+        "camp-src-tondelier-platform"
+      ],
+      "summary": "Nouvelles voitures exclusivement sans émission dès 2035.",
+      "locator": "p.23, transport",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct"
+    },
+    {
+      "actorId": "cand-tondelier",
+      "questionId": "C04",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "camp-src-eelv-project-2026",
+        "camp-src-tondelier-platform"
+      ],
+      "summary": "Planification écologique nationale.",
+      "locator": "p.30, 5.4",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct"
+    },
+    {
+      "actorId": "cand-tondelier",
+      "questionId": "S01",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "camp-src-eelv-project-2026",
+        "camp-src-tondelier-platform"
+      ],
+      "summary": "La régularisation des travailleurs dépendrait de critères tels que la durée de résidence et l’activité professionnelle ou sa promesse.",
+      "locator": "PDF p. 178, proposition 56.2",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Les métiers en tension sont compris dans le champ plus large des travailleurs."
+    },
+    {
+      "actorId": "cand-tondelier",
+      "questionId": "S03",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "camp-src-eelv-project-2026",
+        "camp-src-tondelier-platform"
+      ],
+      "summary": "Légalisation de l’aide active à mourir.",
+      "locator": "p.130, fin de vie",
+      "reviewStatus": "assistant-reviewed",
+      "note": "Encadrement légal.",
+      "mappingKind": "direct"
+    },
+    {
+      "actorId": "cand-tondelier",
+      "questionId": "F01",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "camp-src-eelv-project-2026",
+        "camp-src-tondelier-platform"
+      ],
+      "summary": "Emprunts communs pour les investissements européens.",
+      "locator": "p.190, 60.5",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct"
+    },
+    {
+      "actorId": "cand-tondelier",
+      "questionId": "F03",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "camp-src-eelv-project-2026",
+        "camp-src-tondelier-platform"
+      ],
+      "summary": "Trajectoire vers une aide représentant 0,7 % du PNB.",
+      "locator": "p.205, 65.7",
+      "reviewStatus": "assistant-reviewed",
+      "note": "Le document emploie « PNB » ; les autres sources emploient « RNB ».",
+      "mappingKind": "direct"
+    },
+    {
+      "actorId": "cand-tondelier",
+      "questionId": "F04",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "camp-src-eelv-project-2026",
+        "camp-src-tondelier-platform"
+      ],
+      "summary": "Refus de l’accord Mercosur.",
+      "locator": "p.64",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct"
+    },
+    {
+      "actorId": "cand-melenchon",
+      "questionId": "C02",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "camp-src-lfi-2027-health-plan",
+        "camp-src-lfi-2027-health-attribution",
+        "camp-src-melenchon-platform"
+      ],
+      "summary": "Interdiction immédiate du glyphosate dans le plan santé.",
+      "locator": "p.29, section 2.5",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct"
+    },
+    {
+      "actorId": "cand-melenchon",
+      "questionId": "E_WEALTH_30",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "camp-src-lfi-2027-economy2",
+        "camp-src-melenchon-platform"
+      ],
+      "summary": "La fiscalité doit corriger la concentration des richesses.",
+      "locator": "Introduction fiscale ; progressivité et plafonnement des héritages.",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Objectif redistributif explicite, au-delà du seul choix d’un impôt."
+    },
+    {
+      "actorId": "cand-melenchon",
+      "questionId": "D_POWER_30",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "camp-src-lfi-2027-institutions1",
+        "camp-src-melenchon-platform"
+      ],
+      "summary": "Le gouvernement doit rendre davantage de comptes au Parlement.",
+      "locator": "Section sur le régime parlementaire ; mesures après la proportionnelle.",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "La responsabilité gouvernementale répond directement au principe demandé."
+    },
+    {
+      "actorId": "cand-melenchon",
+      "questionId": "D_PARTICIPATION_30",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "camp-src-lfi-2027-institutions1",
+        "camp-src-melenchon-platform"
+      ],
+      "summary": "L’intervention citoyenne doit continuer entre les élections.",
+      "locator": "Première section : souveraineté populaire permanente, introduction.",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "La justification précède les dispositifs ; pas de déduction du seul RIC."
+    },
+    {
+      "actorId": "cand-melenchon",
+      "questionId": "C_PLAN_30",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "camp-src-lfi-2027-ecology1",
+        "camp-src-melenchon-platform"
+      ],
+      "summary": "La puissance publique doit coordonner la bifurcation écologique.",
+      "locator": "Première section : introduction et lois-cadres nationales et locales.",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Le texte expose explicitement une méthode nationale de gouvernement."
+    },
+    {
+      "actorId": "cand-melenchon",
+      "questionId": "S_DUTIES_30",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "camp-src-lfi-2027-future2",
+        "camp-src-melenchon-platform"
+      ],
+      "summary": "Un service citoyen obligatoire doit contribuer au secours collectif.",
+      "locator": "Dernière section : conscription écologique, introduction et mesures.",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "L’obligation civique est explicite ; elle ne signifie pas service exclusivement militaire."
+    },
+    {
+      "actorId": "cand-melenchon",
+      "questionId": "F_ALLIANCES_30",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "camp-src-lfi-2027-world2",
+        "camp-src-melenchon-platform"
+      ],
+      "summary": "La défense doit disposer de capacités autonomes, hors intégration atlantique.",
+      "locator": "Sections sur l’indépendance et la défense souveraine, introductions.",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "La priorité à l’autonomie est explicitée, au-delà du retrait de l’OTAN."
+    },
+    {
+      "actorId": "cand-tondelier",
+      "questionId": "D_POWER_30",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "camp-src-eelv-project-2026",
+        "camp-src-tondelier-platform"
+      ],
+      "summary": "Renforcer le contrôle parlementaire du gouvernement.",
+      "locator": "PDF p. 160, mesures 48-7/8.",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Investiture et contrôle répondent directement au principe."
+    },
+    {
+      "actorId": "cand-tondelier",
+      "questionId": "D_PARTICIPATION_30",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "camp-src-eelv-project-2026",
+        "camp-src-tondelier-platform"
+      ],
+      "summary": "La participation citoyenne dépasse les scrutins.",
+      "locator": "PDF p. 161–162, 48-10 et chapitre 49.",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Les votes périodiques sont explicitement jugés insuffisants."
+    },
+    {
+      "actorId": "cand-tondelier",
+      "questionId": "C_CONSUMPTION_30",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "camp-src-eelv-project-2026",
+        "camp-src-tondelier-platform"
+      ],
+      "summary": "Les limites matérielles priment sur l’accumulation marchande.",
+      "locator": "PDF p. 6, 8–9, avant-propos.",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Le texte écarte la priorité au PIB."
+    },
+    {
+      "actorId": "cand-tondelier",
+      "questionId": "F_EU_30",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "camp-src-eelv-project-2026",
+        "camp-src-tondelier-platform"
+      ],
+      "summary": "Partager davantage de compétences européennes.",
+      "locator": "PDF p. 190, mesure 60-1.",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Extension des compétences et décisions majoritaires explicites."
+    },
+    {
+      "actorId": "cand-melenchon",
+      "questionId": "E_RETIRE_30",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "camp-src-lfi-2027-social1",
+        "camp-src-melenchon-platform"
+      ],
+      "summary": "Le progrès technique doit permettre davantage de temps libre.",
+      "locator": "Réduction du temps de travail : introduction et conférence sur le progrès technologique.",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Le lien entre automatisation et temps libéré est argumenté, au-delà d’un âge légal."
+    },
+    {
+      "actorId": "cand-tondelier",
+      "questionId": "C_MOBILITY_30",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "camp-src-eelv-project-2026",
+        "camp-src-tondelier-platform"
+      ],
+      "summary": "Privilégier les moyens collectifs de déplacement.",
+      "locator": "PDF p. 22, chapitre 3.",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Priorité expressément reliée aux infrastructures."
+    },
+    {
+      "actorId": "cand-tondelier",
+      "questionId": "C_PLAN_30",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "camp-src-eelv-project-2026",
+        "camp-src-tondelier-platform"
+      ],
+      "summary": "Coordonner la transition par une politique nationale.",
+      "locator": "PDF p. 15–16, chapitre 1.",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Énergie, transports et rénovation suivent une direction commune."
+    },
+    {
+      "actorId": "cand-tondelier",
+      "questionId": "C_CONSUMPTION_60",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "camp-src-eelv-project-2026",
+        "camp-src-tondelier-platform"
+      ],
+      "summary": "La prospérité dépasse la croissance du PIB.",
+      "locator": "PDF p. 8, avant-propos.",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Priorité explicite aux indicateurs sociaux et environnementaux."
+    },
+    {
+      "actorId": "cand-melenchon",
+      "questionId": "S_AUTONOMY_60",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "camp-src-lfi-2027-social2",
+        "camp-src-melenchon-platform"
+      ],
+      "summary": "Le libre choix de sa vie doit être garanti jusque dans la fin de vie.",
+      "locator": "Libertés et émancipation : introduction et premiers droits constitutionnels proposés.",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "L’autonomie est explicitement justifiée avant la mesure d’assistance à mourir."
+    },
+    {
+      "actorId": "cand-melenchon",
+      "questionId": "F_EU_60",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "camp-src-lfi-2027-world1",
+        "camp-src-melenchon-platform"
+      ],
+      "summary": "Le programme national doit s’appliquer même contre certaines règles européennes.",
+      "locator": "Introduction finale et principe de non-régression.",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Le texte revendique explicitement la non-application de règles incompatibles."
+    },
+    {
+      "actorId": "cand-melenchon",
+      "questionId": "F_DIPLOMACY_60",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "camp-src-lfi-2027-world2",
+        "camp-src-melenchon-platform"
+      ],
+      "summary": "La France doit pouvoir dialoguer avec l’ensemble du monde.",
+      "locator": "Indépendance : premier point après la mesure centrale.",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Le non-alignement justifie explicitement le refus d’une diplomatie limitée à un bloc."
+    },
+    {
+      "actorId": "cand-tondelier",
+      "questionId": "C_AGRI_60",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "camp-src-eelv-project-2026",
+        "camp-src-tondelier-platform"
+      ],
+      "summary": "Les Écologistes programment l’abandon progressif des pesticides de synthèse et des engrais azotés.",
+      "locator": "PDF p. 29, proposition 5.1",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "La direction de changement vise précisément les intrants de la question."
+    },
+    {
+      "actorId": "cand-tondelier",
+      "questionId": "E_SERVICES_90",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "camp-src-eelv-project-2026",
+        "camp-src-tondelier-platform"
+      ],
+      "summary": "Les communes seraient tenues de gérer l’eau potable en régie publique.",
+      "locator": "PDF p. 41, proposition 9.2",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Le caractère obligatoire de la régie tranche le choix de l’opérateur."
+    },
+    {
+      "actorId": "cand-tondelier",
+      "questionId": "S_SECURITY_90",
+      "value": -1,
+      "status": "supported",
+      "sourceIds": [
+        "camp-src-eelv-project-2026",
+        "camp-src-tondelier-platform"
+      ],
+      "summary": "Le programme demande d’appliquer strictement l’interdiction de la reconnaissance faciale en temps réel.",
+      "locator": "PDF p. 80, protection des données et des libertés",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Il rejette le dispositif cité sans prévoir ici d’exception de recherche policière."
+    },
+    {
+      "actorId": "cand-tondelier",
+      "questionId": "F_EU_90",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "camp-src-eelv-project-2026",
+        "camp-src-tondelier-platform"
+      ],
+      "summary": "Les Écologistes veulent remplacer le veto des États par la majorité qualifiée en matière de politique étrangère et de sécurité commune.",
+      "locator": "PDF p. 190, point 1, Faire un saut fédéral européen",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Le champ et la règle de décision sont tous deux explicites."
+    },
+    {
+      "actorId": "cand-tondelier",
+      "questionId": "C_CONSUMPTION_90",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "camp-src-eelv-project-2026",
+        "camp-src-tondelier-platform"
+      ],
+      "summary": "Le programme interdit la publicité de produits et services fossiles, dont les voitures thermiques et l’aviation.",
+      "locator": "PDF p. 74, publicité pour les produits fossiles",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Il s’agit d’une interdiction, illustrée par des catégories fortement émettrices."
+    },
+    {
+      "actorId": "cand-tondelier",
+      "questionId": "C_COSTS_30",
+      "value": 1,
+      "status": "supported",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "sourceIds": [
+        "camp-src-eelv-project-2026",
+        "camp-src-tondelier-platform"
+      ],
+      "locator": "PDF p. 65–66, responsabilité différenciée et fiscalité environnementale, point 5",
+      "summary": "Le programme collectif protège les ménages modestes et met davantage à contribution les activités fossiles.",
+      "rationale": "Le programme collectif étaye ce sens. Les propositions du livret climatique de novembre ont aussi une attribution collective, mais son financement foncier ne démontre pas à lui seul qui supporte principalement la transition."
+    },
+    {
+      "actorId": "cand-melenchon",
+      "questionId": "C_CONSUMPTION_90",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "camp-src-lfi-2027-ecology3",
+        "camp-src-melenchon-platform"
+      ],
+      "summary": "Le programme veut interdire sur tous les supports la publicité des biens et services à fortes émissions.",
+      "locator": "Chap. 3, mesure sur les publicités des produits et services les plus émetteurs",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Le critère climatique et l’interdiction publicitaire sont explicites."
+    },
+    {
+      "actorId": "cand-melenchon",
+      "questionId": "F_AID_30",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "camp-src-lfi-2027-world3",
+        "camp-src-melenchon-platform"
+      ],
+      "summary": "Le programme donnerait une voix décisionnelle aux sociétés civiles bénéficiaires et écarterait les intérêts des entreprises recherchant des contrats.",
+      "locator": "Construire des coopérations altermondialistes et internationalistes, réforme de l’AFD",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Le texte confronte l’intérêt des populations et le retour commercial de l’aide."
+    },
+    {
+      "actorId": "cand-melenchon",
+      "questionId": "F_AID_60",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "camp-src-lfi-2027-world3",
+        "camp-src-melenchon-platform"
+      ],
+      "summary": "La coopération de long terme pour les biens publics mondiaux et le climat s’accompagnerait d’un financement récurrent.",
+      "locator": "Même section, objectif d’APD et relance du codéveloppement",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "La solidarité est inscrite dans une politique permanente de développement."
+    },
+    {
+      "actorId": "cand-melenchon",
+      "questionId": "F_TRADE_60",
+      "value": -1,
+      "status": "supported",
+      "sourceIds": [
+        "camp-src-lfi-2027-world3",
+        "camp-src-melenchon-platform"
+      ],
+      "summary": "Le programme veut remplacer la concurrence généralisée par la protection écologique et la coopération entre États.",
+      "locator": "Chap. 3, ouverture sur le libre-échange et propositions commerciales",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Le chapitre rejette explicitement le modèle de concurrence internationale comme base de développement."
+    },
+    {
+      "actorId": "cand-tondelier",
+      "questionId": "F_AID_30",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "camp-src-eelv-project-2026",
+        "camp-src-tondelier-platform"
+      ],
+      "summary": "Les projets doivent renforcer les capacités locales ; les conditions donnant des marchés aux multinationales françaises seraient supprimées.",
+      "locator": "PDF p. 203 et 205, coopération internationale",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Le texte arbitre explicitement entre développement local et avantage commercial national."
+    },
+    {
+      "actorId": "cand-tondelier",
+      "questionId": "F_AID_60",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "camp-src-eelv-project-2026",
+        "camp-src-tondelier-platform"
+      ],
+      "summary": "Le programme veut rétablir une trajectoire durable de coopération, axée sur les capacités locales et les ODD.",
+      "locator": "PDF p. 203 et 205, objectifs de coopération et partenariats",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "L’argument est structurel et porte sur la durée du financement."
+    },
+    {
+      "actorId": "cand-melenchon",
+      "questionId": "C_AGRI_30",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "camp-src-lfi-2027-health-plan",
+        "camp-src-lfi-2027-health-attribution",
+        "camp-src-melenchon-platform"
+      ],
+      "summary": "Le programme propose d’interdire aussi les substances suspectées et vise les expositions aux pesticides.",
+      "locator": "PDF p. 28–29, précaution sanitaire et pesticides",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Le programme étend explicitement la précaution aux dangers encore présumés."
+    },
+    {
+      "actorId": "cand-dupont-aignan",
+      "questionId": "C01",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "camp-src-debout-la-france-02",
+        "camp-src-nda-attribution"
+      ],
+      "summary": "Le projet économique présenté par Dupont-Aignan veut accélérer les programmes français de nouveaux EPR2 et de petits réacteurs.",
+      "locator": "PDF p. 5, planification énergétique, premier engagement",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Il s’agit bien de capacités nouvelles."
+    },
+    {
+      "actorId": "cand-dupont-aignan",
+      "questionId": "E02",
+      "value": null,
+      "status": "unclear",
+      "sourceIds": [
+        "camp-src-debout-la-france-02",
+        "camp-src-nda-attribution"
+      ],
+      "summary": "Le projet économique présenté par Dupont-Aignan annonce un SMIC net de 1 600 euros en réduisant les cotisations salariales.",
+      "locator": "PDF p. 4, mesure SMIC",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "interpretive",
+      "rationale": "Le revenu net augmente mais le texte ne précise pas de revalorisation du taux brut légal au-delà de l’indexation."
+    },
+    {
+      "actorId": "cand-lisnard",
+      "questionId": "D_LOCAL_30",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "camp-src-nouvelle-energie-01"
+      ],
+      "summary": "Le projet porté par Lisnard défend une décentralisation générale des décisions publiques vers les collectivités.",
+      "locator": "FAQ du programme, présentation du projet et de la décentralisation",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "La justification porte sur le modèle de décision et dépasse un transfert sectoriel isolé."
+    },
+    {
+      "questionId": "C01",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "camp-src-retailleau-faq"
+      ],
+      "summary": "Retailleau veut relancer la construction de six réacteurs EPR2.",
+      "locator": "FAQ du projet, réponses 6 et 10",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Le projet distingue les nouveaux réacteurs de la prolongation du parc existant.",
+      "actorId": "cand-retailleau"
+    },
+    {
+      "questionId": "I04",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "camp-src-philippe-logement"
+      ],
+      "summary": "Philippe veut confier aux maires plusieurs décisions sur le logement, dont l’attribution des logements sociaux et la distribution des aides à la rénovation.",
+      "locator": "FAQ logement, « Quels pouvoirs Édouard Philippe veut-il donner aux maires pour le logement ? »",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Les responsabilités confiées au bloc communal sont énumérées.",
+      "actorId": "cand-philippe"
+    },
+    {
+      "questionId": "E_BUDGET_60",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "camp-src-philippe-budget"
+      ],
+      "summary": "Le programme fixe pour objectifs de redresser les finances publiques et de faire baisser la dette.",
+      "locator": "Présentation du programme et FAQ « Quel est le plan d’Édouard Philippe pour réduire la dette ? »",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "L’objectif de réduction de la dette figure explicitement dans la présentation de sa politique budgétaire.",
+      "actorId": "cand-philippe"
+    },
+    {
+      "questionId": "E_BUDGET_60",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "camp-src-lepen-budget"
+      ],
+      "summary": "Le Pen présente un plan visant à ramener la dette de 121 % à 112 % du PIB en 2032 et à inscrire une règle budgétaire dans la Constitution.",
+      "locator": "Rubrique « Des objectifs clairs et chiffrés », paragraphe sur la dette et première étape constitutionnelle",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "La campagne présente le désendettement comme une priorité et propose un objectif et une règle pour y parvenir.",
+      "actorId": "cand-lepen"
+    },
+    {
+      "actorId": "cand-roussel",
+      "questionId": "E01",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "camp-src-roussel-fete"
+      ],
+      "summary": "Roussel s’engage à rétablir l’impôt de solidarité sur la fortune.",
+      "locator": "Passage sur les cadeaux fiscaux et le financement de la Sécurité sociale, avant la proposition sur les héritages",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Le candidat nomme l’ISF, qui inclut le patrimoine financier."
+    },
+    {
+      "actorId": "cand-roussel",
+      "questionId": "E02",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "camp-src-roussel-universite"
+      ],
+      "summary": "Roussel demande de porter immédiatement le SMIC à 1 700 € net et de revaloriser les salaires.",
+      "locator": "Passage sur les salaires, après la comparaison entre les factures et les revenus",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Il appelle à une décision de hausse immédiate, en plus de la règle d’indexation qu’il défend aussi."
+    }
+  ]
+}

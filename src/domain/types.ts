@@ -49,6 +49,7 @@ export interface Source {
   title: string;
   url: string;
   publisher: string;
+  author?: string;
   documentDate: string | null;
   checkedAt: string;
   kind: string;

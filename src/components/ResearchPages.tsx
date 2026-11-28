@@ -1,3 +1,4 @@
+import { SourceReview } from './SourceReview';
 import { useId, useMemo, useState } from 'react';
 import { ChevronDown, Search } from 'lucide-react';
 import { getActorCoverage, getQuestionPosition, isEligiblePosition } from '../domain/scoring';
@@ -63,7 +64,7 @@ export function Programmes({ corpus, onStart }: ResearchPageProps) {
       <p className="research-bank-note">La banque complète réunit <strong>{corpus.questions.length} questions autour de {corpus.families?.length ?? corpus.questions.length} enjeux</strong>. Un principe général, un arbitrage et une application concrète peuvent éclairer un même enjeu. Chaque question nécessite cependant sa propre preuve : une proposition précise ne suffit pas à établir toute la philosophie d’un parti.</p>
       <div className="research-filters" role="search" aria-label="Explorer les programmes et les sources">
         <label className="research-filter research-search" htmlFor={`${filterId}-search`}><span>Rechercher une proposition ou une source</span><div className="research-input-wrap"><Search size={20} aria-hidden="true" /><input id={`${filterId}-search`} type="search" placeholder="Retraites, climat, proportionnelle…" value={query} onChange={(event) => { setQuery(event.target.value); setOpenQuestionId(null); }} /></div></label>
-        <label className="research-filter" htmlFor={`${filterId}-actor`}><span>Acteur politique</span><div className="research-select-wrap"><select id={`${filterId}-actor`} value={actorId} onChange={(event) => { setActorId(event.target.value); setOpenQuestionId(null); }}><option value="all">Tous les acteurs</option>{corpus.actors.map((actor) => <option key={actor.id} value={actor.id}>{actor.name}</option>)}</select><ChevronDown size={18} aria-hidden="true" /></div></label>
+        <label className="research-filter" htmlFor={`${filterId}-actor`}><span>Acteur politique</span><div className="research-select-wrap"><select id={`${filterId}-actor`} value={actorId} onChange={(event) => { setActorId(event.target.value); setOpenQuestionId(null); }}><option value="all">Tous les acteurs</option>{(['party','candidate'] as const).map(kind => <optgroup key={kind} label={kind === 'party' ? 'Partis' : 'Candidatures'}>{corpus.actors.filter(actor => actor.kind === kind).map(actor => <option key={actor.id} value={actor.id}>{actor.name}</option>)}</optgroup>)}</select><ChevronDown size={18} aria-hidden="true" /></div></label>
         <label className="research-filter" htmlFor={`${filterId}-topic`}><span>Thème</span><div className="research-select-wrap"><select id={`${filterId}-topic`} value={topicId} onChange={(event) => { setTopicId(event.target.value); setOpenQuestionId(null); }}><option value="all">Tous les thèmes</option>{corpus.topics.map((topic) => <option key={topic.id} value={topic.id}>{topic.title}</option>)}</select><ChevronDown size={18} aria-hidden="true" /></div></label>
       </div>
       <section className="research-coverage" aria-label="Couverture des sources">
@@ -99,6 +100,7 @@ export function Programmes({ corpus, onStart }: ResearchPageProps) {
         </section>;
       })}</div> : <div className="research-empty"><h2>Aucun résultat pour ces filtres.</h2><p>Essayez un autre mot, un autre acteur ou un thème plus large.</p><button className="button button-secondary" onClick={clearFilters}>Réinitialiser les filtres</button></div>}
       <p className="research-bottom-note">Une absence de source n’est jamais traitée comme une position neutre. Les notices historiques et les interprétations incertaines restent consultables, mais ne participent pas au calcul.</p>
+      <SourceReview />
       <details className="research-source-register">
         <summary><span>Le registre des sources</span><span className="research-register-count" aria-live="polite">{filteredSources.length} document{filteredSources.length > 1 ? 's' : ''}</span><ChevronDown size={20} aria-hidden="true" /></summary>
         <p className="research-register-note">Les filtres s’appliquent aussi à ce registre. Un document peut être référencé avant qu’une position précise ait été établie.</p>
@@ -113,6 +115,7 @@ export function Method({ corpus, onStart }: ResearchPageProps) {
     <div className="research-page research-method container">
       <section className="page-intro research-intro"><div><h1 className="page-heading">Ce que mesure Repères.</h1><p className="page-description">Des opinions, des arbitrages et des propositions documentées. Chaque rapprochement a un périmètre, des sources et des limites.</p></div><button className="button button-primary research-start" onClick={onStart}>Faire le questionnaire</button></section>
       <div className="research-method-body">
+        <section className="research-method-section"><h2>Éprouver les questions du quotidien.</h2><div><p>Un atelier de douze questions explore le logement, le revenu, les soins et l’électricité. Vous pouvez reformuler les questions, signaler un sujet absent et consulter les passages qui étayent chaque position.</p><p><a href="#/pilote" className="text-link">Ouvrir l’atelier</a></p></div></section>
         <section className="research-method-section">
           <h2>Des idées aux choix concrets.</h2>
           <div>
@@ -135,9 +138,9 @@ export function Method({ corpus, onStart }: ResearchPageProps) {
           </div>
         </section>
         <section className="research-method-section">
-          <h2>La même base pour chaque parti.</h2>
+          <h2>Comparer des partis ou des candidatures.</h2>
           <div>
-            <p>Vous choisissez <strong>de deux à quatre acteurs</strong>. Seules les questions de votre parcours auxquelles vous avez répondu et pour lesquelles chaque acteur sélectionné dispose d’une position utilisable entrent dans la comparaison.</p>
+            <p>Vous choisissez <strong>de deux à quatre partis ou candidatures</strong> dans une même catégorie. Le filtre « Plans publiés seuls » utilise les positions étayées exclusivement par un plan collectif ou thématique publié et, le cas échéant, sa pièce d’attribution. Seules les questions de votre parcours auxquelles vous avez répondu et pour lesquelles chaque acteur sélectionné dispose d’une position utilisable entrent dans la comparaison.</p>
             <p>Un indice global apparaît à partir de <strong>huit enjeux distincts en commun, répartis dans au moins trois thèmes</strong>. Trois questions sur un même enjeu ne comptent donc pas comme trois enjeux. En dessous de ce seuil, les accords, désaccords et sources restent consultables.</p>
             <p>Ajouter un acteur ou changer de parcours peut changer les questions communes et les résultats. Deux indices calculés sur des périmètres différents ne sont pas directement interchangeables. Un parcours plus long ne garantit pas une meilleure couverture documentaire.</p>
             <aside className="research-method-note">Le seuil de huit enjeux et trois thèmes est une règle de prudence du projet. Il n’a pas été validé comme un seuil scientifique de représentativité.</aside>

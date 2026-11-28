@@ -1,5 +1,15 @@
 # Handoff status — opinion questionnaire increment
 
+## Current release candidate · 29 November 2026
+
+The application now has separate comparison views for 11 parties and 11 campaign dossiers. The main bank has 155 eligible party positions and 81 eligible candidate positions. Three additional campaign mappings remain unresolved. The 90 original question identities and wording remain in place for existing responses. Programme-only comparisons use an explicit source register. The documentary appendix lists 102 party-review decisions.
+
+The workshop adds 12 separately identified questions with 53 party positions and 31 campaign positions. The collective Green programme is attributed to Marine Tondelier only where the exact document is linked as part of her campaign programme. Each such notice includes the campaign attribution link. There are 47 research notes on sources and limits. Seven workshop questions have both directions documented among parties. [Field protocol](PILOT_FIELDWORK.md)
+
+The item and pair audits under `research/2026-11-29/` can be regenerated with `node_modules/.bin/vite-node scripts/audit-coverage.ts`. They enumerate both actor scopes and the alternative published-plan view. The 30-question party path currently has two eligible pairs out of 55 and zero eligible pairs with a separating item. The 60- and 90-question paths have four and six eligible pairs with a separating item, respectively. The interface now offers targeted follow-up questions for the current selection and shows the consequences of changing one response only when the overall index is eligible. Human interviews and independent source validation remain open.
+
+## Earlier questionnaire increment
+
 **28 November 2026 · application 0.3.0 · corpus 0.3.0-preview**
 
 The owner requested questions about underlying opinions and political reasoning, with enough concrete programme anchors for accurate comparison, and complete 30/60/90 paths. The original visual direction is retained. The broader results-page redesign remains a later task.

@@ -1,6 +1,10 @@
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { getFollowupQuestions } from './domain/followupQuestions';
+import { ComparisonStory } from './components/ComparisonStory';
+import { answerLabel, answerOptions } from './domain/answerLabels';
+import './components/Pilot.css';
+import { lazy, Suspense, useEffect, useMemo, useRef, useState } from 'react';
 import { Check, Coins, Download, Globe2, Landmark, Leaf, LockKeyhole, RotateCcw, Users, X } from 'lucide-react';
-import { corpus as corpusBank } from './data/corpus';
+import { corpus as corpusBank, withPublishedPartyPlans } from './data/corpus';
 import { calculateComparison, getActorCoverage, getAnsweredCount } from './domain/scoring';
 import { clearSession, createEmptySession, formatSessionExport, readSession, saveSession } from './domain/session';
 import { changeQuestionnaireSize, getNextUnansweredIndex, getQuestionnaireCorpus, QUESTIONNAIRE_PROFILES } from './domain/questionnaire';
@@ -9,28 +13,16 @@ import { Evidence } from './components/Evidence';
 import { Method, Programmes } from './components/ResearchPages';
 import { QuestionnairePicker } from './components/QuestionnairePicker';
 
-const routes = ['accueil', 'questionnaire', 'resultats', 'programmes', 'methode'] as const;
+const Pilot = lazy(() => import('./components/Pilot').then(module => ({ default: module.Pilot })));
+const routes = ['accueil', 'questionnaire', 'resultats', 'programmes', 'methode', 'pilote'] as const;
 type Route = typeof routes[number];
 type PatchSession = (patch: Partial<Session> | ((current: Session) => Partial<Session>)) => void;
-const answerOptions: { value: AnswerValue; label: string }[] = [
-  { value: -1, label: 'Pas du tout d’accord' },
-  { value: -0.5, label: 'Plutôt pas d’accord' },
-  { value: 0, label: 'Partagé·e' },
-  { value: 0.5, label: 'Plutôt d’accord' },
-  { value: 1, label: 'Tout à fait d’accord' },
-];
 const orderedActors = [...corpusBank.actors].sort((a, b) => a.name.localeCompare(b.name, 'fr'));
 const topicIcons = { economy: Coins, democracy: Landmark, ecology: Leaf, society: Users, international: Globe2 };
 
 function currentRoute(): Route {
   const candidate = window.location.hash.replace(/^#\/?/, '');
   return routes.includes(candidate as Route) ? candidate as Route : 'accueil';
-}
-
-function answerLabel(answer: AnswerValue | null | undefined) {
-  if (answer === null) return 'Question passée';
-  if (answer === undefined) return 'Pas encore de réponse';
-  return answerOptions.find((option) => option.value === answer)!.label;
 }
 
 function TopicIcon({ topicId, size = 23 }: { topicId: string; size?: number }) {
@@ -87,9 +79,10 @@ function Home({ session, onStart, onChoose }: { session: Session; onStart: () =>
       <div><h2>Comparer</h2><p>Choisissez les partis et explorez vos points d’accord sur une même base documentée.</p></div>
       <div><h2>Comprendre</h2><p>Remontez à chaque source. Les désaccords et les zones d’ombre font aussi partie du résultat.</p></div>
     </section>
+    <section className="container pilot-invite"><h2>Le logement, le salaire, les soins, l’électricité</h2><p>Douze questions à essayer. Dites-nous comment vous les comprenez, puis découvrez où les sources font apparaître un désaccord.</p><a className="text-link" href="#/pilote">Essayer l’atelier de 12 questions</a></section>
     <section className="editorial-note container" aria-label="À propos de cette première version">
       <span className="editorial-dot" aria-hidden="true" />
-      <p><strong>Un projet en construction, des limites visibles.</strong> {corpus.actors.length} partis sont représentés, avec une couverture inégale. Les textes relus, les archives et les questions sans position établie restent distingués.</p>
+      <p><strong>Un projet en construction, des limites visibles.</strong> {corpus.actors.filter(a=>a.kind === 'party').length} partis et {corpus.actors.filter(a=>a.kind === 'candidate').length} candidatures sont représentés, avec une couverture inégale. Les textes relus, les archives et les questions sans position établie restent distingués.</p>
       <a className="text-link" href="#/methode">Notre méthode</a>
     </section>
   </>;
@@ -170,11 +163,27 @@ function Questionnaire({ session, patch, navigate, storageAvailable }: { session
 }
 
 function Results({ session, patch, onExport, onReset, onExtend }: { session: Session; patch: PatchSession; onExport: () => void; onReset: () => void; onExtend: (size: QuestionnaireSize) => void }) {
-  const corpus = useMemo(() => getQuestionnaireCorpus(corpusBank, session.questionnaireSize), [session.questionnaireSize]);
+  const [scope,setScope] = useState<'party'|'candidate'>(() => orderedActors.some(a => a.kind === 'candidate' && session.selectedActorIds.includes(a.id)) ? 'candidate' : 'party');
+  const [plansOnly,setPlansOnly] = useState(()=>{try{return sessionStorage.getItem('reperes.plansOnly')==='true';}catch{return false;}});
+  function choosePlansOnly(value:boolean) {
+    setPlansOnly(value);
+    try {sessionStorage.setItem('reperes.plansOnly',String(value));} catch { /* The current view remains usable. */ }
+  }
+  const corpus = useMemo(() => {
+    const active = getQuestionnaireCorpus(corpusBank, session.questionnaireSize);
+    return scope === 'party' && plansOnly ? withPublishedPartyPlans(active) : active;
+  }, [session.questionnaireSize, scope, plansOnly]);
+  function changeScope(next: 'party'|'candidate') {
+    if (next !== scope) {
+      setScope(next);
+      patch({ selectedActorIds: [] });
+    }
+  }
   const nextProfile = QUESTIONNAIRE_PROFILES.find((profile) => profile.size > session.questionnaireSize);
   const [topicFilter, setTopicFilter] = useState('all');
   const report = useMemo(() => calculateComparison(corpus, session.answers, session.selectedActorIds, session.priorityTopicIds), [corpus, session]);
   const selectedActors = orderedActors.filter((actor) => session.selectedActorIds.includes(actor.id));
+  const followups = useMemo(() => getFollowupQuestions(scope === 'party' && plansOnly ? withPublishedPartyPlans(corpusBank) : corpusBank, session.answers, session.selectedActorIds), [scope, plansOnly, session.answers, session.selectedActorIds]);
   const commonSet = new Set(report.commonQuestionIds);
   const coveredTotal = report.commonAvailableQuestionIds.length;
   const visibleQuestions = corpus.questions.filter((question) => topicFilter === 'all' || question.topicId === topicFilter);
@@ -198,9 +207,11 @@ function Results({ session, patch, onExport, onReset, onExtend }: { session: Ses
     <div className="result-profile-bar"><p><strong>Parcours {session.questionnaireSize} questions</strong><span>{getAnsweredCount(session.answers, corpus)} réponses exprimées · Les réponses des autres parcours restent conservées.</span></p>{nextProfile && <button className="button button-secondary" onClick={() => onExtend(nextProfile.size)}>Continuer avec {nextProfile.size} questions</button>}</div>
     <div className="results-layout">
       <aside className="party-selector" aria-labelledby="party-selector-title">
-        <h2 id="party-selector-title">Comparer les partis</h2>
-        <p>Choisissez 2 à 4 partis.<br /> Aucune sélection par défaut.</p>
-        <div className="party-options">{orderedActors.map((actor) => {
+        <h2 id="party-selector-title">Choisir qui comparer</h2>
+        <div className="scope-tabs">{(['party','candidate'] as const).map(kind=><button key={kind} className="button button-secondary" aria-pressed={kind===scope} onClick={()=>changeScope(kind)}>{kind==='party'?'Partis':'Candidatures'}</button>)}</div>
+        <p>Choisissez 2 à 4 {scope === 'party' ? 'partis' : 'candidatures'}.</p>
+        {scope === 'party' && <label className="filter-label">Sources pour la comparaison<select value={plansOnly?'plans':'reviewed'} onChange={e=>choosePlansOnly(e.target.value==='plans')}><option value="reviewed">Toutes les sources retenues</option><option value="plans">Plans publiés seuls</option></select></label>}
+        <div className="party-options">{orderedActors.filter(actor=>actor.kind===scope).map((actor) => {
           const selected = session.selectedActorIds.includes(actor.id);
           const coverage = getActorCoverage(corpus, actor.id);
           return <label key={actor.id} className={`party-option ${selected ? 'selected' : ''}`}>
@@ -213,23 +224,39 @@ function Results({ session, patch, onExport, onReset, onExtend }: { session: Ses
       </aside>
       <section className="results-main" aria-label="Votre comparaison">
         <div className="comparison-notice notice">
-          <h2>La même base pour chaque parti</h2>
-          <p>Seules les questions documentées pour <strong>tous les partis sélectionnés</strong> entrent dans la comparaison.</p>
+          <h2>Les questions que vous pouvez comparer</h2>
+          <p>Seules les questions documentées pour <strong>tous les acteurs sélectionnés</strong> entrent dans la comparaison.</p>
         </div>
         <div className="comparison-status" aria-live="polite">
           <p>{report.reason}</p>
           {selectedActors.length >= 2 && <div className="evidence-counts"><span><strong>{report.commonQuestionIds.length}</strong> réponses communes</span><span><strong>{report.commonFamilyIds.length}</strong> enjeux distincts</span><span><strong>{report.representedTopicIds.length}</strong> thèmes couverts</span><span><strong>{coveredTotal}</strong> questions comparables dans ce parcours</span></div>}
         </div>
-        {selectedActors.length === 0 ? <div className="comparison-empty"><Landmark size={32} strokeWidth={1.4} aria-hidden="true" /><h2>À vous de choisir la comparaison.</h2><p>Sélectionnez les partis qui vous intéressent. Les sources disponibles déterminent ce qui peut être comparé.</p></div> : <div className="score-list" aria-label="Indices de proximité">{selectedActors.map((actor) => {
+        <ComparisonStory corpus={corpus} report={report} actors={selectedActors} answerLabel={answerLabel} />
+        {selectedActors.length === 0 ? <div className="comparison-empty"><Landmark size={32} strokeWidth={1.4} aria-hidden="true" /><h2>À vous de choisir la comparaison.</h2><p>Sélectionnez les partis ou les candidatures qui vous intéressent. Les sources disponibles déterminent ce qui peut être comparé.</p></div> : (report.eligible && report.commonQuestionIds.some(id => new Set(report.results.map(r=>r.items.find(i=>i.questionId===id)?.position.value)).size > 1)) && <div className="score-list" aria-label="Indices de proximité">{selectedActors.map((actor) => {
           const result = report.results.find((item) => item.actorId === actor.id)!;
           return <div className="score-row" key={actor.id}>
-            <div className="score-name"><strong>{actor.shortName}</strong><small>{actor.name !== actor.shortName ? actor.name : 'Position du parti'}</small></div>
+            <div className="score-name"><strong>{actor.shortName}</strong><small>{actor.name !== actor.shortName ? actor.name : 'Position documentée'}</small></div>
             <div className={`score-track ${result.score === null ? 'unavailable' : ''}`} aria-hidden="true"><span style={{ width: result.score === null ? 0 : `${result.score}%` }} /></div>
             <span className="score-value" aria-label={result.score === null ? 'Indice global indisponible' : `Indice de proximité : ${Math.round(result.score)} sur 100`}>{result.score === null ? '—' : <>{Math.round(result.score)}<small>/100</small></>}</span>
             <button className="text-link score-source-link" onClick={() => showActorEvidence(actor.id)}>Voir les propositions</button>
           </div>;
         })}</div>}
         {selectedActors.length > 0 && <p className="score-note">{report.eligible ? 'Un indice de proximité sur cet échantillon, pas une probabilité de vote. Les questions liées à un même enjeu se partagent son poids. Changer les partis peut changer la base commune et les indices.' : 'L’indice global apparaît à partir de 8 enjeux distincts communs répartis dans au moins 3 thèmes. Une absence de score ne signifie pas une absence d’accord.'}</p>}
+        {followups.length > 0 && <details className="theme-comparison"><summary>Approfondir un désaccord documenté ({followups.length})<span className="disclosure-mark" aria-hidden="true" /></summary>
+          <p>Sur ces questions encore à découvrir, les acteurs sélectionnés ont pris des positions différentes. Vous pouvez choisir celle qui vous intéresse.</p>
+          <ul>{followups.map(q => <li key={q.id}><button className="text-link" onClick={()=>{
+            const size = Math.max(session.questionnaireSize, q.tier ?? 30) as QuestionnaireSize;
+            patch({questionnaireSize:size,currentQuestion:getQuestionnaireCorpus(corpusBank,size).questions.findIndex(item=>item.id===q.id)});
+            window.location.hash='/questionnaire';
+          }}>{q.statement}</button> · Parcours {Math.max(session.questionnaireSize,q.tier ?? 30)}</li>)}</ul></details>}
+        <details className="theme-comparison"><summary>Relire mes convictions par thème<span className="disclosure-mark" aria-hidden="true" /></summary>
+          {corpus.topics.map(topic => {
+            const expressed = corpus.questions.filter(q => q.topicId === topic.id && typeof session.answers[q.id] === 'number');
+            if (!expressed.length) return null;
+            return <section key={topic.id}><h3>{topic.shortTitle}</h3><ul>{expressed.map(q => <li key={q.id}>{q.statement} <strong>{answerLabel(session.answers[q.id])}</strong></li>)}</ul></section>;
+          })}
+          {!report.answeredCount && <p>Vos réponses exprimées apparaîtront ici.</p>}
+        </details>
         <section className="priority-section" aria-labelledby="priorities-title">
           <h2 id="priorities-title">Ce qui compte pour vous</h2>
           <p>Donnez deux fois plus de poids à trois thèmes au maximum. Sans priorité, chaque thème couvert compte autant.</p>
@@ -246,13 +273,13 @@ function Results({ session, patch, onExport, onReset, onExtend }: { session: Ses
           <p className="muted">{getAnsweredCount(session.answers, corpus)} réponses exprimées · {report.skippedCount} question{report.skippedCount > 1 ? 's' : ''} passée{report.skippedCount > 1 ? 's' : ''}. Ouvrez une proposition pour comprendre les accords et les limites des sources.</p>
           <div className="question-evidence-list">{visibleQuestions.map((question) => <details className="question-evidence" key={question.id}>
             <summary><span><span className="question-evidence-topic">{corpus.topics.find((topic) => topic.id === question.topicId)?.shortTitle}</span><strong>{question.statement}</strong><span className="answer-summary">Votre réponse : <b>{answerLabel(session.answers[question.id])}</b></span></span><span className="disclosure-mark" aria-hidden="true" /></summary>
-            <div className="question-evidence-body"><p className={`inclusion-note ${selectedActors.length >= 2 && commonSet.has(question.id) ? 'included' : ''}`}>{selectedActors.length < 2 ? 'Choisissez au moins deux partis pour établir une base commune de comparaison.' : commonSet.has(question.id) ? 'Incluse dans la base commune de cette comparaison.' : 'Hors de la base commune : réponse absente ou preuve insuffisante pour au moins un parti sélectionné.'}</p>
-              {selectedActors.length ? selectedActors.map((actor) => <div className="actor-question-evidence" key={actor.id}><h3>{actor.name}</h3><Evidence corpus={corpus} actorId={actor.id} questionId={question.id} /></div>) : <p>Choisissez des partis pour afficher leurs propositions et leurs sources.</p>}
+            <div className="question-evidence-body"><p className={`inclusion-note ${selectedActors.length >= 2 && commonSet.has(question.id) ? 'included' : ''}`}>{selectedActors.length < 2 ? 'Choisissez au moins deux acteurs pour établir une base commune de comparaison.' : commonSet.has(question.id) ? 'Incluse dans la base commune de cette comparaison.' : 'Hors de la base commune : réponse absente ou preuve insuffisante pour au moins un acteur sélectionné.'}</p>
+              {selectedActors.length ? selectedActors.map((actor) => <div className="actor-question-evidence" key={actor.id}><h3>{actor.name}</h3><Evidence corpus={corpus} actorId={actor.id} questionId={question.id} /></div>) : <p>Faites une sélection pour afficher leurs propositions et leurs sources.</p>}
               <button className="text-link" onClick={() => { patch({ currentQuestion: corpus.questions.findIndex((item) => item.id === question.id) }); window.location.hash = '/questionnaire'; }}>Modifier cette réponse</button>
             </div>
           </details>)}</div>
         </section>
-        {selectedActors.length > 0 && <section className="actor-evidence-section" aria-labelledby="actor-evidence-title"><h2 id="actor-evidence-title">Parcourir un parti</h2><p className="muted">Toutes les notices du parti, y compris celles exclues du calcul.</p>{selectedActors.map((actor) => <details className="actor-evidence" id={`evidence-${actor.id}`} key={actor.id}><summary>{actor.name}<span className="disclosure-mark" aria-hidden="true" /></summary><div>{corpus.questions.map((question) => <details className="actor-evidence-question" key={question.id}><summary>{question.statement}<span className="disclosure-mark" aria-hidden="true" /></summary><Evidence corpus={corpus} actorId={actor.id} questionId={question.id} /></details>)}</div></details>)}</section>}
+        {selectedActors.length > 0 && <section className="actor-evidence-section" aria-labelledby="actor-evidence-title"><h2 id="actor-evidence-title">Parcourir un dossier</h2><p className="muted">Toutes les notices du dossier, y compris celles exclues du calcul.</p>{selectedActors.map((actor) => <details className="actor-evidence" id={`evidence-${actor.id}`} key={actor.id}><summary>{actor.name}<span className="disclosure-mark" aria-hidden="true" /></summary><div>{corpus.questions.map((question) => <details className="actor-evidence-question" key={question.id}><summary>{question.statement}<span className="disclosure-mark" aria-hidden="true" /></summary><Evidence corpus={corpus} actorId={actor.id} questionId={question.id} /></details>)}</div></details>)}</section>}
         <div className="results-bottom"><a href="#/methode" className="text-link">Comprendre la méthode</a><button className="text-link reset-link" onClick={onReset}><RotateCcw size={16} aria-hidden="true" />Effacer mes réponses</button></div>
       </section>
     </div>
@@ -260,7 +287,7 @@ function Results({ session, patch, onExport, onReset, onExtend }: { session: Ses
 }
 
 function Footer() {
-  return <footer className="site-footer container"><a className="wordmark" href="#/accueil" aria-label="Repères, accueil">repères</a><p>Des propositions. Des sources. Votre regard.</p><div><a href="#/methode">Méthode & confidentialité</a><span>Version exploratoire</span></div></footer>;
+  return <footer className="site-footer container"><a className="wordmark" href="#/accueil" aria-label="Repères, accueil">repères</a><p>Des propositions. Des sources. Votre regard.</p><div><a href="#/pilote">Atelier</a><a href="#/methode">Méthode & confidentialité</a><span>Version exploratoire</span></div></footer>;
 }
 
 export default function App() {
@@ -295,7 +322,7 @@ export default function App() {
   }
   useEffect(() => { const handler = () => setRoute(currentRoute()); window.addEventListener('hashchange', handler); return () => window.removeEventListener('hashchange', handler); }, []);
   useEffect(() => {
-    const titles: Record<Route, string> = { accueil: 'Vos idées, en perspective', questionnaire: 'Le questionnaire', resultats: 'Votre comparaison', programmes: 'Les programmes', methode: 'La méthode' };
+    const titles: Record<Route, string> = { accueil: 'Vos idées, en perspective', questionnaire: 'Le questionnaire', resultats: 'Votre comparaison', programmes: 'Les programmes', methode: 'La méthode', pilote: 'Atelier de douze questions' };
     document.title = `Repères — ${titles[route]}`;
     window.scrollTo({ top: 0, behavior: 'instant' });
     main.current?.focus({ preventScroll: true });
@@ -333,6 +360,7 @@ export default function App() {
       {route === 'questionnaire' && <Questionnaire session={session} patch={patch} navigate={navigate} storageAvailable={storageAvailable} />}
       {route === 'resultats' && <Results session={session} patch={patch} onExport={exportAnswers} onReset={() => resetDialog.current?.showModal()} onExtend={extendQuestionnaire} />}
       {route === 'programmes' && <Programmes corpus={corpusBank} onStart={startQuestionnaire} />}
+      {route === 'pilote' && <Suspense fallback={<p className="container" role="status">Chargement de l’atelier…</p>}><Pilot /></Suspense>}
       {route === 'methode' && <Method corpus={corpusBank} onStart={startQuestionnaire} />}
     </main>
     <Footer />

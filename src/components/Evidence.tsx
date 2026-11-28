@@ -81,6 +81,7 @@ export function Evidence({ corpus, actorId, questionId }: { corpus: Corpus; acto
         <span className="evidence-review-label">{position.reviewStatus === 'historical' ? 'Notice historique' : 'Lecture par un assistant'}</span>
       </div>
       <p className="evidence-summary">{position.summary}</p>
+      {sources[0] && <p className="evidence-source-publisher">{actor?.kind === 'candidate' ? 'Dossier de candidature' : 'Dossier du parti'} · {sources[0].author ?? sources[0].publisher} · {formatEvidenceDate(sources[0].documentDate)}</p>}
       {position.note && <p className="evidence-note">{position.note}</p>}
       {position.rationale && <p className="evidence-mapping"><strong>Pourquoi ce rattachement ?</strong>{position.rationale}</p>}
       <p className={`evidence-calculation ${eligible ? 'evidence-calculation-included' : ''}`}>
