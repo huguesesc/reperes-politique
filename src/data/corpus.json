@@ -567,9 +567,9 @@
       "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Electricite_vFF070626.pdf",
       "publisher": "Les Républicains",
       "documentDate": null,
-      "checkedAt": "2026-11-13",
+      "checkedAt": "2026-11-28",
       "kind": "programme",
-      "note": "Document officiel ; nouvelle récupération bloquée par la taille du PDF le 28 novembre 2026. La position associée reste historique et exclue du score."
+      "note": "Texte intégral relu pour les propositions 1 et 2. Date originale non établie."
     },
     {
       "id": "lr-energie-2025",
@@ -587,7 +587,7 @@
       "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf",
       "publisher": "Les Républicains",
       "documentDate": null,
-      "checkedAt": "2026-11-13",
+      "checkedAt": "2026-11-28",
       "kind": "programme",
       "note": "Livret national actuellement présenté par le parti ; date originale non établie."
     },
@@ -710,6 +710,26 @@
       "checkedAt": "2026-11-28",
       "kind": "policy",
       "note": "Charte fondatrice datée dans le PDF, toujours reprise par le site officiel au 28 novembre 2026. Principes partisans ; distincts d’un programme présidentiel final."
+    },
+    {
+      "id": "lr-agri",
+      "title": "Réarmer notre agriculture",
+      "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+      "publisher": "Les Républicains",
+      "documentDate": null,
+      "checkedAt": "2026-11-28",
+      "kind": "programme",
+      "note": "Plan thématique national publié par Les Républicains. Date précise de publication non établie."
+    },
+    {
+      "id": "lr-production",
+      "title": "Produire plus pour vivre mieux",
+      "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+      "publisher": "Les Républicains",
+      "documentDate": null,
+      "checkedAt": "2026-11-28",
+      "kind": "programme",
+      "note": "Plan thématique national publié par Les Républicains. Date précise de publication non établie."
     }
   ],
   "positions": [
@@ -1102,11 +1122,14 @@
       "value": 1,
       "status": "supported",
       "sourceIds": [
-        "ps-mercosur-2025"
+        "ps-project-nature",
+        "ps-2026-adoption"
       ],
-      "summary": "Opposition à l’accord et demande d’un veto français.",
-      "locator": "Premier paragraphe et appel au veto",
-      "reviewStatus": "assistant-reviewed"
+      "summary": "Le projet adopté demande expressément le refus de l’accord UE–Mercosur.",
+      "locator": "Chap. 14, Contre la concurrence déloyale et pour le juste échange",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Le texte du projet apporte une preuve indépendante du communiqué déjà référencé."
     },
     {
       "actorId": "eelv",
@@ -1247,15 +1270,16 @@
     {
       "actorId": "eelv",
       "questionId": "S01",
-      "value": null,
-      "status": "conditional",
+      "value": 1,
+      "status": "supported",
       "sourceIds": [
         "eelv-project-2026"
       ],
-      "summary": "Régularisation selon critères.",
-      "locator": "p.178, 56.2",
-      "reviewStatus": "historical",
-      "note": "Critères de séjour et travail."
+      "summary": "La régularisation des travailleurs dépendrait de critères tels que la durée de résidence et l’activité professionnelle ou sa promesse.",
+      "locator": "PDF p. 178, proposition 56.2",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Les métiers en tension sont compris dans le champ plus large des travailleurs."
     },
     {
       "actorId": "eelv",
@@ -1373,15 +1397,16 @@
     {
       "actorId": "pp",
       "questionId": "I04",
-      "value": null,
-      "status": "unclear",
+      "value": 1,
+      "status": "supported",
       "sourceIds": [
         "pp-acte1"
       ],
-      "summary": "Pouvoirs fiscaux locaux accrus et compétences clarifiées.",
-      "locator": "p.47, §21",
+      "summary": "Place publique prévoit une loi de décentralisation et un pouvoir fiscal accru pour les collectivités.",
+      "locator": "PDF p. 47, démocratie locale",
       "reviewStatus": "assistant-reviewed",
-      "note": "Pas de transfert général explicite."
+      "mappingKind": "direct",
+      "rationale": "La compétence fiscale locale serait expressément élargie."
     },
     {
       "actorId": "pp",
@@ -1398,15 +1423,16 @@
     {
       "actorId": "pp",
       "questionId": "S01",
-      "value": null,
-      "status": "conditional",
+      "value": 1,
+      "status": "supported",
       "sourceIds": [
         "pp-acte1"
       ],
-      "summary": "Simplification des régularisations, sans critères nouveaux suffisamment précisés.",
-      "locator": "p.82, chantier 41",
-      "reviewStatus": "historical",
-      "note": "Portée juridique incertaine ; exclu du calcul."
+      "summary": "Le projet facilite la régularisation des travailleurs sans papiers sans limiter la mesure à une profession.",
+      "locator": "PDF p. 82, accueil et séjour",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Les travailleurs des métiers en tension entrent dans ce champ."
     },
     {
       "actorId": "pp",
@@ -1888,10 +1914,11 @@
       "sourceIds": [
         "lr-electricite-2026"
       ],
-      "summary": "Prévoit de mener à terme les six EPR2 déjà programmés.",
-      "locator": "Page PDF 13 ; proposition 2",
-      "reviewStatus": "historical",
-      "note": "Huit réacteurs supplémentaires subordonnés aux résultats des six premiers ; construction initiale soutenue explicitement."
+      "summary": "LR confirme la construction des nouveaux EPR2 et prévoit un pilotage de leur coût et de leur calendrier.",
+      "locator": "Livret, pp. 13–14, proposition 2, programme EPR2",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Le soutien au lancement de nouveaux réacteurs est explicite dans le livret de politique énergétique."
     },
     {
       "actorId": "lr",
@@ -1908,15 +1935,16 @@
     {
       "actorId": "lr",
       "questionId": "I04",
-      "value": null,
-      "status": "conditional",
+      "value": 1,
+      "status": "supported",
       "sourceIds": [
         "lr-logement-2026"
       ],
-      "summary": "Souhaite renforcer la décision des maires en matière d’urbanisme.",
-      "locator": "Pages PDF 11–16",
-      "reviewStatus": "historical",
-      "note": "Le texte réforme l’exercice d’une compétence existante ; un transfert général de compétences supplémentaires n’est pas établi."
+      "summary": "Les maires retrouveraient une capacité de décision sur l’urbanisme et disposeraient d’un avis conforme pour l’attribution des logements sociaux.",
+      "locator": "Livret, propositions 1 et 10–11, p. 10 et pp. 38–40",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Les transferts de décision vers les maires sont détaillés dans le domaine du logement."
     },
     {
       "actorId": "lr",
@@ -2795,6 +2823,354 @@
       "reviewStatus": "assistant-reviewed",
       "mappingKind": "direct",
       "rationale": "La contribution professionnelle, plutôt que la seule durée de résidence, conditionne l’accès."
+    },
+    {
+      "actorId": "ps",
+      "questionId": "C_AGRI_60",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "ps-project-nature",
+        "ps-2026-adoption"
+      ],
+      "summary": "Le PS veut réduire le recours aux pesticides et aux engrais de synthèse.",
+      "locator": "Chap. 14, passage sur la transition agroécologique",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Il décrit la dépendance aux intrants et fixe sa réduction comme objectif agricole."
+    },
+    {
+      "actorId": "ps",
+      "questionId": "S01",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "ps-project-societe",
+        "ps-2026-adoption"
+      ],
+      "summary": "Un contrat de six mois ouvrirait un droit au séjour aux travailleurs étrangers, y compris dans les métiers en tension.",
+      "locator": "Politique migratoire, proposition Régulariser et intégrer par le travail",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "La proposition englobe ces travailleurs et conserve sa condition de durée."
+    },
+    {
+      "actorId": "ps",
+      "questionId": "S_SECURITY_60",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "ps-project-securites",
+        "ps-2026-adoption"
+      ],
+      "summary": "Le PS place la médiation, l’éducation et la prévention spécialisée au premier plan de la sécurité durable.",
+      "locator": "Prévention de la délinquance, diagnostic et plan national",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Le diagnostic hiérarchise prévention sociale et réponse répressive."
+    },
+    {
+      "actorId": "ps",
+      "questionId": "F_AID_60",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "ps-project-monde",
+        "ps-2026-adoption"
+      ],
+      "summary": "Le PS propose un financement durable de l’éducation et de la santé, avec des dons privilégiant les pays les plus pauvres.",
+      "locator": "Chap. 20, Investir dans le développement et l’éducation",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Le rôle permanent de la solidarité est développé indépendamment de l’aide d’urgence."
+    },
+    {
+      "actorId": "ps",
+      "questionId": "S_EQUALITY_30",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "ps-project-societe",
+        "ps-2026-adoption"
+      ],
+      "summary": "Face aux violences et ruptures familiales, le PS prévoit un accompagnement et un hébergement ciblés pour les jeunes LGBTQIA+ concernés.",
+      "locator": "Pour la liberté d’être qui on est, diagnostic et propositions 2–4",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Le diagnostic motive une intervention spécifique par des discriminations identifiées."
+    },
+    {
+      "actorId": "ps",
+      "questionId": "S_AUTONOMY_60",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "ps-project-securites",
+        "ps-2026-adoption"
+      ],
+      "summary": "Le PS fait du choix libre et éclairé de la personne une exigence de dignité et veut rendre ses directives effectives.",
+      "locator": "Développer l’accès aux soins palliatifs et libérer la fin de vie, diagnostic et directives anticipées",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "La justification porte sur la décision personnelle, dans le cadre d’un accompagnement médical."
+    },
+    {
+      "actorId": "pp",
+      "questionId": "C_AGRI_60",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "pp-acte1"
+      ],
+      "summary": "Place publique veut écarter plusieurs pesticides et financer des solutions non polluantes.",
+      "locator": "PDF p. 35, chantier sur la qualité de l’eau",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "La substitution aux intrants concernés réduit leur usage dans la production."
+    },
+    {
+      "actorId": "pp",
+      "questionId": "E_BUDGET_60",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "pp-acte1"
+      ],
+      "summary": "Le désendettement constitue un des trois piliers budgétaires pour retrouver des conditions de financement favorables.",
+      "locator": "PDF p. 85, troisième pilier de la stratégie de financement",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Il figure explicitement parmi les priorités, aux côtés de l’investissement."
+    },
+    {
+      "actorId": "eelv",
+      "questionId": "C_AGRI_60",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "eelv-project-2026"
+      ],
+      "summary": "Les Écologistes programment l’abandon progressif des pesticides de synthèse et des engrais azotés.",
+      "locator": "PDF p. 29, proposition 5.1",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "La direction de changement vise précisément les intrants de la question."
+    },
+    {
+      "actorId": "eelv",
+      "questionId": "E_SERVICES_90",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "eelv-project-2026"
+      ],
+      "summary": "Les communes seraient tenues de gérer l’eau potable en régie publique.",
+      "locator": "PDF p. 41, proposition 9.2",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Le caractère obligatoire de la régie tranche le choix de l’opérateur."
+    },
+    {
+      "actorId": "eelv",
+      "questionId": "S_SECURITY_90",
+      "value": -1,
+      "status": "supported",
+      "sourceIds": [
+        "eelv-project-2026"
+      ],
+      "summary": "Le programme demande d’appliquer strictement l’interdiction de la reconnaissance faciale en temps réel.",
+      "locator": "PDF p. 80, protection des données et des libertés",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Il rejette le dispositif cité sans prévoir ici d’exception de recherche policière."
+    },
+    {
+      "actorId": "eelv",
+      "questionId": "F_EU_90",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "eelv-project-2026"
+      ],
+      "summary": "Les Écologistes veulent remplacer le veto des États par la majorité qualifiée en matière de politique étrangère et de sécurité commune.",
+      "locator": "PDF p. 190, point 1, Faire un saut fédéral européen",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Le champ et la règle de décision sont tous deux explicites."
+    },
+    {
+      "actorId": "eelv",
+      "questionId": "C_CONSUMPTION_90",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "eelv-project-2026"
+      ],
+      "summary": "Le programme interdit la publicité de produits et services fossiles, dont les voitures thermiques et l’aviation.",
+      "locator": "PDF p. 74, publicité pour les produits fossiles",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Il s’agit d’une interdiction, illustrée par des catégories fortement émettrices."
+    },
+    {
+      "actorId": "eelv",
+      "questionId": "C_COSTS_30",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "eelv-project-2026"
+      ],
+      "summary": "Le pacte fiscal protège les ménages modestes et met davantage à contribution les secteurs fossiles, notamment pétrogazier et maritime.",
+      "locator": "PDF p. 65–66, responsabilité différenciée et fiscalité environnementale, point 5",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "La répartition de l’effort distingue explicitement acteurs fossiles et acteurs de la transition."
+    },
+    {
+      "actorId": "lfi",
+      "questionId": "C_CONSUMPTION_90",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "lfi-2027-ecology3",
+        "lfi-2026-endorsement"
+      ],
+      "summary": "LFI veut interdire sur tous les supports la publicité des biens et services à fortes émissions.",
+      "locator": "Chap. 3, mesure sur les publicités des produits et services les plus émetteurs",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Le critère climatique et l’interdiction publicitaire sont explicites."
+    },
+    {
+      "actorId": "lfi",
+      "questionId": "F_AID_30",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "lfi-2027-world3",
+        "lfi-2026-endorsement"
+      ],
+      "summary": "LFI donnerait une voix décisionnelle aux sociétés civiles bénéficiaires et écarterait les intérêts des entreprises recherchant des contrats.",
+      "locator": "Construire des coopérations altermondialistes et internationalistes, réforme de l’AFD",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Le texte confronte l’intérêt des populations et le retour commercial de l’aide."
+    },
+    {
+      "actorId": "lfi",
+      "questionId": "F_AID_60",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "lfi-2027-world3",
+        "lfi-2026-endorsement"
+      ],
+      "summary": "La coopération de long terme pour les biens publics mondiaux et le climat s’accompagnerait d’un financement récurrent.",
+      "locator": "Même section, objectif d’APD et relance du codéveloppement",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "La solidarité est inscrite dans une politique permanente de développement."
+    },
+    {
+      "actorId": "lfi",
+      "questionId": "F_TRADE_60",
+      "value": -1,
+      "status": "supported",
+      "sourceIds": [
+        "lfi-2027-world3",
+        "lfi-2026-endorsement"
+      ],
+      "summary": "LFI veut remplacer la concurrence généralisée par la protection écologique et la coopération entre États.",
+      "locator": "Chap. 3, ouverture sur le libre-échange et propositions commerciales",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Le chapitre rejette explicitement le modèle de concurrence internationale comme base de développement."
+    },
+    {
+      "actorId": "lr",
+      "questionId": "C_AGRI_30",
+      "value": -1,
+      "status": "supported",
+      "sourceIds": [
+        "lr-agri"
+      ],
+      "summary": "LR refuse de fonder une restriction sur la seule incertitude et veut évaluer les risques et bénéfices de chaque produit agricole.",
+      "locator": "PDF p. 12, précaution et phytosanitaires",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Le texte articule explicitement précaution, incertitude et décision sur les phytosanitaires."
+    },
+    {
+      "actorId": "lr",
+      "questionId": "C_ENERGY_90",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "lr-electricite-2026"
+      ],
+      "summary": "LR vise une exploitation des centrales existantes jusqu’à quatre-vingts ans et propose de suspendre le soutien aux nouvelles capacités intermittentes.",
+      "locator": "Livret, pp. 11–12, proposition 1, et p. 19, proposition 4",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Le texte associe la prolongation du parc à la sûreté et précise l’arbitrage à court terme avec d’autres capacités."
+    },
+    {
+      "actorId": "eelv",
+      "questionId": "F_AID_30",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "eelv-project-2026"
+      ],
+      "summary": "Les projets doivent renforcer les capacités locales ; les conditions donnant des marchés aux multinationales françaises seraient supprimées.",
+      "locator": "PDF p. 203 et 205, coopération internationale",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Le texte arbitre explicitement entre développement local et avantage commercial national."
+    },
+    {
+      "actorId": "eelv",
+      "questionId": "F_AID_60",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "eelv-project-2026"
+      ],
+      "summary": "Le programme veut rétablir une trajectoire durable de coopération, axée sur les capacités locales et les ODD.",
+      "locator": "PDF p. 203 et 205, objectifs de coopération et partenariats",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "L’argument est structurel et porte sur la durée du financement."
+    },
+    {
+      "actorId": "lfi",
+      "questionId": "C_AGRI_30",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "lfi-2027-health-plan",
+        "lfi-2026-endorsement",
+        "lfi-2027-health-attribution"
+      ],
+      "summary": "LFI propose d’interdire aussi les substances suspectées et vise les expositions aux pesticides.",
+      "locator": "PDF p. 28–29, précaution sanitaire et pesticides",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Le programme étend explicitement la précaution aux dangers encore présumés."
+    },
+    {
+      "actorId": "lr",
+      "questionId": "D_LOCAL_60",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "lr-logement-2026"
+      ],
+      "summary": "Le parti veut supprimer les quotas uniformes de logements sociaux, lever les objectifs en zone détendue et négocier des volumes en zone tendue.",
+      "locator": "Livret, proposition 10, objectifs SRU selon la tension locative, avant la p. 39",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Le texte justifie les règles territoriales différentes par la diversité des besoins locaux."
     }
   ]
 }
