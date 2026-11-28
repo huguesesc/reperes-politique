@@ -130,3 +130,7 @@ The previous local implementation commit was `221b8afb173620fdcff393367522236036
 ### Programme evidence review branch, 28 November 2026
 
 The [evidence review](EVIDENCE_REVIEW_2026-11-28.md) and its [machine-readable register](../research/2026-11-28/evidence.json) contain 111 new readings. The application corpus on this branch adds directly supported positions from collective programmes. Supplementary sources remain available for editorial selection. The site publication recorded above predates this research revision.
+
+### Party attribution decisions, 29 November 2026
+
+The [source decisions and coverage](PARTY_SOURCE_REVIEW_2026-11-29.md) supersede the provisional source choices in this draft. The reviewed corpus has 155 direct positions across the eleven parties. Publication of the live site remains at the earlier version.
