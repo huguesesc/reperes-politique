@@ -1,0 +1,743 @@
+{
+  "questions": [
+    {
+      "id": "P1",
+      "topic": "income",
+      "kind": "principle",
+      "statement": "Il devrait y avoir une limite aux écarts de rémunération au sein d’une même entreprise.",
+      "context": "La limite peut prendre pour référence le salaire le plus bas ou le salaire médian. Aucun rapport chiffré particulier n’est demandé."
+    },
+    {
+      "id": "P2",
+      "topic": "income",
+      "kind": "tradeoff",
+      "statement": "Au-dessus d’un salaire de trois SMIC, les heures supplémentaires devraient être soumises aux cotisations sociales, même si le salarié en perçoit un peu moins en net.",
+      "context": "Les cotisations financent la protection sociale. La question porte sur les heures supplémentaires d’un salarié au-dessus de ce seuil et sur les cotisations prélevées sur sa rémunération."
+    },
+    {
+      "id": "P3",
+      "topic": "income",
+      "kind": "application",
+      "statement": "Le SMIC devrait augmenter au-delà de sa revalorisation automatique.",
+      "context": "Cela reviendrait à relever le minimum que l’employeur doit verser pour une heure travaillée. Le montant précis de la hausse reste ouvert."
+    },
+    {
+      "id": "N1",
+      "topic": "electricity",
+      "kind": "principle",
+      "statement": "Le prix de l’électricité payé par les ménages devrait dépendre en partie de son coût de production en France.",
+      "context": "La question porte sur la façon de fixer la part de la facture liée à la production. Le coût du réseau et les taxes ont aussi leur place dans la facture."
+    },
+    {
+      "id": "N2",
+      "topic": "electricity",
+      "kind": "tradeoff",
+      "statement": "L’État devrait continuer à consacrer des moyens publics au développement de nouveaux parcs éoliens en mer.",
+      "context": "Le soutien peut financer les appels d’offres ou les infrastructures nécessaires aux parcs. Ces dépenses entrent en concurrence avec d’autres investissements dans la production d’électricité."
+    },
+    {
+      "id": "N3",
+      "topic": "electricity",
+      "kind": "application",
+      "statement": "La France devrait construire de nouveaux réacteurs nucléaires.",
+      "context": "La question porte sur des réacteurs à construire. Prolonger la durée de vie des centrales existantes relève d’une décision distincte."
+    }
+  ],
+  "evidence": [
+    {
+      "questionId": "P3",
+      "actorId": "lfi",
+      "value": 1,
+      "summary": "Relèvement immédiat du SMIC à 1 700 € net.",
+      "locator": "Chapitre « Partager les richesses », rubrique « Créer un état d’urgence sociale », première mesure.",
+      "author": "La France insoumise / campagne Mélenchon 2027",
+      "date": null,
+      "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
+      "sourceKind": "programme",
+      "corroboration": [
+        {
+          "url": "https://lafranceinsoumise.fr/2026/11/02/avenir-en-commun-nouvelle-france/",
+          "date": "2026-11-02",
+          "author": "La France insoumise",
+          "sourceKind": "party-statement",
+          "locator": "Annonce officielle attribuant le programme ou le plan au mouvement."
+        }
+      ]
+    },
+    {
+      "questionId": "P3",
+      "actorId": "cand-melenchon",
+      "value": 1,
+      "summary": "Relèvement immédiat du SMIC à 1 700 € net.",
+      "locator": "Chapitre « Partager les richesses », rubrique « Créer un état d’urgence sociale », première mesure.",
+      "author": "La France insoumise / campagne Mélenchon 2027",
+      "date": null,
+      "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
+      "sourceKind": "candidate-programme"
+    },
+    {
+      "questionId": "N3",
+      "actorId": "lfi",
+      "value": -1,
+      "summary": "Arrêt du programme de nouveaux EPR2.",
+      "locator": "Chapitre « Les grands chantiers de la bifurcation écologique », rubrique sur l’énergie, mesure relative au programme EPR2.",
+      "author": "La France insoumise / campagne Mélenchon 2027",
+      "date": null,
+      "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+      "sourceKind": "programme",
+      "corroboration": [
+        {
+          "url": "https://lafranceinsoumise.fr/2026/11/02/avenir-en-commun-nouvelle-france/",
+          "date": "2026-11-02",
+          "author": "La France insoumise",
+          "sourceKind": "party-statement",
+          "locator": "Annonce officielle attribuant le programme ou le plan au mouvement."
+        }
+      ]
+    },
+    {
+      "questionId": "N3",
+      "actorId": "cand-melenchon",
+      "value": -1,
+      "summary": "Arrêt du programme de nouveaux EPR2.",
+      "locator": "Chapitre « Les grands chantiers de la bifurcation écologique », rubrique sur l’énergie, mesure relative au programme EPR2.",
+      "author": "La France insoumise / campagne Mélenchon 2027",
+      "date": null,
+      "url": "https://melenchon2027.fr/programme/livre/pour-une-bifurcation-ecologique-et-sociale/chapitre3",
+      "sourceKind": "candidate-programme"
+    },
+    {
+      "questionId": "P3",
+      "actorId": "ps",
+      "value": 1,
+      "summary": "Relèvement proposé du SMIC à 1 690 € net.",
+      "locator": "« Vivre libres », premières propositions du chapitre sur le travail, mesure de relèvement du SMIC.",
+      "author": "Parti socialiste",
+      "date": null,
+      "url": "https://projet-socialiste.fr/projet/vivre-libres/",
+      "sourceKind": "programme"
+    },
+    {
+      "questionId": "P3",
+      "actorId": "eelv",
+      "value": 1,
+      "summary": "SMIC porté à 2 000 € brut.",
+      "locator": "p.55, 13.1",
+      "author": "Les Écologistes",
+      "date": "2026-07",
+      "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf",
+      "sourceKind": "programme"
+    },
+    {
+      "questionId": "N3",
+      "actorId": "eelv",
+      "value": -1,
+      "summary": "Abandon des nouveaux EPR2 et SMR.",
+      "locator": "p.17, 1.7",
+      "author": "Les Écologistes",
+      "date": "2026-07",
+      "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf",
+      "sourceKind": "programme"
+    },
+    {
+      "questionId": "P3",
+      "actorId": "pp",
+      "value": 1,
+      "summary": "Le projet Acte I prévoyait 1 600 euros net. Dans ses dix propositions du 3 novembre 2026, Place publique demande 1 700 euros sans préciser brut ou net.",
+      "locator": "p.40, §16",
+      "author": "Place publique",
+      "date": null,
+      "url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf",
+      "sourceKind": "programme",
+      "corroboration": [
+        {
+          "url": "https://action.place-publique.eu/actualite/13q42wkiDRW2ScIYsTNAeS/sortir-de-la-crise-10-propositions",
+          "date": "2026-11-03",
+          "author": "Place publique",
+          "sourceKind": "party-statement",
+          "locator": "Deuxième proposition, sur le pouvoir d’achat."
+        }
+      ]
+    },
+    {
+      "questionId": "N3",
+      "actorId": "pp",
+      "value": 1,
+      "summary": "Construction de nouvelles unités nucléaires.",
+      "locator": "p.17, §6",
+      "author": "Place publique",
+      "date": null,
+      "url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf",
+      "sourceKind": "programme"
+    },
+    {
+      "questionId": "P3",
+      "actorId": "pcf",
+      "value": 1,
+      "summary": "Hausse immédiate du SMIC de 5 %, puis objectif de 2 200 € brut.",
+      "locator": "Résolution du Conseil national, liste des mesures immédiates, alinéa sur les salaires.",
+      "author": "Parti communiste français",
+      "date": "2026-05-09",
+      "url": "https://www.pcf.fr/resolution_paix_vie_digne_mai_2026",
+      "sourceKind": "resolution"
+    },
+    {
+      "questionId": "N3",
+      "actorId": "pcf",
+      "value": 1,
+      "summary": "Programme de nouveaux réacteurs nucléaires.",
+      "locator": "Résolution du Conseil national, alinéa sur le mix décarboné et les nouveaux réacteurs.",
+      "author": "Parti communiste français",
+      "date": "2026-05-09",
+      "url": "https://www.pcf.fr/resolution_paix_vie_digne_mai_2026",
+      "sourceKind": "resolution"
+    },
+    {
+      "questionId": "N3",
+      "actorId": "renaissance",
+      "value": 1,
+      "summary": "Prévoit 14 EPR et une accélération des petits réacteurs.",
+      "locator": "Convention, p. 15 du PDF, paragraphe sur la trajectoire nucléaire à 2050.",
+      "author": "Renaissance",
+      "date": "2025-07-21",
+      "url": "https://doc.parti.re/Conventions-thematiques_Nouvelle-donne.pdf",
+      "sourceKind": "convention"
+    },
+    {
+      "questionId": "N3",
+      "actorId": "lr",
+      "value": 1,
+      "summary": "LR confirme la construction des nouveaux EPR2 et prévoit un pilotage de leur coût et de leur calendrier.",
+      "locator": "Livret, pp. 13–14, proposition 2, programme EPR2",
+      "author": "Les Républicains",
+      "date": null,
+      "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Electricite_vFF070626.pdf",
+      "sourceKind": "programme"
+    },
+    {
+      "questionId": "N3",
+      "actorId": "rn",
+      "value": 1,
+      "summary": "Le programme législatif du RN engage le chantier de nouveaux réacteurs dans le cadre de son plan Marie Curie.",
+      "locator": "Élections législatives de juin 2024, rubrique énergie, plan Marie Curie.",
+      "author": "Rassemblement national",
+      "date": "2024",
+      "url": "https://municipales2026.rassemblementnational.fr/documents/202406-programme.pdf",
+      "sourceKind": "programme",
+      "corroboration": [
+        {
+          "url": "https://rassemblementnational.fr/communiques/les-conclusions-irresponsables-du-conseil-de-politique-nucleaire-demmanuel-macron-maintiennent-la-filiere-dans-limpasse",
+          "date": "2025-03-18",
+          "author": "Jean-Philippe Tanguy, communiqué publié par le RN",
+          "sourceKind": "party-statement",
+          "locator": "Prise de position au nom du RN sur le retard du programme EPR2."
+        }
+      ]
+    },
+    {
+      "questionId": "P1",
+      "actorId": "pp",
+      "value": 1,
+      "summary": "Place publique veut limiter les écarts de salaire dans chaque entreprise. Le texte laisse le niveau et le mécanisme ouverts.",
+      "locator": "Acte I, p. 40, chantier 16, mesures sur les rémunérations.",
+      "author": "Place publique",
+      "date": null,
+      "url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf",
+      "sourceKind": "programme"
+    },
+    {
+      "questionId": "P1",
+      "actorId": "ps",
+      "value": 1,
+      "summary": "Le projet socialiste prévoit un rapport maximal de un à vingt entre rémunérations extrêmes à l’échelle du groupe consolidé.",
+      "locator": "« Vivre libres », passage « Partager la richesse en entreprise ».",
+      "author": "Parti socialiste",
+      "date": null,
+      "url": "https://projet-socialiste.fr/projet/vivre-libres/",
+      "sourceKind": "programme"
+    },
+    {
+      "questionId": "P1",
+      "actorId": "eelv",
+      "value": 1,
+      "summary": "Les Écologistes conditionneraient les aides publiques à un écart maximal de un à vingt entre salaire de direction et salaire médian.",
+      "locator": "Programme, p. 55, proposition 13.6.",
+      "author": "Les Écologistes",
+      "date": "2026-07",
+      "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf",
+      "sourceKind": "programme"
+    },
+    {
+      "questionId": "P1",
+      "actorId": "lfi",
+      "value": 1,
+      "summary": "L’Avenir en commun propose un salaire maximal de vingt fois le plus bas salaire de l’entreprise.",
+      "locator": "« Partager les richesses », rubrique « Augmenter les salaires », mesure sur le salaire maximal.",
+      "author": "La France insoumise / campagne Mélenchon 2027",
+      "date": null,
+      "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
+      "sourceKind": "programme",
+      "corroboration": [
+        {
+          "url": "https://lafranceinsoumise.fr/2026/11/02/avenir-en-commun-nouvelle-france/",
+          "date": "2026-11-02",
+          "author": "La France insoumise",
+          "sourceKind": "party-statement",
+          "locator": "Annonce officielle attribuant le programme ou le plan au mouvement."
+        }
+      ]
+    },
+    {
+      "questionId": "P1",
+      "actorId": "cand-melenchon",
+      "value": 1,
+      "summary": "L’Avenir en commun propose un salaire maximal de vingt fois le plus bas salaire de l’entreprise.",
+      "locator": "« Partager les richesses », rubrique « Augmenter les salaires », mesure sur le salaire maximal.",
+      "author": "La France insoumise / campagne Mélenchon 2027",
+      "date": null,
+      "url": "https://melenchon2027.fr/programme/livre/une-economie-au-service-des-besoins/chapitre2",
+      "sourceKind": "candidate-programme"
+    },
+    {
+      "questionId": "P2",
+      "actorId": "ps",
+      "value": 1,
+      "summary": "Le PS veut financer les retraites en soumettant les revenus des heures supplémentaires aux cotisations pour les travailleurs gagnant plus de trois SMIC.",
+      "locator": "« Vivre libres », passage sur l’équilibre financier du nouveau système de retraites.",
+      "author": "Parti socialiste",
+      "date": null,
+      "url": "https://projet-socialiste.fr/projet/vivre-libres/",
+      "sourceKind": "programme"
+    },
+    {
+      "questionId": "N1",
+      "actorId": "pp",
+      "value": 1,
+      "summary": "Place publique propose que l’essentiel du prix facturé aux ménages reflète le coût de production de l’électricité française.",
+      "locator": "Acte I, p. 17, chantier 6, passage sur la facture des ménages.",
+      "author": "Place publique",
+      "date": null,
+      "url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf",
+      "sourceKind": "programme"
+    },
+    {
+      "questionId": "N1",
+      "actorId": "rn",
+      "value": 1,
+      "summary": "Le programme européen du RN demande un prix français de l’électricité proche des coûts de production nationaux pour baisser les factures.",
+      "locator": "Programme européen 2024, partie 2, propositions sur la facture et le mix électrique français.",
+      "author": "Rassemblement national",
+      "date": null,
+      "url": "https://www.rassemblementnational.fr/documents/202411-programme-europeennes.pdf",
+      "sourceKind": "programme",
+      "corroboration": [
+        {
+          "url": "https://rassemblementnational.fr/documents/WEB-GRN-LIVRET-ENTREPRISE.pdf",
+          "date": null,
+          "author": "Marine Le Pen et Jordan Bardella / RN",
+          "sourceKind": "party-statement",
+          "locator": "Livret économique du mouvement, partie 1, règles de tarification."
+        }
+      ]
+    },
+    {
+      "questionId": "N2",
+      "actorId": "rn",
+      "value": -1,
+      "summary": "Le projet prévoit d’abandonner le développement de l’éolien et de laisser les parcs existants arriver à terme.",
+      "locator": "La France entreprend, partie 1, sous-section sur le nucléaire et le mix énergétique.",
+      "author": "Marine Le Pen et Jordan Bardella / RN",
+      "date": null,
+      "url": "https://rassemblementnational.fr/documents/WEB-GRN-LIVRET-ENTREPRISE.pdf",
+      "sourceKind": "party-statement"
+    },
+    {
+      "questionId": "N1",
+      "actorId": "cand-lepen",
+      "value": 1,
+      "summary": "Le livret économique de Marine Le Pen et Jordan Bardella propose d’aligner les prix facturés sur les coûts du parc électrique français.",
+      "locator": "La France entreprend, partie 1, sous-section sur les règles européennes de tarification de l’énergie. Le livret actualise le projet de 2022 et sert de base aux échéances nationales suivantes.",
+      "author": "Marine Le Pen et Jordan Bardella / RN",
+      "date": null,
+      "url": "https://rassemblementnational.fr/documents/WEB-GRN-LIVRET-ENTREPRISE.pdf",
+      "sourceKind": "candidate-programme"
+    },
+    {
+      "questionId": "N2",
+      "actorId": "cand-lepen",
+      "value": -1,
+      "summary": "Le projet prévoit d’abandonner le développement de l’éolien et de laisser les parcs existants arriver à terme.",
+      "locator": "La France entreprend, partie 1, sous-section sur le nucléaire et le mix énergétique. Le livret actualise le projet de 2022 et sert de base aux échéances nationales suivantes.",
+      "author": "Marine Le Pen et Jordan Bardella / RN",
+      "date": null,
+      "url": "https://rassemblementnational.fr/documents/WEB-GRN-LIVRET-ENTREPRISE.pdf",
+      "sourceKind": "candidate-programme"
+    },
+    {
+      "questionId": "N3",
+      "actorId": "cand-lepen",
+      "value": 1,
+      "summary": "Son projet économique prévoit vingt EPR2 à l’horizon 2045, en plus de la prolongation du parc actuel.",
+      "locator": "La France entreprend, partie 1, paragraphe « plan Marie Curie ». Le livret actualise le projet de 2022 et sert de base aux échéances nationales suivantes.",
+      "author": "Marine Le Pen et Jordan Bardella / RN",
+      "date": null,
+      "url": "https://rassemblementnational.fr/documents/WEB-GRN-LIVRET-ENTREPRISE.pdf",
+      "sourceKind": "candidate-programme"
+    },
+    {
+      "questionId": "N2",
+      "actorId": "renaissance",
+      "value": 1,
+      "summary": "Renaissance veut accroître les investissements dans l’éolien en mer et lancer des appels d’offres de plusieurs gigawatts.",
+      "locator": "Convention économique et climatique, pp. 15 et 75 du PDF.",
+      "author": "Renaissance",
+      "date": "2025-07-21",
+      "url": "https://doc.parti.re/Conventions-thematiques_Nouvelle-donne.pdf",
+      "sourceKind": "convention"
+    },
+    {
+      "questionId": "N2",
+      "actorId": "lr",
+      "value": -1,
+      "summary": "Les responsables des Républicains demandent l’arrêt des subventions publiques à l’éolien et au photovoltaïque.",
+      "locator": "Plan pour l’énergie, deuxième principe sur le financement de l’éolien et du photovoltaïque.",
+      "author": "Les Républicains",
+      "date": "2025-07-02",
+      "url": "https://republicains.fr/actualites/2025/07/02/rebatir-un-parc-nucleaire-et-stopper-le-financement-des-renouvelables-notre-plan-pour-lenergie/",
+      "sourceKind": "party-statement"
+    },
+    {
+      "questionId": "P2",
+      "actorId": "lr",
+      "value": -1,
+      "summary": "LR propose d’exonérer les heures dépassant 1 623 heures annuelles des cotisations salariales et patronales, quel que soit le niveau de salaire. La CSG et la CRDS subsisteraient.",
+      "locator": "Travail gagnant, pp. 20–21, proposition sur le seuil annuel de 1 623 heures.",
+      "author": "Les Républicains",
+      "date": null,
+      "url": "https://republicains.fr/wp-content/uploads/2026/01/51705_LesRepublicains_Brochures_A5-40P_DEF.pdf",
+      "sourceKind": "programme"
+    },
+    {
+      "questionId": "P2",
+      "actorId": "cand-retailleau",
+      "value": -1,
+      "summary": "Bruno Retailleau veut exonérer de cotisations les heures effectuées au-delà de 1 623 heures annuelles, y compris pour les salaires élevés.",
+      "locator": "Projet présidentiel, mesure 25, rubrique « L’engagement ».",
+      "author": "Bruno Retailleau",
+      "date": "2026-09-11",
+      "url": "https://www.avecretailleau.fr/projet/mesure/rapprocher-le-brut-du-net-avec-le-seuil-zero-cotisation",
+      "sourceKind": "candidate-programme"
+    },
+    {
+      "questionId": "P3",
+      "actorId": "cand-roussel",
+      "value": 1,
+      "summary": "Fabien Roussel demande de porter rapidement le SMIC à 1 700 euros net.",
+      "locator": "Discours de l’université d’été, passage sur la hausse immédiate des salaires.",
+      "author": "Fabien Roussel",
+      "date": "2026-08-26",
+      "url": "https://www.pcf.fr/ue_26_discours_fr",
+      "sourceKind": "candidate-speech"
+    },
+    {
+      "questionId": "N1",
+      "actorId": "pcf",
+      "value": 1,
+      "summary": "Le Conseil national du PCF demande de fixer les prix selon les coûts de production d’EDF et d’Engie. Sa résolution de mai 2026 réaffirme la sortie du marché européen.",
+      "locator": "Résolution du 18 septembre 2022, alinéa sur les factures des ménages et les coûts d’EDF et d’Engie.",
+      "author": "Conseil national du Parti communiste français",
+      "date": "2022-09-18",
+      "url": "https://www.pcf.fr/r_solution_du_conseil_national_construire_un_renouveau_du_communisme_fran_ais",
+      "sourceKind": "resolution",
+      "corroboration": [
+        {
+          "url": "https://www.pcf.fr/resolution_paix_vie_digne_mai_2026",
+          "date": "2026-05-09",
+          "author": "Conseil national du PCF",
+          "sourceKind": "resolution",
+          "locator": "Alinéa sur les factures et la sortie du marché européen. Ce texte récent ne répète pas la formule de calcul."
+        }
+      ]
+    },
+    {
+      "questionId": "N1",
+      "actorId": "lr",
+      "value": 1,
+      "summary": "LR propose pour les particuliers un prix de référence basé sur le coût complet du parc nucléaire français rénové, avec une marge pour investir.",
+      "locator": "Livret « Électricité », proposition 6, sous-section sur le prix pour les entreprises et les particuliers.",
+      "author": "Les Républicains",
+      "date": null,
+      "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Electricite_vFF070626.pdf",
+      "sourceKind": "programme"
+    },
+    {
+      "questionId": "N1",
+      "actorId": "cand-retailleau",
+      "value": 1,
+      "summary": "Bruno Retailleau propose un contrat entre EDF et les fournisseurs, avec un prix de référence fondé sur les coûts du parc rénové. Il inclut expressément les particuliers.",
+      "locator": "Projet présidentiel, mesure 88, paragraphes sur le contrat et le prix de référence.",
+      "author": "Bruno Retailleau",
+      "date": "2026-09-22",
+      "url": "https://www.avecretailleau.fr/projet/mesure/stabiliser-le-prix-de-l-electricite",
+      "sourceKind": "candidate-programme"
+    },
+    {
+      "questionId": "N2",
+      "actorId": "lfi",
+      "value": 1,
+      "summary": "Le plan Mer fixe un objectif d’au moins 45 GW d’éolien en mer en 2050 et prévoit des investissements publics dans le réseau et les ports nécessaires à son déploiement.",
+      "locator": "Plan Mer, § 3.2 sur la planification des énergies marines, alinéas sur les sites et les investissements.",
+      "author": "La France insoumise / campagne de Jean-Luc Mélenchon",
+      "date": "2026-11-25",
+      "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+      "sourceKind": "programme",
+      "corroboration": [
+        {
+          "url": "https://melenchon2027.fr/actualites/communique/la-france-insoumise-publie-son-plan-pour-redonner-a-la-mer-le-gout-du-futur/",
+          "date": "2026-11-25",
+          "author": "La France insoumise",
+          "sourceKind": "party-statement",
+          "locator": "Annonce officielle attribuant le programme ou le plan au mouvement."
+        }
+      ]
+    },
+    {
+      "questionId": "N2",
+      "actorId": "cand-melenchon",
+      "value": 1,
+      "summary": "Le plan Mer fixe un objectif d’au moins 45 GW d’éolien en mer en 2050 et prévoit des investissements publics dans le réseau et les ports nécessaires à son déploiement.",
+      "locator": "Plan Mer, § 3.2 sur la planification des énergies marines, alinéas sur les sites et les investissements.",
+      "author": "La France insoumise / campagne de Jean-Luc Mélenchon",
+      "date": "2026-11-25",
+      "url": "https://melenchon2027.fr/programme/plans-thematiques/mer/",
+      "sourceKind": "candidate-programme"
+    },
+    {
+      "questionId": "N2",
+      "actorId": "cand-retailleau",
+      "value": -1,
+      "summary": "Bruno Retailleau propose de clore les appels d’offres éoliens en mer encore ouverts et d’attendre une nette hausse de la demande avant d’en relancer.",
+      "locator": "Projet présidentiel, mesure 86, rubrique « L’engagement ».",
+      "author": "Bruno Retailleau",
+      "date": "2026-09-22",
+      "url": "https://www.avecretailleau.fr/projet/mesure/cesser-de-subventionner-ce-qui-fait-monter-la-facture-les",
+      "sourceKind": "candidate-programme"
+    },
+    {
+      "questionId": "N3",
+      "actorId": "cand-retailleau",
+      "value": 1,
+      "summary": "Le candidat défend la construction des six EPR2 prévus. Huit réacteurs supplémentaires dépendraient du respect du calendrier et des coûts.",
+      "locator": "Projet présidentiel, mesure 84, engagement sur les six EPR2.",
+      "author": "Bruno Retailleau",
+      "date": "2026-09-22",
+      "url": "https://www.avecretailleau.fr/projet/mesure/construire-les-epr2-dans-les-couts-et-delais-prevus",
+      "sourceKind": "candidate-programme"
+    },
+    {
+      "questionId": "N3",
+      "actorId": "cand-philippe",
+      "value": 1,
+      "summary": "Édouard Philippe veut engager huit EPR en plus des six déjà prévus.",
+      "locator": "Projet présidentiel, rubrique Énergie, réponse sur le nombre d’EPR.",
+      "author": "Édouard Philippe",
+      "date": "2026-11-18",
+      "url": "https://www.edouardphilippe.fr/programme/energie",
+      "sourceKind": "candidate-programme"
+    },
+    {
+      "questionId": "P3",
+      "actorId": "cand-tondelier",
+      "value": 1,
+      "summary": "Le programme collectif repris par la campagne porte la mesure suivante. SMIC porté à 2 000 € brut.",
+      "locator": "p.55, 13.1",
+      "author": "Les Écologistes",
+      "date": "2026-07",
+      "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf",
+      "sourceKind": "endorsed-programme",
+      "corroboration": [
+        {
+          "author": "Campagne de Marine Tondelier",
+          "date": null,
+          "url": "https://marinetondelier.fr/",
+          "sourceKind": "endorsement",
+          "locator": "Menu « Le programme », entrée « 557 mesures ». Le lien mène au Projet 2027 des Écologistes et à son PDF de juillet 2026."
+        }
+      ]
+    },
+    {
+      "questionId": "N3",
+      "actorId": "cand-tondelier",
+      "value": -1,
+      "summary": "Le programme collectif repris par la campagne porte la mesure suivante. Abandon des nouveaux EPR2 et SMR.",
+      "locator": "p.17, 1.7",
+      "author": "Les Écologistes",
+      "date": "2026-07",
+      "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf",
+      "sourceKind": "endorsed-programme",
+      "corroboration": [
+        {
+          "author": "Campagne de Marine Tondelier",
+          "date": null,
+          "url": "https://marinetondelier.fr/",
+          "sourceKind": "endorsement",
+          "locator": "Menu « Le programme », entrée « 557 mesures ». Le lien mène au Projet 2027 des Écologistes et à son PDF de juillet 2026."
+        }
+      ]
+    },
+    {
+      "questionId": "P1",
+      "actorId": "cand-tondelier",
+      "value": 1,
+      "summary": "Le programme collectif repris par la campagne porte la mesure suivante. Les Écologistes conditionneraient les aides publiques à un écart maximal de un à vingt entre salaire de direction et salaire médian.",
+      "locator": "Programme, p. 55, proposition 13.6.",
+      "author": "Les Écologistes",
+      "date": "2026-07",
+      "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf",
+      "sourceKind": "endorsed-programme",
+      "corroboration": [
+        {
+          "author": "Campagne de Marine Tondelier",
+          "date": null,
+          "url": "https://marinetondelier.fr/",
+          "sourceKind": "endorsement",
+          "locator": "Menu « Le programme », entrée « 557 mesures ». Le lien mène au Projet 2027 des Écologistes et à son PDF de juillet 2026."
+        }
+      ]
+    }
+  ],
+  "review": [
+    {
+      "actorId": "renaissance",
+      "topic": "income",
+      "reason": "La convention traite de la rémunération du travail et de l’allègement des prélèvements. Elle ne tranche pas les trois mesures salariales formulées ici.",
+      "url": "https://doc.parti.re/Conventions-thematiques_Nouvelle-donne.pdf"
+    },
+    {
+      "actorId": "renaissance",
+      "topic": "electricity",
+      "reason": "La convention précise ses choix sur les EPR et l’éolien marin. Son objectif de baisse des coûts ne donne pas de règle de calcul du prix payé par les ménages.",
+      "url": "https://doc.parti.re/Conventions-thematiques_Nouvelle-donne.pdf"
+    },
+    {
+      "actorId": "modem",
+      "topic": "income",
+      "reason": "Le dossier budgétaire propose de rapprocher le net du brut pour les salariés modestes. Cette mesure ne relève ni le minimum légal ni les cotisations sur les heures supplémentaires des hauts salaires.",
+      "url": "https://www.mouvementdemocrate.fr/system/files/documents/Dossier%20de%20presse%20budget%202026%20%283%29.pdf"
+    },
+    {
+      "actorId": "modem",
+      "topic": "electricity",
+      "reason": "Le texte de priorités défend le nucléaire et les renouvelables en général. Le livret de 2024 contient des contributions. En 2023, Louise Morel a expressément soutenu les nouveaux EPR au nom du groupe parlementaire MoDem et Indépendants. L’attribution au parti demeure ouverte.",
+      "url": "https://www.mouvementdemocrate.fr/actualites/louise-morel-le-modem-partage-les-objectifs-de-sobriete-et-de-decarbonation-de-notre"
+    },
+    {
+      "actorId": "horizons",
+      "topic": "income",
+      "reason": "La territorialisation du SMIC figure dans le plaidoyer des Jeunes Horizons et laisse ouverte la question d’une hausse nationale. Le document identifie ses auteurs comme l’organisation de jeunesse.",
+      "url": "https://horizonsleparti.fr/wp-content/uploads/2026/02/Plaidoyer-Jeunes-Horizons.pdf"
+    },
+    {
+      "actorId": "horizons",
+      "topic": "electricity",
+      "reason": "La note du parti sur l’énergie invite les comités locaux à débattre des EPR. L’engagement de construire huit EPR supplémentaires figure dans le programme personnel d’Édouard Philippe.",
+      "url": "https://horizonsleparti.fr/wp-content/uploads/2022/10/Les-Notes-dHORIZONS-N%C2%B002.pdf"
+    },
+    {
+      "actorId": "udi",
+      "topic": "income",
+      "reason": "La tribune du délégué à l’économie analyse la revalorisation automatique de décembre. Elle ne demande pas au nom du parti de relever le SMIC au-delà de l’indexation.",
+      "url": "https://parti-udi.fr/actualites/le-pouvoir-d-achat-n-est-pas-qu-une-question-de-revenus"
+    },
+    {
+      "actorId": "udi",
+      "topic": "electricity",
+      "reason": "Le parti revendique un projet industriel européen de réacteurs et un mix décarboné. La construction de nouveaux réacteurs en France, le calcul des tarifs domestiques et l’aide à l’éolien en mer demandent chacun un engagement plus précis.",
+      "url": "https://parti-udi.fr/actualites/ludi-engagee-dans-la-liste-besoin-deurope"
+    },
+    {
+      "actorId": "pp",
+      "topic": "income",
+      "reason": "Acte I chiffre le SMIC à 1 600 euros net et vise un moindre écart de salaires. La publication nationale du 3 novembre propose 1 700 euros sans préciser s’il s’agit d’un montant net. Les deux textes vont dans le même sens sur la hausse.",
+      "url": "https://action.place-publique.eu/actualite/13q42wkiDRW2ScIYsTNAeS/sortir-de-la-crise-10-propositions"
+    },
+    {
+      "actorId": "pp",
+      "topic": "electricity",
+      "reason": "Acte I distingue la construction d’unités nucléaires et l’indexation d’une partie de la facture sur les coûts. Le développement des renouvelables dans ce même chapitre reste général sur le financement de parcs éoliens en mer.",
+      "url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf"
+    },
+    {
+      "actorId": "ps",
+      "topic": "income",
+      "reason": "Les trois mesures figurent dans le chapitre « Vivre libres ». Le projet a été adopté le 1er juillet 2026. Le plafond de rémunération s’applique au groupe consolidé.",
+      "url": "https://parti-socialiste.fr/actualites/le-projet-socialiste-adopte/"
+    },
+    {
+      "actorId": "ps",
+      "topic": "electricity",
+      "reason": "Le projet prévoit un renouvellement partiel du parc historique, un débat sur le mix et l’extension des tarifs réglementés. Il laisse ouverts le type de réacteurs à construire et la formule de fixation du prix.",
+      "url": "https://projet-socialiste.fr/projet/vivre-libres/"
+    },
+    {
+      "actorId": "lr",
+      "topic": "income",
+      "reason": "Le plan sur le travail précise le seuil annuel et les cotisations à supprimer. Augmenter le net par une baisse de cotisations ne suffit pas à établir une position sur la hausse discrétionnaire du SMIC.",
+      "url": "https://republicains.fr/wp-content/uploads/2026/01/51705_LesRepublicains_Brochures_A5-40P_DEF.pdf"
+    },
+    {
+      "actorId": "lr",
+      "topic": "electricity",
+      "reason": "Le livret du parti traite séparément des nouveaux EPR2, de l’arrêt des subventions à l’éolien et d’un contrat protégeant les consommateurs. Les propositions personnelles de Bruno Retailleau disposent de leurs propres fiches.",
+      "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Electricite_vFF070626.pdf"
+    },
+    {
+      "actorId": "eelv",
+      "topic": "income",
+      "reason": "La proposition 13.6 retient le salaire médian comme référence pour le rapport de un à vingt. La proposition 13.1 exprime la hausse du SMIC en brut.",
+      "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf"
+    },
+    {
+      "actorId": "eelv",
+      "topic": "electricity",
+      "reason": "Le programme national est explicite sur l’arrêt des nouveaux réacteurs et le développement des renouvelables. L’écrit local examiné sur la baie de Morlaix n’établit pas à lui seul une position nationale sur le financement de l’éolien en mer.",
+      "url": "https://bretagne.lesecologistes.fr/posts/5yE9D1gfrZZojmuFyt8oCW/parc-eolien-en-baie-de-morlaix"
+    },
+    {
+      "actorId": "pcf",
+      "topic": "income",
+      "reason": "La résolution de mai 2026 fixe une hausse immédiate et un objectif de SMIC brut. Un ancien programme de 2017 prévoyait aussi une échelle de un à vingt. Le texte de 2026 vérifié ne renouvelle pas ce plafond.",
+      "url": "https://oise.pcf.fr/sites/default/files/2017-pcf-programme-la_france_en_commun.pdf"
+    },
+    {
+      "actorId": "pcf",
+      "topic": "electricity",
+      "reason": "La résolution de 2026 réaffirme la sortie du marché de l’énergie, le programme de réacteurs et la relance des renouvelables. La formule des prix fondés sur les coûts vient d’une résolution nationale de 2022. La relance des renouvelables ne précise pas ici le soutien à l’éolien en mer.",
+      "url": "https://www.pcf.fr/resolution_paix_vie_digne_mai_2026"
+    },
+    {
+      "actorId": "lfi",
+      "topic": "income",
+      "reason": "Le mouvement revendique L’Avenir en commun. Le chapitre sur les salaires établit le salaire maximal et le SMIC à 1 700 euros net. La règle particulière des trois SMIC pour les heures supplémentaires n’y est pas documentée.",
+      "url": "https://lafranceinsoumise.fr/2026/11/02/avenir-en-commun-nouvelle-france/"
+    },
+    {
+      "actorId": "lfi",
+      "topic": "electricity",
+      "reason": "Le plan Mer a été présenté au nom de la France insoumise et de son candidat le 25 novembre 2026. Le texte traite directement des investissements publics et des parcs éoliens en mer. La sortie du marché n’indique pas à elle seule le mode de calcul de la facture.",
+      "url": "https://melenchon2027.fr/actualites/communique/la-france-insoumise-publie-son-plan-pour-redonner-a-la-mer-le-gout-du-futur/"
+    },
+    {
+      "actorId": "rn",
+      "topic": "income",
+      "reason": "Le texte législatif propose une exonération pour des hausses de salaire volontaires. Cette incitation ne fixe pas de nouveau SMIC. La critique du coup de pouce manquant en 2016 est trop ancienne pour résoudre la question actuelle.",
+      "url": "https://municipales2026.rassemblementnational.fr/documents/202406-programme.pdf"
+    },
+    {
+      "actorId": "rn",
+      "topic": "electricity",
+      "reason": "Le programme européen 2024 précise le principe d’un prix proche des coûts français. Le livret économique porté par Le Pen et Bardella prévoit l’abandon du développement éolien. L’engagement législatif sur les réacteurs est confirmé par le communiqué de mars 2025.",
+      "url": "https://rassemblementnational.fr/communiques/les-conclusions-irresponsables-du-conseil-de-politique-nucleaire-demmanuel-macron-maintiennent-la-filiere-dans-limpasse"
+    }
+  ]
+}

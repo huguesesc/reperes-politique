@@ -1,0 +1,716 @@
+{
+  "questions": [
+    {
+      "id": "H1",
+      "topic": "housing",
+      "kind": "principle",
+      "statement": "Dans les villes où il est difficile de se loger, la loi devrait imposer une part minimale de logements sociaux.",
+      "context": "Ce seuil porte sur la part des résidences principales dans chaque commune concernée. Une autre approche consiste à négocier localement le nombre de logements sociaux à construire."
+    },
+    {
+      "id": "H2",
+      "topic": "housing",
+      "kind": "tradeoff",
+      "statement": "Là où les logements manquent, on devrait pouvoir construire davantage dans les quartiers pavillonnaires, même si les maisons y deviennent plus rapprochées.",
+      "context": "Diviser un grand terrain peut permettre d’y construire une nouvelle maison. Cela change aussi l’espace dont disposent les voisins et la place des jardins."
+    },
+    {
+      "id": "H3",
+      "topic": "housing",
+      "kind": "application",
+      "statement": "Dans les zones où il est difficile de se loger, il devrait être possible de plafonner les loyers des logements privés.",
+      "context": "Le plafond limite le loyer que le propriétaire peut demander pour un logement. On peut soutenir cette possibilité tout en laissant la commune décider de son application."
+    },
+    {
+      "id": "M1",
+      "topic": "health",
+      "kind": "principle",
+      "statement": "Une consultation chez un médecin conventionné devrait toujours être facturée au tarif de la Sécurité sociale.",
+      "context": "Un dépassement d’honoraires est la somme demandée au-delà de ce tarif. La question porte sur la possibilité d’en facturer, même avec un plafond."
+    },
+    {
+      "id": "M2",
+      "topic": "health",
+      "kind": "tradeoff",
+      "statement": "Pour mieux répartir les médecins, on devrait pouvoir limiter leur liberté de choisir où ils installent leur cabinet.",
+      "context": "Une règle pourrait, par exemple, réserver les nouvelles installations dans une zone déjà bien pourvue au remplacement d’un médecin qui part."
+    },
+    {
+      "id": "M3",
+      "topic": "health",
+      "kind": "application",
+      "statement": "Dans les territoires qui manquent de médecins, les pouvoirs publics devraient soutenir l’ouverture de lieux où médecins et autres soignants reçoivent leurs patients dans les mêmes locaux.",
+      "context": "Des communes peuvent par exemple aménager des locaux pour une équipe de soins. Cela suppose d’y consacrer des moyens qui pourraient aussi servir à aider des cabinets individuels."
+    }
+  ],
+  "evidence": [
+    {
+      "questionId": "H1",
+      "actorId": "eelv",
+      "value": 1,
+      "summary": "Le parti veut renforcer les sanctions relatives aux seuils de 20 ou 25 % et porter l’objectif à 30 % dans les communes les plus tendues d’ici 2035.",
+      "locator": "Projet 2027, p. 20, mesure 3",
+      "author": "Les Écologistes",
+      "date": "2026-07",
+      "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf",
+      "sourceKind": "programme"
+    },
+    {
+      "questionId": "H2",
+      "actorId": "eelv",
+      "value": 1,
+      "summary": "Le programme soutient une densification progressive et propose de faciliter les divisions de parcelles dans les quartiers déjà bâtis.",
+      "locator": "Projet 2027, p. 21, mesure 7",
+      "author": "Les Écologistes",
+      "date": "2026-07",
+      "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf",
+      "sourceKind": "programme"
+    },
+    {
+      "questionId": "H3",
+      "actorId": "eelv",
+      "value": 1,
+      "summary": "Le parti veut pérenniser l’encadrement des loyers et en améliorer le fonctionnement.",
+      "locator": "Projet 2027, p. 20, mesure 1",
+      "author": "Les Écologistes",
+      "date": "2026-07",
+      "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf",
+      "sourceKind": "programme"
+    },
+    {
+      "questionId": "M1",
+      "actorId": "eelv",
+      "value": -1,
+      "summary": "Le programme permettrait des dépassements plafonnés à 50 % du tarif pour une partie des patients et les interdirait pour la moitié des ménages aux revenus les plus faibles.",
+      "locator": "Projet 2027, p. 111, mesure 5",
+      "author": "Les Écologistes",
+      "date": "2026-07",
+      "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf",
+      "sourceKind": "programme"
+    },
+    {
+      "questionId": "M2",
+      "actorId": "eelv",
+      "value": 1,
+      "summary": "Les Écologistes proposent une autorisation de plein droit dans les zones qui manquent de médecins. Ailleurs, l’installation serait liée à une cessation d’activité.",
+      "locator": "Projet 2027, p. 151, mesure 2",
+      "author": "Les Écologistes",
+      "date": "2026-07",
+      "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf",
+      "sourceKind": "programme"
+    },
+    {
+      "questionId": "M3",
+      "actorId": "eelv",
+      "value": 1,
+      "summary": "Le parti propose 2 000 centres de santé supplémentaires d’ici 2030, notamment en zone rurale et dans les quartiers prioritaires, pour plusieurs professions de santé.",
+      "locator": "Projet 2027, p. 114, mesure 1, et p. 151, mesure 2",
+      "author": "Les Écologistes",
+      "date": "2026-07",
+      "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf",
+      "sourceKind": "programme"
+    },
+    {
+      "questionId": "H1",
+      "actorId": "lr",
+      "value": -1,
+      "summary": "LR propose de supprimer les quotas communaux de 20 % et 25 %. En zone tendue, le parti envisage un engagement local exprimé en nombre de logements.",
+      "locator": "Loger les Français, décision 4 du résumé et proposition 10 sur la loi SRU",
+      "author": "Les Républicains",
+      "date": null,
+      "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf",
+      "sourceKind": "programme"
+    },
+    {
+      "questionId": "H2",
+      "actorId": "lr",
+      "value": -1,
+      "summary": "Le parti réserve la construction sur des parcelles pavillonnaires divisées aux secteurs sans forte tension immobilière. En zone tendue, il privilégie la reconversion des bureaux et du bâti existant.",
+      "locator": "Loger les Français, passage « Permettre la densification douce dans les quartiers pavillonnaires »",
+      "author": "Les Républicains",
+      "date": null,
+      "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf",
+      "sourceKind": "programme"
+    },
+    {
+      "questionId": "H3",
+      "actorId": "lr",
+      "value": -1,
+      "summary": "LR propose de supprimer le dispositif d’encadrement des loyers privés issu de la loi Elan.",
+      "locator": "Loger les Français, décision 3 du résumé",
+      "author": "Les Républicains",
+      "date": null,
+      "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf",
+      "sourceKind": "programme"
+    },
+    {
+      "questionId": "H1",
+      "actorId": "ps",
+      "value": 1,
+      "summary": "Le PS souhaite réviser la loi SRU et renforcer les sanctions pour les villes qui manquent à leur obligation de logement social.",
+      "locator": "Refaire société, mesure sur les villes carencées et la loi SRU",
+      "author": "Parti socialiste",
+      "date": null,
+      "url": "https://projet-socialiste.fr/projet/refaire-societe/",
+      "sourceKind": "programme"
+    },
+    {
+      "questionId": "H3",
+      "actorId": "ps",
+      "value": 1,
+      "summary": "Le projet socialiste cite explicitement l’encadrement des loyers parmi ses moyens de rendre le logement abordable.",
+      "locator": "Vivre libres, mesure sur l’accès à un logement digne et abordable",
+      "author": "Parti socialiste",
+      "date": null,
+      "url": "https://projet-socialiste.fr/projet/vivre-libres/",
+      "sourceKind": "programme"
+    },
+    {
+      "questionId": "M1",
+      "actorId": "ps",
+      "value": -1,
+      "summary": "Le PS conserve la possibilité de dépasser le tarif pour des praticiens de secteur 2 et propose de limiter le dépassement à 50 % du tarif opposable.",
+      "locator": "Être en sécurité(s), « Garantir l’accès aux soins et réduire les restes à charge »",
+      "author": "Parti socialiste",
+      "date": null,
+      "url": "https://projet-socialiste.fr/projet/etre-en-securites/",
+      "sourceKind": "programme"
+    },
+    {
+      "questionId": "M2",
+      "actorId": "ps",
+      "value": 1,
+      "summary": "Le PS propose d’interdire les nouvelles installations de secteur 2 dans les zones déjà bien dotées. La règle citée concerne cette catégorie de médecins.",
+      "locator": "Être en sécurité(s), mesure sur l’installation en secteur 2",
+      "author": "Parti socialiste",
+      "date": null,
+      "url": "https://projet-socialiste.fr/projet/etre-en-securites/",
+      "sourceKind": "programme"
+    },
+    {
+      "questionId": "M3",
+      "actorId": "ps",
+      "value": 1,
+      "summary": "Le PS propose de développer les centres de santé publics, associatifs ou départementaux dans les territoires sous-dotés, avec une place pour le salariat médical.",
+      "locator": "Être en sécurité(s), mesure sur les centres de santé dans les territoires sous-dotés",
+      "author": "Parti socialiste",
+      "date": null,
+      "url": "https://projet-socialiste.fr/projet/etre-en-securites/",
+      "sourceKind": "programme"
+    },
+    {
+      "questionId": "H3",
+      "actorId": "pp",
+      "value": 1,
+      "summary": "Place publique veut encadrer les loyers là où la tension immobilière est particulièrement forte.",
+      "locator": "Acte I, chantier 31, p. 64",
+      "author": "Place publique",
+      "date": null,
+      "url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf",
+      "sourceKind": "programme"
+    },
+    {
+      "questionId": "M3",
+      "actorId": "pp",
+      "value": 1,
+      "summary": "Le parti veut développer selon les besoins locaux des centres ou maisons de santé et favoriser les équipes de professionnels qui travaillent ensemble.",
+      "locator": "Acte I, chantier 23, p. 50",
+      "author": "Place publique",
+      "date": null,
+      "url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf",
+      "sourceKind": "programme"
+    },
+    {
+      "questionId": "H1",
+      "actorId": "pcf",
+      "value": 1,
+      "summary": "Le PCF propose que les communes urbaines concernées atteignent 30 % de logements sociaux.",
+      "locator": "Communiqué du PCF, paragraphes sur la révision de la loi SRU",
+      "author": "Parti communiste français",
+      "date": "2026-09-26",
+      "url": "https://www.pcf.fr/une_loi_sru_2_avec_un_taux_de_logements_sociaux_porte_a_30",
+      "sourceKind": "party-statement"
+    },
+    {
+      "questionId": "H3",
+      "actorId": "pcf",
+      "value": 1,
+      "summary": "Le programme national du PCF pour les municipales défend l’encadrement des loyers comme moyen de limiter la hausse du coût du logement.",
+      "locator": "Municipales 2026, propositions sur le logement, entrée « Encadrement des loyers »",
+      "author": "Parti communiste français",
+      "date": null,
+      "url": "https://www.pcf.fr/municipales_2026_le_programme",
+      "sourceKind": "programme"
+    },
+    {
+      "questionId": "M1",
+      "actorId": "pcf",
+      "value": 1,
+      "summary": "Le parti demande la suppression immédiate des dépassements d’honoraires dans sa pétition pour la Sécurité sociale.",
+      "locator": "Pétition « Stop aux dépassements d’honoraires », première revendication",
+      "author": "Parti communiste français",
+      "date": null,
+      "url": "https://www.pcf.fr/petition_securite_sociale",
+      "sourceKind": "party-statement"
+    },
+    {
+      "questionId": "M3",
+      "actorId": "pcf",
+      "value": 1,
+      "summary": "Le programme municipal national propose des centres publics communaux ou intercommunaux avec des équipes pluridisciplinaires et des médecins salariés.",
+      "locator": "Municipales 2026, rubrique santé, mesure 1 sur les centres de santé publics",
+      "author": "Parti communiste français",
+      "date": null,
+      "url": "https://www.pcf.fr/municipales_2026_le_programme",
+      "sourceKind": "programme"
+    },
+    {
+      "questionId": "H1",
+      "actorId": "rn",
+      "value": -1,
+      "summary": "Le RN demande l’abrogation de la loi SRU, des quotas de logements sociaux qu’il dénonce et des amendes imposées aux communes.",
+      "locator": "Pétition nationale sur le logement, première revendication",
+      "author": "Rassemblement national",
+      "date": null,
+      "url": "https://rassemblementnational.fr/petition/logement-avec-marine-le-pen-appliquons-la-priorite-nationale",
+      "sourceKind": "party-statement"
+    },
+    {
+      "questionId": "M3",
+      "actorId": "renaissance",
+      "value": 1,
+      "summary": "Pour ses municipalités, Renaissance propose de créer ou de renforcer des maisons de santé pluridisciplinaires, avec salariat communal si nécessaire.",
+      "locator": "50 ambitions pour nos communes, ambition 20 « Des médecins près de chez vous »",
+      "author": "Renaissance",
+      "date": null,
+      "url": "https://parti-renaissance.fr/nos-ambitions/des-medecins-pres-de-chez-vous",
+      "sourceKind": "programme"
+    },
+    {
+      "questionId": "M3",
+      "actorId": "horizons",
+      "value": 1,
+      "summary": "Le parti recommande aux maires des solutions reproductibles et y inclut le pôle de santé de Pavilly, où la commune a aménagé des locaux partagés pour plusieurs professions.",
+      "locator": "Recueil des bonnes solutions des maires Horizons, introduction et fiche « Un pôle de santé dans une usine réaffectée »",
+      "author": "Horizons",
+      "date": null,
+      "url": "https://horizonsleparti.fr/wp-content/uploads/2026/01/Guide-des-Maires-HORIZONS-2026-148x210-V5.pdf",
+      "sourceKind": "party-statement"
+    },
+    {
+      "questionId": "H1",
+      "actorId": "lfi",
+      "value": 1,
+      "summary": "Le programme porte à 30 % le seuil de logements sociaux dans les villes concernées et prévoit de renforcer les sanctions en cas de manquement.",
+      "locator": "Livre, chapitre 3 « Une France sans déserts de droits », mesure sur la loi SRU",
+      "author": "L’Avenir en commun, programme de La France insoumise et de Jean-Luc Mélenchon",
+      "date": null,
+      "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre3/",
+      "sourceKind": "programme"
+    },
+    {
+      "questionId": "H3",
+      "actorId": "lfi",
+      "value": 1,
+      "summary": "Le programme prévoit de geler les loyers pendant la mise en place d’un encadrement sur tout le territoire, avec une baisse dans les grandes villes.",
+      "locator": "Livre, chapitre 3 « Une France sans déserts de droits », mesure sur les loyers",
+      "author": "L’Avenir en commun, programme de La France insoumise et de Jean-Luc Mélenchon",
+      "date": null,
+      "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre3/",
+      "sourceKind": "programme"
+    },
+    {
+      "questionId": "M1",
+      "actorId": "lfi",
+      "value": 1,
+      "summary": "Le plan prévoit de mettre fin aux dépassements après revalorisation des rémunérations des soignants.",
+      "locator": "Plan santé, p. 20 et p. 24, section 2.3",
+      "author": "L’Avenir en commun, programme de La France insoumise et de Jean-Luc Mélenchon",
+      "date": null,
+      "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+      "sourceKind": "programme"
+    },
+    {
+      "questionId": "M3",
+      "actorId": "lfi",
+      "value": 1,
+      "summary": "Le plan programme des centres de santé pluridisciplinaires publics ou communautaires, avec des équipes salariées, en priorité là où l’accès aux soins est difficile.",
+      "locator": "Plan santé, p. 22, section 2.2",
+      "author": "L’Avenir en commun, programme de La France insoumise et de Jean-Luc Mélenchon",
+      "date": null,
+      "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+      "sourceKind": "programme"
+    },
+    {
+      "questionId": "H1",
+      "actorId": "cand-melenchon",
+      "value": 1,
+      "summary": "Le programme porte à 30 % le seuil de logements sociaux dans les villes concernées et prévoit de renforcer les sanctions en cas de manquement.",
+      "locator": "Livre, chapitre 3 « Une France sans déserts de droits », mesure sur la loi SRU",
+      "author": "L’Avenir en commun, programme de La France insoumise et de Jean-Luc Mélenchon",
+      "date": null,
+      "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre3/",
+      "sourceKind": "candidate-programme"
+    },
+    {
+      "questionId": "H3",
+      "actorId": "cand-melenchon",
+      "value": 1,
+      "summary": "Le programme prévoit de geler les loyers pendant la mise en place d’un encadrement sur tout le territoire, avec une baisse dans les grandes villes.",
+      "locator": "Livre, chapitre 3 « Une France sans déserts de droits », mesure sur les loyers",
+      "author": "L’Avenir en commun, programme de La France insoumise et de Jean-Luc Mélenchon",
+      "date": null,
+      "url": "https://melenchon2027.fr/programme/livre/fonder-la-6e-republique/chapitre3/",
+      "sourceKind": "candidate-programme"
+    },
+    {
+      "questionId": "M1",
+      "actorId": "cand-melenchon",
+      "value": 1,
+      "summary": "Le plan prévoit de mettre fin aux dépassements après revalorisation des rémunérations des soignants.",
+      "locator": "Plan santé, p. 20 et p. 24, section 2.3",
+      "author": "L’Avenir en commun, programme de La France insoumise et de Jean-Luc Mélenchon",
+      "date": null,
+      "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+      "sourceKind": "candidate-programme"
+    },
+    {
+      "questionId": "M3",
+      "actorId": "cand-melenchon",
+      "value": 1,
+      "summary": "Le plan programme des centres de santé pluridisciplinaires publics ou communautaires, avec des équipes salariées, en priorité là où l’accès aux soins est difficile.",
+      "locator": "Plan santé, p. 22, section 2.2",
+      "author": "L’Avenir en commun, programme de La France insoumise et de Jean-Luc Mélenchon",
+      "date": null,
+      "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf",
+      "sourceKind": "candidate-programme"
+    },
+    {
+      "questionId": "H1",
+      "actorId": "cand-lepen",
+      "value": -1,
+      "summary": "Marine Le Pen promet de supprimer la loi SRU et ses quotas communaux dans une lettre présentant son plan présidentiel.",
+      "locator": "Lettre aux professionnels de l’immobilier, passage sur l’abrogation de la loi SRU",
+      "author": "Marine Le Pen",
+      "date": "2026-09-21",
+      "url": "https://rassemblementnational.fr/lettre-ouverte/lettre-ouverte-de-marine-le-pen-aux-professionnels-de-limmobilier",
+      "sourceKind": "candidate-speech"
+    },
+    {
+      "questionId": "H3",
+      "actorId": "cand-philippe",
+      "value": 1,
+      "summary": "Édouard Philippe propose que le maire puisse choisir d’instaurer ou non l’encadrement des loyers.",
+      "locator": "Programme Logement, question « Quels pouvoirs pour les maires en matière de logement ? »",
+      "author": "Édouard Philippe",
+      "date": null,
+      "url": "https://www.edouardphilippe.fr/programme/logement",
+      "sourceKind": "candidate-programme"
+    },
+    {
+      "questionId": "M1",
+      "actorId": "cand-philippe",
+      "value": -1,
+      "summary": "Édouard Philippe conserve des dépassements plafonnés et impose aux médecins d’effectuer une part de leur activité sans dépassement.",
+      "locator": "Programme Santé, propositions sur les dépassements d’honoraires",
+      "author": "Édouard Philippe",
+      "date": null,
+      "url": "https://www.edouardphilippe.fr/programme/sante",
+      "sourceKind": "candidate-programme"
+    },
+    {
+      "questionId": "M2",
+      "actorId": "cand-philippe",
+      "value": 1,
+      "summary": "Il laisse d’abord un an à la négociation. En cas d’échec, une nouvelle installation en territoire bien doté supposerait le départ d’un confrère.",
+      "locator": "Programme Santé, question sur la régulation de l’installation des médecins",
+      "author": "Édouard Philippe",
+      "date": null,
+      "url": "https://www.edouardphilippe.fr/programme/sante",
+      "sourceKind": "candidate-programme"
+    },
+    {
+      "questionId": "M3",
+      "actorId": "cand-retailleau",
+      "value": 1,
+      "summary": "Le projet présidentiel soutient les maisons de santé pluriprofessionnelles dans sa réponse sur les déserts médicaux.",
+      "locator": "Foire aux questions du projet, question 9",
+      "author": "Campagne de Bruno Retailleau",
+      "date": null,
+      "url": "https://www.avecretailleau.fr/projet/faq",
+      "sourceKind": "candidate-programme"
+    },
+    {
+      "questionId": "H1",
+      "actorId": "cand-tondelier",
+      "value": 1,
+      "summary": "Le programme collectif repris par la campagne porte la mesure suivante. Le parti veut renforcer les sanctions relatives aux seuils de 20 ou 25 % et porter l’objectif à 30 % dans les communes les plus tendues d’ici 2035.",
+      "locator": "Projet 2027, p. 20, mesure 3",
+      "author": "Les Écologistes",
+      "date": "2026-07",
+      "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf",
+      "sourceKind": "endorsed-programme",
+      "corroboration": [
+        {
+          "author": "Campagne de Marine Tondelier",
+          "date": null,
+          "url": "https://marinetondelier.fr/",
+          "sourceKind": "endorsement",
+          "locator": "Menu « Le programme », entrée « 557 mesures ». Le lien mène au Projet 2027 des Écologistes et à son PDF de juillet 2026."
+        }
+      ]
+    },
+    {
+      "questionId": "H2",
+      "actorId": "cand-tondelier",
+      "value": 1,
+      "summary": "Le programme collectif repris par la campagne porte la mesure suivante. Le programme soutient une densification progressive et propose de faciliter les divisions de parcelles dans les quartiers déjà bâtis.",
+      "locator": "Projet 2027, p. 21, mesure 7",
+      "author": "Les Écologistes",
+      "date": "2026-07",
+      "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf",
+      "sourceKind": "endorsed-programme",
+      "corroboration": [
+        {
+          "author": "Campagne de Marine Tondelier",
+          "date": null,
+          "url": "https://marinetondelier.fr/",
+          "sourceKind": "endorsement",
+          "locator": "Menu « Le programme », entrée « 557 mesures ». Le lien mène au Projet 2027 des Écologistes et à son PDF de juillet 2026."
+        }
+      ]
+    },
+    {
+      "questionId": "H3",
+      "actorId": "cand-tondelier",
+      "value": 1,
+      "summary": "Le programme collectif repris par la campagne porte la mesure suivante. Le parti veut pérenniser l’encadrement des loyers et en améliorer le fonctionnement.",
+      "locator": "Projet 2027, p. 20, mesure 1",
+      "author": "Les Écologistes",
+      "date": "2026-07",
+      "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf",
+      "sourceKind": "endorsed-programme",
+      "corroboration": [
+        {
+          "author": "Campagne de Marine Tondelier",
+          "date": null,
+          "url": "https://marinetondelier.fr/",
+          "sourceKind": "endorsement",
+          "locator": "Menu « Le programme », entrée « 557 mesures ». Le lien mène au Projet 2027 des Écologistes et à son PDF de juillet 2026."
+        }
+      ]
+    },
+    {
+      "questionId": "M1",
+      "actorId": "cand-tondelier",
+      "value": -1,
+      "summary": "Le programme collectif repris par la campagne porte la mesure suivante. Le programme permettrait des dépassements plafonnés à 50 % du tarif pour une partie des patients et les interdirait pour la moitié des ménages aux revenus les plus faibles.",
+      "locator": "Projet 2027, p. 111, mesure 5",
+      "author": "Les Écologistes",
+      "date": "2026-07",
+      "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf",
+      "sourceKind": "endorsed-programme",
+      "corroboration": [
+        {
+          "author": "Campagne de Marine Tondelier",
+          "date": null,
+          "url": "https://marinetondelier.fr/",
+          "sourceKind": "endorsement",
+          "locator": "Menu « Le programme », entrée « 557 mesures ». Le lien mène au Projet 2027 des Écologistes et à son PDF de juillet 2026."
+        }
+      ]
+    },
+    {
+      "questionId": "M2",
+      "actorId": "cand-tondelier",
+      "value": 1,
+      "summary": "Le programme collectif repris par la campagne porte la mesure suivante. Les Écologistes proposent une autorisation de plein droit dans les zones qui manquent de médecins. Ailleurs, l’installation serait liée à une cessation d’activité.",
+      "locator": "Projet 2027, p. 151, mesure 2",
+      "author": "Les Écologistes",
+      "date": "2026-07",
+      "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf",
+      "sourceKind": "endorsed-programme",
+      "corroboration": [
+        {
+          "author": "Campagne de Marine Tondelier",
+          "date": null,
+          "url": "https://marinetondelier.fr/",
+          "sourceKind": "endorsement",
+          "locator": "Menu « Le programme », entrée « 557 mesures ». Le lien mène au Projet 2027 des Écologistes et à son PDF de juillet 2026."
+        }
+      ]
+    },
+    {
+      "questionId": "M3",
+      "actorId": "cand-tondelier",
+      "value": 1,
+      "summary": "Le programme collectif repris par la campagne porte la mesure suivante. Le parti propose 2 000 centres de santé supplémentaires d’ici 2030, notamment en zone rurale et dans les quartiers prioritaires, pour plusieurs professions de santé.",
+      "locator": "Projet 2027, p. 114, mesure 1, et p. 151, mesure 2",
+      "author": "Les Écologistes",
+      "date": "2026-07",
+      "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf",
+      "sourceKind": "endorsed-programme",
+      "corroboration": [
+        {
+          "author": "Campagne de Marine Tondelier",
+          "date": null,
+          "url": "https://marinetondelier.fr/",
+          "sourceKind": "endorsement",
+          "locator": "Menu « Le programme », entrée « 557 mesures ». Le lien mène au Projet 2027 des Écologistes et à son PDF de juillet 2026."
+        }
+      ]
+    }
+  ],
+  "review": [
+    {
+      "actorId": "renaissance",
+      "topic": "housing",
+      "reason": "Le programme municipal prévoit une garantie contre les loyers impayés et une régulation des meublés touristiques. Ces deux mesures laissent ouverte la question du prix maximal d’un bail privé.",
+      "url": "https://parti-renaissance.fr/nos-ambitions/permettre-lacces-a-un-logement-abordable"
+    },
+    {
+      "actorId": "renaissance",
+      "topic": "health",
+      "reason": "L’engagement municipal porte sur les lieux de soins et le salariat. Il ne précise ni les règles de dépassement des honoraires ni une éventuelle restriction géographique à l’installation.",
+      "url": "https://parti-renaissance.fr/nos-ambitions/des-medecins-pres-de-chez-vous"
+    },
+    {
+      "actorId": "modem",
+      "topic": "housing",
+      "reason": "François Bayrou a défendu la densification devant le Parlement en tant que Premier ministre. Ce discours engage son gouvernement et laisse ouverte la politique du parti sur les parcelles pavillonnaires en zone tendue.",
+      "url": "https://modemffe.mouvementdemocrate.fr/actualites/declaration-de-politique-generale-du-premier-ministre-francois-bayrou-video-7391-video"
+    },
+    {
+      "actorId": "modem",
+      "topic": "health",
+      "reason": "Le livret du congrès 2024 rassemble des contributions. Une proposition de santé figurant dans ce recueil nécessite une adoption identifiable avant de servir de position collective.",
+      "url": "https://www.mouvementdemocrate.fr/system/files/documents/C24_LivretContributions_Web_0.pdf"
+    },
+    {
+      "actorId": "horizons",
+      "topic": "housing",
+      "reason": "Le manifeste national consacre le rôle des élus locaux sans trancher le calcul des obligations de logement social, les parcelles pavillonnaires en zone tendue ou le plafonnement des loyers.",
+      "url": "https://horizonsleparti.fr/le-manifeste/"
+    },
+    {
+      "actorId": "horizons",
+      "topic": "health",
+      "reason": "Le guide des maires recommande de reproduire le pôle de santé de Pavilly. Les règles relatives aux honoraires et à la liberté d’installation ne figurent pas dans cette fiche.",
+      "url": "https://horizonsleparti.fr/wp-content/uploads/2026/01/Guide-des-Maires-HORIZONS-2026-148x210-V5.pdf"
+    },
+    {
+      "actorId": "udi",
+      "topic": "housing",
+      "reason": "La proposition officielle du 3 avril 2017 conserve une obligation diversifiée en zone tendue et supprime les quotas ailleurs. Cette position ancienne est conservée comme historique en l’absence de réaffirmation récente identifiée.",
+      "url": "https://parti-udi.fr/actualites/une-politique-du-logement-pragmatique"
+    },
+    {
+      "actorId": "udi",
+      "topic": "health",
+      "reason": "Dans une tribune publiée sur le site de l’UDI, Saïd Ouichou s’oppose à la contrainte sur l’installation. Son propos personnel entre en tension avec un livret antérieur sur les quotas.",
+      "url": "https://parti-udi.fr/actualites/soigner-la-crise-coups-de-contraintes"
+    },
+    {
+      "actorId": "udi",
+      "topic": "health",
+      "reason": "Le livret santé de 2020 propose des quotas d’installation. L’ancienneté du texte et l’expression ultérieure d’un avis contraire sur le site du parti laissent sa ligne actuelle à confirmer.",
+      "url": "https://parti-udi.fr/__l5e/assets-v1/5a57dc23-3dd1-4180-beff-3a53253ae453/c9fad32b373e-Livret_Sante_vnumerique.pdf"
+    },
+    {
+      "actorId": "pp",
+      "topic": "housing",
+      "reason": "Le chantier 31 encourage la densification périurbaine et des contrats territoriaux sur les logements sociaux. Il ne précise ni la division de terrains pavillonnaires en zone tendue ni une proportion communale minimale.",
+      "url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf"
+    },
+    {
+      "actorId": "pp",
+      "topic": "health",
+      "reason": "Le chantier 23 recommande les équipes de soins et le soutien à l’installation. Il ne désigne pas une restriction obligatoire du lieu d’exercice ou un tarif unique pour toutes les consultations.",
+      "url": "https://place-publique.eu/document/6J8wjk3EW8dBCLwKxa7J96/projet-placepublique-acte1.pdf"
+    },
+    {
+      "actorId": "ps",
+      "topic": "housing",
+      "reason": "L’encadrement des loyers est aussi défendu par un communiqué explicite du parti le 4 juin 2026. Le projet national suffit pour la cotation sur cette question.",
+      "url": "https://parti-socialiste.fr/communiques-de-presse/logement-mettre-fin-a-lencadrement-des-loyers-serait-une-erreur-majeure/"
+    },
+    {
+      "actorId": "ps",
+      "topic": "health",
+      "reason": "Une publication du parti du 13 juin 2023 soutenait une autorisation d’installation plus large. La fiche retient le projet actuel, qui vise expressément les nouvelles installations en secteur 2.",
+      "url": "https://parti-socialiste.fr/vie-parlementaire/regulons-enfin-linstallation-des-medecins/"
+    },
+    {
+      "actorId": "lr",
+      "topic": "health",
+      "reason": "La FAQ sur les déserts médicaux est celle de la campagne de Bruno Retailleau. Elle présente le projet du candidat. Une adoption distincte par les instances du parti reste à établir.",
+      "url": "https://www.avecretailleau.fr/projet/faq"
+    },
+    {
+      "actorId": "eelv",
+      "topic": "health",
+      "reason": "Le plafond des dépassements est assorti d’une interdiction pour les ménages les moins aisés. Le refus de l’interdiction pour tous ne signifie pas un soutien aux dépassements sans limites.",
+      "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf"
+    },
+    {
+      "actorId": "pcf",
+      "topic": "health",
+      "reason": "Le programme présidentiel de Fabien Roussel pour 2022 recommandait un conventionnement sélectif dans les zones déjà bien dotées. La portée historique de ce document limite son usage pour le PCF aujourd’hui.",
+      "url": "https://www.pcf.fr/objectif_2"
+    },
+    {
+      "actorId": "pcf",
+      "topic": "housing",
+      "reason": "Le programme municipal défend l’encadrement des loyers et la production de logements sociaux. Ces mesures ne précisent pas une politique nationale sur la densification des parcelles pavillonnaires en zone tendue.",
+      "url": "https://www.pcf.fr/municipales_2026_le_programme"
+    },
+    {
+      "actorId": "lfi",
+      "topic": "housing",
+      "reason": "Le plan BTP prévoit un nombre de constructions et une révision des objectifs de logement social. Un volume à construire ne détermine pas la forme urbaine à autoriser dans les quartiers pavillonnaires.",
+      "url": "https://melenchon2027.fr/programme/plans-investissement/btp-logement/"
+    },
+    {
+      "actorId": "lfi",
+      "topic": "health",
+      "reason": "Le plan propose de réguler les installations. Il ne précise pas si cette régulation restreint le choix du lieu du cabinet. La question sur cette restriction reste sans score.",
+      "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf"
+    },
+    {
+      "actorId": "rn",
+      "topic": "health",
+      "reason": "Le plan présidentiel santé de Marine Le Pen en 2022 module la rémunération selon le lieu d’installation. Une incitation ne suffit pas à prouver le refus de toute autre règle, et ce texte concerne une campagne antérieure.",
+      "url": "https://rassemblementnational.fr/documents/projet/projet-la-sante.pdf"
+    },
+    {
+      "actorId": "rn",
+      "topic": "housing",
+      "reason": "La pétition nationale du RN vise l’abrogation de la loi SRU. Elle ne prend pas position sur le plafonnement des loyers privés ni sur la division des terrains pavillonnaires.",
+      "url": "https://rassemblementnational.fr/petition/logement-avec-marine-le-pen-appliquons-la-priorite-nationale"
+    },
+    {
+      "actorId": "cand-retailleau",
+      "topic": "health",
+      "reason": "La FAQ de campagne défend une régulation territoriale des installations mais ne dit pas si elle prend la forme d’une limitation contraignante du choix du cabinet.",
+      "url": "https://www.avecretailleau.fr/projet/faq"
+    },
+    {
+      "actorId": "cand-attal",
+      "topic": "housing",
+      "reason": "Le 23 novembre 2026, la campagne propose de transformer plus facilement les bureaux vides en logements. Elle ne se prononce pas dans ce texte sur la division des jardins dans les quartiers pavillonnaires.",
+      "url": "https://attalpresident.fr/actualites/gabriel-attal-federation-francaise-du-batiment-nation-de-proprietaires"
+    },
+    {
+      "actorId": "cand-melenchon",
+      "topic": "health",
+      "reason": "Le plan présidentiel demande une régulation des installations sans en préciser les modalités. On ne peut pas en déduire le mécanisme contraignant envisagé dans la question.",
+      "url": "https://melenchon2027.fr/wp-content/uploads/2026/11/plan_SANTE_lowres.pdf"
+    },
+    {
+      "actorId": "pcf",
+      "topic": "health",
+      "reason": "Ce document de janvier 2026 défend une limitation de la liberté d’installation. Il est hébergé par une fédération du PCF mais signé par la Coordination nationale des comités de défense des hôpitaux et maternités de proximité.",
+      "url": "https://po.pcf.fr/wp-content/uploads/sites/40/2026/01/communiquegrevedesmedecinsliberauxVD.pdf"
+    }
+  ]
+}

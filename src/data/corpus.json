@@ -1,8 +1,8 @@
 {
   "version": "0.3.0-preview",
-  "checkedAt": "2026-11-28",
-  "researchCutoff": "2026-11-28",
-  "reviewStatus": "Corpus exploratoire relu par un assistant, sans validation humaine indépendante. Les notices historiques, conditionnelles, ambiguës et les rapprochements interprétatifs sont exclus du calcul.",
+  "checkedAt": "2026-11-29",
+  "researchCutoff": "2026-11-29",
+  "reviewStatus": "Attribution éditoriale revue par un assistant le 29 novembre 2026. Les positions directes disposent d’une source collective ou de témoignages concordants sur une proposition précise. Validation humaine indépendante encore ouverte.",
   "topics": [
     {
       "id": "economy",
@@ -427,9 +427,9 @@
       "url": "https://www.mouvementdemocrate.fr/actualites/congres-2024-discours-de-cloture-de-francois-bayrou-video-6808-video",
       "publisher": "Mouvement Démocrate",
       "documentDate": "2024-03-24",
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-11-29",
       "kind": "policy",
-      "note": "Discours du président au congrès du parti, transcription officielle."
+      "note": "Orientation défendue par le président devant le congrès. Les priorités collectives confirment la planification territoriale ; la préférence exprimée pour un plan national reste insuffisamment attribuée au parti."
     },
     {
       "id": "modem-millienne-immigration-2023",
@@ -437,9 +437,9 @@
       "url": "https://www.mouvementdemocrate.fr/actualites/bruno-millienne-il-faut-etre-pragmatique-et-realiste-sur-limmigration-video-6469-video",
       "publisher": "Mouvement Démocrate",
       "documentDate": "2023-11-07",
-      "checkedAt": "2026-11-28",
+      "checkedAt": "2026-11-29",
       "kind": "policy",
-      "note": "Prise de position du porte-parole identifiée comme telle par le parti. Entretien du 5 novembre, compte rendu publié le 7."
+      "note": "Le porte-parole désigné par le parti défend une régularisation au cas par cas. Le président répond dans le même sens à une question explicite sur la ligne du MoDem."
     },
     {
       "id": "modem-fesneau-fortune-2025",
@@ -567,9 +567,9 @@
       "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Electricite_vFF070626.pdf",
       "publisher": "Les Républicains",
       "documentDate": null,
-      "checkedAt": "2026-11-13",
+      "checkedAt": "2026-11-28",
       "kind": "programme",
-      "note": "Document officiel ; nouvelle récupération bloquée par la taille du PDF le 28 novembre 2026. La position associée reste historique et exclue du score."
+      "note": "Texte intégral relu pour les propositions 1 et 2. Date originale non établie."
     },
     {
       "id": "lr-energie-2025",
@@ -587,7 +587,7 @@
       "url": "https://republicains.fr/wp-content/uploads/2026/05/LR_Logement.pdf",
       "publisher": "Les Républicains",
       "documentDate": null,
-      "checkedAt": "2026-11-13",
+      "checkedAt": "2026-11-28",
       "kind": "programme",
       "note": "Livret national actuellement présenté par le parti ; date originale non établie."
     },
@@ -607,9 +607,9 @@
       "url": "https://www.europe1.fr/politique/mercosur-le-patron-des-republicains-bruno-retailleau-appelle-emmanuel-macron-a-sortir-de-son-ambiguite-sur-le-traite-875297",
       "publisher": "Europe 1",
       "documentDate": "2025-12-16",
-      "checkedAt": "2026-11-13",
+      "checkedAt": "2026-11-29",
       "kind": "report",
-      "note": "Compte rendu d’une prise de parole collective, avec déclaration directe du président sur la ligne du parti. Article mis à jour le 13 janvier 2026. Texte accessible dans l’index de recherche ; ouverture directe refusée (403)."
+      "note": "Témoignage sur une conférence de presse du parti. L’opposition au traité est aussi explicite dans son programme européen, puis défendue publiquement par plusieurs responsables."
     },
     {
       "id": "rn-legislatives-2024",
@@ -617,9 +617,9 @@
       "url": "https://rassemblementnational.fr/documents/202406-programme.pdf",
       "publisher": "Rassemblement National",
       "documentDate": null,
-      "checkedAt": "2026-11-13",
+      "checkedAt": "2026-11-29",
       "kind": "programme",
-      "note": "Programme de 2024 du corpus antérieur. Nouvelle récupération impossible le 28 novembre 2026 ; positions conservées comme historiques et exclues du score."
+      "note": "Programme législatif authentique de 2024. Utiliser pour une position actuelle uniquement les mesures recoupées individuellement ; conserver les autres avec leur millésime."
     },
     {
       "id": "rn-europe-2024",
@@ -667,9 +667,9 @@
       "url": "https://www.rassemblementnational.fr/",
       "publisher": "Rassemblement National",
       "documentDate": null,
-      "checkedAt": "2026-11-13",
+      "checkedAt": "2026-11-29",
       "kind": "policy",
-      "note": "Ancienne référence à la page d’accueil, qui peut désormais présenter un autre millésime budgétaire. Ce lien dynamique ne valide aucune position actuelle."
+      "note": "Le menu national établit quels documents le RN met en avant. Distinguer le contre-budget 2026 du dossier 2027 du groupe."
     },
     {
       "id": "rn-immigration-position",
@@ -710,6 +710,206 @@
       "checkedAt": "2026-11-28",
       "kind": "policy",
       "note": "Charte fondatrice datée dans le PDF, toujours reprise par le site officiel au 28 novembre 2026. Principes partisans ; distincts d’un programme présidentiel final."
+    },
+    {
+      "id": "lr-agri",
+      "title": "Réarmer notre agriculture",
+      "url": "https://republicains.fr/wp-content/uploads/2026/03/LR_Agriculture.pdf",
+      "publisher": "Les Républicains",
+      "documentDate": null,
+      "checkedAt": "2026-11-28",
+      "kind": "programme",
+      "note": "Plan thématique national publié par Les Républicains. Date précise de publication non établie."
+    },
+    {
+      "id": "lr-production",
+      "title": "Produire plus pour vivre mieux",
+      "url": "https://republicains.fr/wp-content/uploads/2026/02/LR_Produire_Plus_LIVRET.pdf",
+      "publisher": "Les Républicains",
+      "documentDate": null,
+      "checkedAt": "2026-11-28",
+      "kind": "programme",
+      "note": "Plan thématique national publié par Les Républicains. Date précise de publication non établie."
+    },
+    {
+      "id": "eelv-rule-law",
+      "title": "Carnet de doctrine – Défendre et étendre l’État de droit",
+      "publisher": "Les Écologistes",
+      "url": "https://lesecologistes.fr/document/54OshCYSGZbO3ChAF0xLG1/carnetdoctrine-etatdedroit-v2.pdf",
+      "documentDate": "2026-11",
+      "checkedAt": "2026-11-29",
+      "kind": "Doctrine du parti",
+      "note": "Carnet publié par Les Écologistes comme doctrine du mouvement sur l’État de droit."
+    },
+    {
+      "id": "md-ecologie",
+      "title": "Nos propositions – Transition écologique",
+      "publisher": "MoDem",
+      "url": "https://www.mouvementdemocrate.fr/programme/propositions-2436",
+      "documentDate": null,
+      "checkedAt": "2026-11-29",
+      "kind": "Priorités en ligne",
+      "note": "Liste publique des propositions du MoDem. Retenir les puces collectives, distinctes des citations individuelles et sans leur attribuer une adoption en 2026."
+    },
+    {
+      "id": "md-territoires",
+      "title": "Nos propositions – Organisation territoriale",
+      "publisher": "MoDem",
+      "url": "https://www.mouvementdemocrate.fr/programme/propositions-2445",
+      "documentDate": null,
+      "checkedAt": "2026-11-29",
+      "kind": "Priorités en ligne",
+      "note": "Liste publique des propositions du MoDem. Retenir les puces collectives, distinctes des citations individuelles et sans leur attribuer une adoption en 2026."
+    },
+    {
+      "id": "md-europe",
+      "title": "Nos propositions – Europe",
+      "publisher": "MoDem",
+      "url": "https://www.mouvementdemocrate.fr/programme/propositions-2317",
+      "documentDate": null,
+      "checkedAt": "2026-11-29",
+      "kind": "Priorités en ligne",
+      "note": "Liste publique des propositions du MoDem. Retenir les puces collectives, distinctes des citations individuelles et sans leur attribuer une adoption en 2026."
+    },
+    {
+      "id": "lr-dette",
+      "title": "Face à la dette, Les Républicains appellent à une refondation juste et responsable",
+      "publisher": "Les Républicains",
+      "url": "https://republicains.fr/actualites/2025/07/16/face-a-la-dette-les-republicains-appellent-a-une-refondation-juste-et-responsable/",
+      "documentDate": "2025-07-16",
+      "checkedAt": "2026-11-29",
+      "kind": "Communiqué du parti",
+      "note": "Déclaration nationale de LR qui relie explicitement l’endettement au redressement nécessaire des comptes."
+    },
+    {
+      "id": "pp-charte",
+      "title": "Charte des principes politiques",
+      "publisher": "Place publique",
+      "url": "https://place-publique.eu/wp-content/uploads/2022/12/Charte-des-principes.pdf",
+      "documentDate": null,
+      "checkedAt": "2026-11-29",
+      "kind": "Charte du parti",
+      "note": "La charte formule les principes politiques de Place publique, notamment la subsidiarité."
+    },
+    {
+      "id": "rn-ric",
+      "title": "Campagne nationale de soutien au RIC",
+      "publisher": "Rassemblement national",
+      "url": "https://www.rassemblementnational.fr/",
+      "documentDate": null,
+      "checkedAt": "2026-11-29",
+      "kind": "Pétition du parti",
+      "note": "Le RN sollicite lui-même le soutien à une mesure identifiable. Le texte de la pétition exprime sa position, sans renseigner le niveau de soutien du public."
+    },
+    {
+      "id": "md-priorites-ecologie",
+      "title": "Vers une transition écologique solidaire",
+      "publisher": "Mouvement démocrate",
+      "url": "https://www.mouvementdemocrate.fr/vers-une-transition-ecologique-solidaire-7925",
+      "documentDate": null,
+      "checkedAt": "2026-11-29",
+      "kind": "Pièce de vérification supplémentaire",
+      "note": "Les priorités collectives soutiennent la planification territoriale avec les élus locaux. Elles ne spécifient pas un plan national."
+    },
+    {
+      "id": "md-bayrou-regularisation",
+      "title": "MoDem et régularisation dans les métiers en tension",
+      "publisher": "François Bayrou / Mouvement démocrate",
+      "url": "https://www.mouvementdemocrate.fr/actualites/sur-les-bas-salaires-il-y-80-branches-dont-les-minima-sont-inferieurs-au-smic-voila-un",
+      "documentDate": null,
+      "checkedAt": "2026-11-29",
+      "kind": "Pièce de vérification supplémentaire",
+      "note": "À la question sur la position du MoDem, le président confirme la régularisation des travailleurs intégrés. Corrobore le porte-parole."
+    },
+    {
+      "id": "rn-tanguy-nuc",
+      "title": "Communiqué sur le Conseil de politique nucléaire",
+      "publisher": "Jean-Philippe Tanguy",
+      "url": "https://rassemblementnational.fr/communiques/les-conclusions-irresponsables-du-conseil-de-politique-nucleaire-demmanuel-macron-maintiennent-la-filiere-dans-limpasse",
+      "documentDate": "2025-03-18",
+      "checkedAt": "2026-11-29",
+      "kind": "Communiqué signé",
+      "note": "Le communiqué est signé Tanguy mais parle expressément au nom du RN sur les nouveaux EPR. Le programme législatif du parti confirme cette mesure."
+    },
+    {
+      "id": "rn-2024-miroir",
+      "title": "Projet législatif 2024 – exemplaire officiel consulté",
+      "publisher": "Rassemblement national",
+      "url": "https://municipales2026.rassemblementnational.fr/documents/202406-programme.pdf",
+      "documentDate": "2024",
+      "checkedAt": "2026-11-29",
+      "kind": "Pièce de vérification supplémentaire",
+      "note": "Miroir lisible du programme de 2024. Recouper les engagements antérieurs avant de les utiliser dans la comparaison actuelle."
+    },
+    {
+      "id": "rn-petition-auto",
+      "title": "Automobilistes, faites-vous respecter !",
+      "publisher": "Rassemblement national",
+      "url": "https://rassemblementnational.fr/petition/automobilistes-faites-vous-respecter",
+      "documentDate": null,
+      "checkedAt": "2026-11-29",
+      "kind": "Pièce de vérification supplémentaire",
+      "note": "Campagne nationale du parti qui désigne exactement la mesure et l’année 2035."
+    },
+    {
+      "id": "rn-projet-entreprises",
+      "title": "La France entreprend",
+      "publisher": "Marine Le Pen et Jordan Bardella / RN",
+      "url": "https://rassemblementnational.fr/documents/WEB-GRN-LIVRET-ENTREPRISE.pdf",
+      "documentDate": null,
+      "checkedAt": "2026-11-29",
+      "kind": "Pièce de vérification supplémentaire",
+      "note": "Base de travail pour les scrutins nationaux, promue par le parti. L’IFF est aussi inscrit dans le programme législatif et le contre-budget 2027 du groupe."
+    },
+    {
+      "id": "rn-assemblee-02",
+      "title": "Contre-budget 2027 — dossier",
+      "publisher": "RN parliamentary group; preserve authorship separately from party/candidate endorsement",
+      "url": "https://back.deputes-rn.fr/wp-content/uploads/2026/10/GRN-CONTRE-BUDGET-2027-DOSSIER.pdf",
+      "documentDate": "2026-10",
+      "checkedAt": "2026-11-29",
+      "kind": "Document parlementaire",
+      "note": "Le groupe RN signe le contre-budget 2027. L’impôt sur la fortune financière rejoint une position déjà écrite du parti et reprise dans son projet économique. Les autres mesures exigent une preuve propre."
+    },
+    {
+      "id": "lr-europe-mercosur",
+      "title": "Élections européennes de 2024 – programme des Républicains",
+      "publisher": "Les Républicains",
+      "url": "https://republicains.fr/wp-content/uploads/2024/05/2024-05-14-lR-elections-europeennes-programme.pdf",
+      "documentDate": "2024",
+      "checkedAt": "2026-11-29",
+      "kind": "Pièce de vérification supplémentaire",
+      "note": "Opposition écrite à la signature du traité et réitérée publiquement par les responsables du parti."
+    },
+    {
+      "id": "lr-conference-mercosur",
+      "title": "Conférence de presse LR du 15 décembre 2025 sur le Mercosur",
+      "publisher": "Christophe Soulard / Action agricole picarde",
+      "url": "https://www.action-agricole-picarde.com/accord-ue-mercosur-les-doutes-des-republicains-sur-la-position-francaise",
+      "documentDate": "2025-12-16",
+      "checkedAt": "2026-11-29",
+      "kind": "Pièce de vérification supplémentaire",
+      "note": "Compte rendu signé identifiant la conférence de presse collective, les participants et leurs objections au traité."
+    },
+    {
+      "id": "udi-europe-2024",
+      "title": "Pour fédérer les Européens",
+      "publisher": "UDI",
+      "url": "https://www.parti-udi.fr/wp-content/uploads/2024/03/PROJET_EUROPEEN_DEF.pdf",
+      "documentDate": "2024",
+      "checkedAt": "2026-11-29",
+      "kind": "Programme électoral antérieur",
+      "note": "Les ressources propres sont une proposition durable formulée par l’UDI en 2019 puis dans son programme européen de 2024. Dernier texte substantiel vérifié pour cet item en 2024."
+    },
+    {
+      "id": "udi-financement-europe",
+      "title": "Financer l’Europe en rendant 91 milliards d’euros aux Français",
+      "publisher": "UDI",
+      "url": "https://parti-udi.fr/actualites/nous-voulons-rendre-91-milliards-deuros-aux-francais",
+      "documentDate": "2019-05-02",
+      "checkedAt": "2026-11-29",
+      "kind": "Pièce de vérification supplémentaire",
+      "note": "Position signée par l’UDI et reprise à la proposition 27 de son programme européen de 2024."
     }
   ],
   "positions": [
@@ -1102,11 +1302,14 @@
       "value": 1,
       "status": "supported",
       "sourceIds": [
-        "ps-mercosur-2025"
+        "ps-project-nature",
+        "ps-2026-adoption"
       ],
-      "summary": "Opposition à l’accord et demande d’un veto français.",
-      "locator": "Premier paragraphe et appel au veto",
-      "reviewStatus": "assistant-reviewed"
+      "summary": "Le projet adopté demande expressément le refus de l’accord UE–Mercosur.",
+      "locator": "Chap. 14, Contre la concurrence déloyale et pour le juste échange",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Le texte du projet apporte une preuve indépendante du communiqué déjà référencé."
     },
     {
       "actorId": "eelv",
@@ -1247,15 +1450,16 @@
     {
       "actorId": "eelv",
       "questionId": "S01",
-      "value": null,
-      "status": "conditional",
+      "value": 1,
+      "status": "supported",
       "sourceIds": [
         "eelv-project-2026"
       ],
-      "summary": "Régularisation selon critères.",
-      "locator": "p.178, 56.2",
-      "reviewStatus": "historical",
-      "note": "Critères de séjour et travail."
+      "summary": "La régularisation des travailleurs dépendrait de critères tels que la durée de résidence et l’activité professionnelle ou sa promesse.",
+      "locator": "PDF p. 178, proposition 56.2",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Les métiers en tension sont compris dans le champ plus large des travailleurs."
     },
     {
       "actorId": "eelv",
@@ -1373,15 +1577,16 @@
     {
       "actorId": "pp",
       "questionId": "I04",
-      "value": null,
-      "status": "unclear",
+      "value": 1,
+      "status": "supported",
       "sourceIds": [
         "pp-acte1"
       ],
-      "summary": "Pouvoirs fiscaux locaux accrus et compétences clarifiées.",
-      "locator": "p.47, §21",
+      "summary": "Place publique prévoit une loi de décentralisation et un pouvoir fiscal accru pour les collectivités.",
+      "locator": "PDF p. 47, démocratie locale",
       "reviewStatus": "assistant-reviewed",
-      "note": "Pas de transfert général explicite."
+      "mappingKind": "direct",
+      "rationale": "La compétence fiscale locale serait expressément élargie."
     },
     {
       "actorId": "pp",
@@ -1398,15 +1603,16 @@
     {
       "actorId": "pp",
       "questionId": "S01",
-      "value": null,
-      "status": "conditional",
+      "value": 1,
+      "status": "supported",
       "sourceIds": [
         "pp-acte1"
       ],
-      "summary": "Simplification des régularisations, sans critères nouveaux suffisamment précisés.",
-      "locator": "p.82, chantier 41",
-      "reviewStatus": "historical",
-      "note": "Portée juridique incertaine ; exclu du calcul."
+      "summary": "Le projet facilite la régularisation des travailleurs sans papiers sans limiter la mesure à une profession.",
+      "locator": "PDF p. 82, accueil et séjour",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Les travailleurs des métiers en tension entrent dans ce champ."
     },
     {
       "actorId": "pp",
@@ -1678,27 +1884,32 @@
     {
       "actorId": "modem",
       "questionId": "C04",
-      "value": 1,
-      "status": "supported",
+      "value": null,
+      "status": "conditional",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "interpretive",
       "sourceIds": [
+        "md-priorites-ecologie",
         "modem-bayrou-congres-2024"
       ],
-      "summary": "Le discours du congrès soutient explicitement la planification écologique.",
-      "locator": "Paragraphes précédant le chapitre consacré à la démocratie",
-      "reviewStatus": "assistant-reviewed"
+      "locator": "Priorités écologiques, première puce ; discours de clôture du congrès 2024, passage sur le Plan.",
+      "summary": "Le parti défend la planification territoriale avec les élus locaux. François Bayrou soutient également un plan national.",
+      "rationale": "Le texte collectif établit l’échelon territorial. Au congrès, le passage sur le plan national exprime la préférence du président et ne démontre pas une adoption collective à cet échelon."
     },
     {
       "actorId": "modem",
       "questionId": "S01",
       "value": 1,
       "status": "supported",
-      "sourceIds": [
-        "modem-millienne-immigration-2023"
-      ],
-      "summary": "Le porte-parole soutient des régularisations pour les travailleurs des métiers en tension.",
-      "locator": "Première section thématique",
       "reviewStatus": "assistant-reviewed",
-      "note": "Examen individuel, activité déclarée, cotisations et intégration ; le soutien ne vaut pas régularisation automatique."
+      "mappingKind": "direct",
+      "sourceIds": [
+        "modem-millienne-immigration-2023",
+        "md-bayrou-regularisation"
+      ],
+      "locator": "Régularisation dans les métiers en tension, réponse du porte-parole ; entretien du président, question sur la position du MoDem.",
+      "summary": "Le MoDem défend une régularisation au cas par cas des travailleurs intégrés qui satisfont aux critères, notamment dans les métiers en tension.",
+      "rationale": "Le porte-parole et le président répondant sur la ligne du parti concordent. Aucune régularisation automatique n’est établie."
     },
     {
       "actorId": "modem",
@@ -1888,10 +2099,11 @@
       "sourceIds": [
         "lr-electricite-2026"
       ],
-      "summary": "Prévoit de mener à terme les six EPR2 déjà programmés.",
-      "locator": "Page PDF 13 ; proposition 2",
-      "reviewStatus": "historical",
-      "note": "Huit réacteurs supplémentaires subordonnés aux résultats des six premiers ; construction initiale soutenue explicitement."
+      "summary": "LR confirme la construction des nouveaux EPR2 et prévoit un pilotage de leur coût et de leur calendrier.",
+      "locator": "Livret, pp. 13–14, proposition 2, programme EPR2",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Le soutien au lancement de nouveaux réacteurs est explicite dans le livret de politique énergétique."
     },
     {
       "actorId": "lr",
@@ -1908,15 +2120,16 @@
     {
       "actorId": "lr",
       "questionId": "I04",
-      "value": null,
-      "status": "conditional",
+      "value": 1,
+      "status": "supported",
       "sourceIds": [
         "lr-logement-2026"
       ],
-      "summary": "Souhaite renforcer la décision des maires en matière d’urbanisme.",
-      "locator": "Pages PDF 11–16",
-      "reviewStatus": "historical",
-      "note": "Le texte réforme l’exercice d’une compétence existante ; un transfert général de compétences supplémentaires n’est pas établi."
+      "summary": "Les maires retrouveraient une capacité de décision sur l’urbanisme et disposeraient d’un avis conforme pour l’attribution des logements sociaux.",
+      "locator": "Livret, propositions 1 et 10–11, p. 10 et pp. 38–40",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Les transferts de décision vers les maires sont détaillés dans le domaine du logement."
     },
     {
       "actorId": "lr",
@@ -1934,28 +2147,33 @@
     {
       "actorId": "lr",
       "questionId": "F04",
-      "value": null,
-      "status": "unclear",
+      "value": 1,
+      "status": "supported",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
       "sourceIds": [
-        "lr-mercosur-2025"
+        "lr-europe-mercosur",
+        "lr-conference-mercosur"
       ],
-      "summary": "Le président présente l’opposition au traité comme une position collective constante.",
-      "locator": "Déclaration devant les responsables parlementaires LR",
-      "reviewStatus": "historical",
-      "note": "Vérification primaire complémentaire souhaitable : le texte consultable est le compte rendu de presse, pas un communiqué. Attribution collective ou portée non suffisante pour un score de parti."
+      "locator": "Programme européen, passage sur le Canada et le Mercosur ; conférence de presse LR du 15 décembre 2025, objections du président et des élus.",
+      "summary": "Les Républicains s’opposent à la signature de l’accord UE–Mercosur examiné.",
+      "rationale": "La position explicite du parti dans son programme est défendue à nouveau par ses dirigeants lors d’une conférence de presse organisée par LR."
     },
     {
       "actorId": "rn",
       "questionId": "E01",
       "value": 1,
       "status": "supported",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
       "sourceIds": [
-        "rn-legislatives-2024"
+        "rn-projet-entreprises",
+        "rn-2024-miroir",
+        "rn-assemblee-02"
       ],
-      "summary": "Remplace l’IFI par un impôt sur la fortune financière.",
-      "locator": "Page imprimée 21 ; PDF 11",
-      "reviewStatus": "historical",
-      "note": "Soutien au principe d’imposer le patrimoine financier ; pas une reprise identique de l’ancien ISF."
+      "locator": "Livret économique, PDF pp. 2–3 et 16 ; programme 2024, Enraciner les familles françaises ; contre-budget 2027, PDF p. 5.",
+      "summary": "Le RN propose de remplacer l’IFI par un impôt sur la fortune financière.",
+      "rationale": "L’engagement collectif est repris dans le projet économique et confirmé par le groupe pour 2027. Cette attribution porte uniquement sur l’impôt, sans assimiler l’ensemble du budget à un programme du parti."
     },
     {
       "actorId": "rn",
@@ -1987,11 +2205,13 @@
       "value": 1,
       "status": "supported",
       "sourceIds": [
-        "rn-legislatives-2024"
+        "rn-ric"
       ],
-      "summary": "Prévoit un RIC législatif constitutionnel.",
-      "locator": "Page imprimée 15 ; PDF 8",
-      "reviewStatus": "historical"
+      "summary": "Le parti invite aujourd’hui à soutenir l’instauration du référendum d’initiative citoyenne.",
+      "locator": "Page nationale, formulaire de soutien au RIC, entre les campagnes délinquance et nucléaire",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Cette campagne nationale appuie le mécanisme. Elle ne tranche ni seuil ni procédure."
     },
     {
       "actorId": "rn",
@@ -2010,24 +2230,29 @@
       "questionId": "C01",
       "value": 1,
       "status": "supported",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
       "sourceIds": [
-        "rn-legislatives-2024"
+        "rn-tanguy-nuc",
+        "rn-2024-miroir"
       ],
-      "summary": "Prévoit une relance par des EPR, petits réacteurs et réacteurs rapides.",
-      "locator": "Page imprimée 15 ; PDF 8",
-      "reviewStatus": "historical"
+      "locator": "Communiqué du 18 mars 2025, paragraphes sur le RN et le retard des premiers EPR2 ; programme de 2024, plan Marie Curie.",
+      "summary": "Le RN soutient la construction de nouveaux réacteurs et critique le retard des EPR2.",
+      "rationale": "Le signataire nomme le RN, puis prend position sur les nouveaux EPR2. Le parti s’y était engagé dans son programme."
     },
     {
       "actorId": "rn",
       "questionId": "C03",
       "value": -1,
       "status": "supported",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
       "sourceIds": [
-        "rn-legislatives-2024"
+        "rn-petition-auto"
       ],
-      "summary": "Demande d’abandonner l’interdiction des voitures thermiques en 2035.",
-      "locator": "Page imprimée 13 ; PDF 7",
-      "reviewStatus": "historical"
+      "locator": "Campagne nationale, revendication sur la vente des véhicules thermiques neufs en 2035.",
+      "summary": "Le RN demande d’écarter l’interdiction de vendre des voitures thermiques neuves en 2035.",
+      "rationale": "La campagne du parti vise précisément le calendrier et les véhicules de la question."
     },
     {
       "actorId": "rn",
@@ -2387,16 +2612,17 @@
     {
       "actorId": "rn",
       "questionId": "D_PARTICIPATION_30",
-      "value": null,
-      "status": "conditional",
+      "value": 1,
+      "status": "supported",
       "sourceIds": [
-        "rn-immigration-position"
+        "rn-ric",
+        "rn-2024-miroir"
       ],
-      "summary": "Les citoyens doivent décider directement de la politique migratoire.",
-      "locator": "Présentation, demande de référendum et conclusion.",
+      "summary": "Le RN soutient publiquement le droit d’initiative référendaire des citoyens.",
+      "locator": "Campagne nationale sur le RIC ; programme législatif, Remettre le peuple au cœur de la décision politique.",
       "reviewStatus": "assistant-reviewed",
-      "mappingKind": "interpretive",
-      "rationale": "La demande d’un référendum migratoire ne prouve pas un pouvoir citoyen national continu."
+      "mappingKind": "direct",
+      "rationale": "La campagne actuelle confirme le RIC ; le programme explicite sa finalité de décision populaire entre les élections."
     },
     {
       "actorId": "rn",
@@ -2415,16 +2641,17 @@
     {
       "actorId": "modem",
       "questionId": "C_PLAN_30",
-      "value": 1,
-      "status": "supported",
+      "value": null,
+      "status": "conditional",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "interpretive",
       "sourceIds": [
+        "md-priorites-ecologie",
         "modem-bayrou-congres-2024"
       ],
-      "summary": "La planification écologique doit organiser l’action sur le temps long.",
-      "locator": "Discours du congrès : paragraphes précédant le chapitre démocratie.",
-      "reviewStatus": "assistant-reviewed",
-      "mappingKind": "direct",
-      "rationale": "Le président présente explicitement le Plan comme méthode d’action nationale."
+      "locator": "Priorités écologiques, première puce ; discours de clôture du congrès 2024, passage sur le Plan.",
+      "summary": "Le parti défend la planification territoriale avec les élus locaux. François Bayrou soutient également un plan national.",
+      "rationale": "Le texte collectif établit l’échelon territorial. Au congrès, le passage sur le plan national exprime la préférence du président et ne démontre pas une adoption collective à cet échelon."
     },
     {
       "actorId": "horizons",
@@ -2795,6 +3022,593 @@
       "reviewStatus": "assistant-reviewed",
       "mappingKind": "direct",
       "rationale": "La contribution professionnelle, plutôt que la seule durée de résidence, conditionne l’accès."
+    },
+    {
+      "actorId": "ps",
+      "questionId": "C_AGRI_60",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "ps-project-nature",
+        "ps-2026-adoption"
+      ],
+      "summary": "Le PS veut réduire le recours aux pesticides et aux engrais de synthèse.",
+      "locator": "Chap. 14, passage sur la transition agroécologique",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Il décrit la dépendance aux intrants et fixe sa réduction comme objectif agricole."
+    },
+    {
+      "actorId": "ps",
+      "questionId": "S01",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "ps-project-societe",
+        "ps-2026-adoption"
+      ],
+      "summary": "Un contrat de six mois ouvrirait un droit au séjour aux travailleurs étrangers, y compris dans les métiers en tension.",
+      "locator": "Politique migratoire, proposition Régulariser et intégrer par le travail",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "La proposition englobe ces travailleurs et conserve sa condition de durée."
+    },
+    {
+      "actorId": "ps",
+      "questionId": "S_SECURITY_60",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "ps-project-securites",
+        "ps-2026-adoption"
+      ],
+      "summary": "Le PS place la médiation, l’éducation et la prévention spécialisée au premier plan de la sécurité durable.",
+      "locator": "Prévention de la délinquance, diagnostic et plan national",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Le diagnostic hiérarchise prévention sociale et réponse répressive."
+    },
+    {
+      "actorId": "ps",
+      "questionId": "F_AID_60",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "ps-project-monde",
+        "ps-2026-adoption"
+      ],
+      "summary": "Le PS propose un financement durable de l’éducation et de la santé, avec des dons privilégiant les pays les plus pauvres.",
+      "locator": "Chap. 20, Investir dans le développement et l’éducation",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Le rôle permanent de la solidarité est développé indépendamment de l’aide d’urgence."
+    },
+    {
+      "actorId": "ps",
+      "questionId": "S_EQUALITY_30",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "ps-project-societe",
+        "ps-2026-adoption"
+      ],
+      "summary": "Face aux violences et ruptures familiales, le PS prévoit un accompagnement et un hébergement ciblés pour les jeunes LGBTQIA+ concernés.",
+      "locator": "Pour la liberté d’être qui on est, diagnostic et propositions 2–4",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Le diagnostic motive une intervention spécifique par des discriminations identifiées."
+    },
+    {
+      "actorId": "ps",
+      "questionId": "S_AUTONOMY_60",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "ps-project-securites",
+        "ps-2026-adoption"
+      ],
+      "summary": "Le PS fait du choix libre et éclairé de la personne une exigence de dignité et veut rendre ses directives effectives.",
+      "locator": "Développer l’accès aux soins palliatifs et libérer la fin de vie, diagnostic et directives anticipées",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "La justification porte sur la décision personnelle, dans le cadre d’un accompagnement médical."
+    },
+    {
+      "actorId": "pp",
+      "questionId": "C_AGRI_60",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "pp-acte1"
+      ],
+      "summary": "Place publique veut écarter plusieurs pesticides et financer des solutions non polluantes.",
+      "locator": "PDF p. 35, chantier sur la qualité de l’eau",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "La substitution aux intrants concernés réduit leur usage dans la production."
+    },
+    {
+      "actorId": "pp",
+      "questionId": "E_BUDGET_60",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "pp-acte1"
+      ],
+      "summary": "Le désendettement constitue un des trois piliers budgétaires pour retrouver des conditions de financement favorables.",
+      "locator": "PDF p. 85, troisième pilier de la stratégie de financement",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Il figure explicitement parmi les priorités, aux côtés de l’investissement."
+    },
+    {
+      "actorId": "eelv",
+      "questionId": "C_AGRI_60",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "eelv-project-2026"
+      ],
+      "summary": "Les Écologistes programment l’abandon progressif des pesticides de synthèse et des engrais azotés.",
+      "locator": "PDF p. 29, proposition 5.1",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "La direction de changement vise précisément les intrants de la question."
+    },
+    {
+      "actorId": "eelv",
+      "questionId": "E_SERVICES_90",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "eelv-project-2026"
+      ],
+      "summary": "Les communes seraient tenues de gérer l’eau potable en régie publique.",
+      "locator": "PDF p. 41, proposition 9.2",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Le caractère obligatoire de la régie tranche le choix de l’opérateur."
+    },
+    {
+      "actorId": "eelv",
+      "questionId": "S_SECURITY_90",
+      "value": -1,
+      "status": "supported",
+      "sourceIds": [
+        "eelv-project-2026"
+      ],
+      "summary": "Le programme demande d’appliquer strictement l’interdiction de la reconnaissance faciale en temps réel.",
+      "locator": "PDF p. 80, protection des données et des libertés",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Il rejette le dispositif cité sans prévoir ici d’exception de recherche policière."
+    },
+    {
+      "actorId": "eelv",
+      "questionId": "F_EU_90",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "eelv-project-2026"
+      ],
+      "summary": "Les Écologistes veulent remplacer le veto des États par la majorité qualifiée en matière de politique étrangère et de sécurité commune.",
+      "locator": "PDF p. 190, point 1, Faire un saut fédéral européen",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Le champ et la règle de décision sont tous deux explicites."
+    },
+    {
+      "actorId": "eelv",
+      "questionId": "C_CONSUMPTION_90",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "eelv-project-2026"
+      ],
+      "summary": "Le programme interdit la publicité de produits et services fossiles, dont les voitures thermiques et l’aviation.",
+      "locator": "PDF p. 74, publicité pour les produits fossiles",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Il s’agit d’une interdiction, illustrée par des catégories fortement émettrices."
+    },
+    {
+      "actorId": "eelv",
+      "questionId": "C_COSTS_30",
+      "value": 1,
+      "status": "supported",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "sourceIds": [
+        "eelv-project-2026"
+      ],
+      "locator": "PDF p. 65–66, responsabilité différenciée et fiscalité environnementale, point 5",
+      "summary": "Le programme collectif protège les ménages modestes et met davantage à contribution les activités fossiles.",
+      "rationale": "Le programme collectif étaye ce sens. Les propositions du livret climatique de novembre ont aussi une attribution collective, mais son financement foncier ne démontre pas à lui seul qui supporte principalement la transition."
+    },
+    {
+      "actorId": "lfi",
+      "questionId": "C_CONSUMPTION_90",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "lfi-2027-ecology3",
+        "lfi-2026-endorsement"
+      ],
+      "summary": "LFI veut interdire sur tous les supports la publicité des biens et services à fortes émissions.",
+      "locator": "Chap. 3, mesure sur les publicités des produits et services les plus émetteurs",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Le critère climatique et l’interdiction publicitaire sont explicites."
+    },
+    {
+      "actorId": "lfi",
+      "questionId": "F_AID_30",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "lfi-2027-world3",
+        "lfi-2026-endorsement"
+      ],
+      "summary": "LFI donnerait une voix décisionnelle aux sociétés civiles bénéficiaires et écarterait les intérêts des entreprises recherchant des contrats.",
+      "locator": "Construire des coopérations altermondialistes et internationalistes, réforme de l’AFD",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Le texte confronte l’intérêt des populations et le retour commercial de l’aide."
+    },
+    {
+      "actorId": "lfi",
+      "questionId": "F_AID_60",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "lfi-2027-world3",
+        "lfi-2026-endorsement"
+      ],
+      "summary": "La coopération de long terme pour les biens publics mondiaux et le climat s’accompagnerait d’un financement récurrent.",
+      "locator": "Même section, objectif d’APD et relance du codéveloppement",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "La solidarité est inscrite dans une politique permanente de développement."
+    },
+    {
+      "actorId": "lfi",
+      "questionId": "F_TRADE_60",
+      "value": -1,
+      "status": "supported",
+      "sourceIds": [
+        "lfi-2027-world3",
+        "lfi-2026-endorsement"
+      ],
+      "summary": "LFI veut remplacer la concurrence généralisée par la protection écologique et la coopération entre États.",
+      "locator": "Chap. 3, ouverture sur le libre-échange et propositions commerciales",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Le chapitre rejette explicitement le modèle de concurrence internationale comme base de développement."
+    },
+    {
+      "actorId": "lr",
+      "questionId": "C_AGRI_30",
+      "value": -1,
+      "status": "supported",
+      "sourceIds": [
+        "lr-agri"
+      ],
+      "summary": "LR refuse de fonder une restriction sur la seule incertitude et veut évaluer les risques et bénéfices de chaque produit agricole.",
+      "locator": "PDF p. 12, précaution et phytosanitaires",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Le texte articule explicitement précaution, incertitude et décision sur les phytosanitaires."
+    },
+    {
+      "actorId": "lr",
+      "questionId": "C_ENERGY_90",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "lr-electricite-2026"
+      ],
+      "summary": "LR vise une exploitation des centrales existantes jusqu’à quatre-vingts ans et propose de suspendre le soutien aux nouvelles capacités intermittentes.",
+      "locator": "Livret, pp. 11–12, proposition 1, et p. 19, proposition 4",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Le texte associe la prolongation du parc à la sûreté et précise l’arbitrage à court terme avec d’autres capacités."
+    },
+    {
+      "actorId": "eelv",
+      "questionId": "F_AID_30",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "eelv-project-2026"
+      ],
+      "summary": "Les projets doivent renforcer les capacités locales ; les conditions donnant des marchés aux multinationales françaises seraient supprimées.",
+      "locator": "PDF p. 203 et 205, coopération internationale",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Le texte arbitre explicitement entre développement local et avantage commercial national."
+    },
+    {
+      "actorId": "eelv",
+      "questionId": "F_AID_60",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "eelv-project-2026"
+      ],
+      "summary": "Le programme veut rétablir une trajectoire durable de coopération, axée sur les capacités locales et les ODD.",
+      "locator": "PDF p. 203 et 205, objectifs de coopération et partenariats",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "L’argument est structurel et porte sur la durée du financement."
+    },
+    {
+      "actorId": "lfi",
+      "questionId": "C_AGRI_30",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "lfi-2027-health-plan",
+        "lfi-2026-endorsement",
+        "lfi-2027-health-attribution"
+      ],
+      "summary": "LFI propose d’interdire aussi les substances suspectées et vise les expositions aux pesticides.",
+      "locator": "PDF p. 28–29, précaution sanitaire et pesticides",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Le programme étend explicitement la précaution aux dangers encore présumés."
+    },
+    {
+      "actorId": "lr",
+      "questionId": "D_LOCAL_60",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "lr-logement-2026"
+      ],
+      "summary": "Le parti veut supprimer les quotas uniformes de logements sociaux, lever les objectifs en zone détendue et négocier des volumes en zone tendue.",
+      "locator": "Livret, proposition 10, objectifs SRU selon la tension locative, avant la p. 39",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Le texte justifie les règles territoriales différentes par la diversité des besoins locaux."
+    },
+    {
+      "actorId": "eelv",
+      "questionId": "D_RIGHTS_30",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "eelv-rule-law"
+      ],
+      "summary": "Le carnet défend des droits opposables à la majorité et l’indépendance du contrôle constitutionnel.",
+      "locator": "PDF p. 16–17 et 21–22, minorités et contrôle constitutionnel",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "La limite juridique au pouvoir de la majorité est l’objet du passage."
+    },
+    {
+      "actorId": "pcf",
+      "questionId": "D_POWER_30",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "pcf-congress-2026"
+      ],
+      "summary": "Le PCF veut replacer le Parlement au centre avec davantage de contrôle, d’initiative et de maîtrise de son ordre du jour.",
+      "locator": "PDF p. 35, base commune, pouvoirs du Parlement",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "La redistribution institutionnelle est énoncée dans le texte collectif."
+    },
+    {
+      "actorId": "pcf",
+      "questionId": "D_PARTICIPATION_30",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "pcf-congress-2026"
+      ],
+      "summary": "Le PCF défend une intervention populaire permanente par initiative référendaire, pétition et conventions débouchant sur un débat législatif.",
+      "locator": "PDF p. 35, souveraineté entre les élections",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Il motive le principe de participation continue au-delà d’un référendum isolé."
+    },
+    {
+      "actorId": "pcf",
+      "questionId": "D_REPRESENTATION_60",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "pcf-congress-2026"
+      ],
+      "summary": "Le PCF défend le droit de chaque sensibilité à des sièges correspondant à son audience.",
+      "locator": "PDF p. 35, représentation de tous les courants",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "La justification est le pluralisme, y compris pour les courants minoritaires."
+    },
+    {
+      "actorId": "pcf",
+      "questionId": "C_PLAN_30",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "pcf-congress-2026"
+      ],
+      "summary": "Le PCF articule une planification collective de l’industrie et de l’agriculture avec son plan climat national.",
+      "locator": "PDF p. 42–43 et 62, base commune, plan climat et transformation productive",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Le rôle d’orientation collective englobe plusieurs secteurs."
+    },
+    {
+      "actorId": "pcf",
+      "questionId": "C04",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "pcf-congress-2026"
+      ],
+      "summary": "Le plan climat français associe explicitement planification et transformation des secteurs productifs.",
+      "locator": "PDF p. 62, base commune, campagne du plan climat",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Le texte défend la planification nationale comme instrument de transition."
+    },
+    {
+      "actorId": "renaissance",
+      "questionId": "C_AGRI_60",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "re-convention-economie-2025"
+      ],
+      "summary": "La convention projette de diminuer de moitié les pesticides utilisés d’ici 2030.",
+      "locator": "PDF p. 55–56, contrats tripartites de transition agricole",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Le dispositif vise explicitement à réduire ces intrants."
+    },
+    {
+      "actorId": "modem",
+      "questionId": "D_REPRESENTATION_60",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "modem-priorities-democracy"
+      ],
+      "summary": "Le MoDem justifie la proportionnelle par la représentation de toutes les sensibilités et la culture du compromis.",
+      "locator": "Introduction et rubrique sur le vote proportionnel des députés",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Le pluralisme est une fin explicitement revendiquée."
+    },
+    {
+      "actorId": "modem",
+      "questionId": "C_AGRI_60",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "md-ecologie"
+      ],
+      "summary": "Le MoDem veut réduire l’utilisation agricole des produits phytosanitaires avec un accompagnement des exploitants.",
+      "locator": "Transition écologique, quatrième proposition de la liste collective",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "La formulation figure dans les propositions du parti, en dehors de la citation individuelle."
+    },
+    {
+      "actorId": "modem",
+      "questionId": "D_LOCAL_60",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "md-territoires"
+      ],
+      "summary": "Le MoDem veut permettre à chaque territoire d’adapter son organisation à ses besoins propres.",
+      "locator": "Organisation territoriale, proposition sur la différenciation",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "La liste collective approuve explicitement la différenciation."
+    },
+    {
+      "actorId": "modem",
+      "questionId": "F_RESOURCES_60",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "md-europe"
+      ],
+      "summary": "Le MoDem propose des recettes fiscales européennes pour les transitions et des ressources propres d’investissement.",
+      "locator": "Europe, propositions sur les recettes communes et la zone euro",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Il s’agit de recettes distinctes des versements ordinaires des États."
+    },
+    {
+      "actorId": "udi",
+      "questionId": "D_REPRESENTATION_60",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "udi-proportionnelle-2025"
+      ],
+      "summary": "L’UDI justifie la proportionnelle par la représentation fidèle de tous les courants d’opinion.",
+      "locator": "Article du 30 mai, paragraphe sur le pluralisme",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Le motif explicite concerne les sensibilités auxquelles le scrutin majoritaire laisse peu de place."
+    },
+    {
+      "actorId": "lr",
+      "questionId": "D_REPRESENTATION_90",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "lr-proportionnelle-2025"
+      ],
+      "summary": "Le bureau politique refuse la proportionnelle au motif qu’elle empêcherait la formation d’une majorité stable.",
+      "locator": "Décision du bureau politique, motif de gouvernabilité",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "La justification du rejet établit la priorité donnée à la gouvernabilité."
+    },
+    {
+      "actorId": "lr",
+      "questionId": "E_BUDGET_60",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "lr-dette"
+      ],
+      "summary": "LR qualifie l’endettement de menace pour la souveraineté et demande de redresser les comptes.",
+      "locator": "Communiqué du 16 juillet 2025, ouverture et redressement des comptes",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Le diagnostic et l’objectif économique sont explicites."
+    },
+    {
+      "actorId": "rn",
+      "questionId": "D_REPRESENTATION_60",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "rn-proportionnelle"
+      ],
+      "summary": "Le RN défend une représentation équitable de toutes les sensibilités à l’Assemblée.",
+      "locator": "Pétition, premier point sur la représentation et conclusion",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Cette justification couvre les courants minoritaires sans trancher tout conflit de stabilité."
+    },
+    {
+      "actorId": "pp",
+      "questionId": "D_LOCAL_30",
+      "value": 1,
+      "status": "supported",
+      "sourceIds": [
+        "pp-charte"
+      ],
+      "summary": "Place publique demande une répartition des responsabilités fondée sur la subsidiarité.",
+      "locator": "Charte, art. 29",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "rationale": "Le parti revendique la subsidiarité comme règle générale."
+    },
+    {
+      "actorId": "udi",
+      "questionId": "F_RESOURCES_60",
+      "value": 1,
+      "status": "supported",
+      "reviewStatus": "assistant-reviewed",
+      "mappingKind": "direct",
+      "sourceIds": [
+        "udi-europe-2024",
+        "udi-financement-europe"
+      ],
+      "locator": "Programme européen de 2024, proposition 27 ; texte UDI du 2 mai 2019, Notre proposition.",
+      "summary": "L’UDI demande que des ressources propres européennes remplacent les contributions nationales.",
+      "rationale": "Position institutionnelle répétée sur deux cycles européens. Le dernier engagement collectif identifié sur cette proposition date de 2024."
     }
   ]
 }

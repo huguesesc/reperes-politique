@@ -1,5 +1,17 @@
 # Repères v0.3 — verification
 
+## Plain-language revision · 29 November 2026
+
+Compared the question bank with the preceding deployed commit. All 90 records changed only their context and tradeoff fields. All 84 tests and the production build passed. In the browser, the 30-question path displayed the ten-seat explanation for question 2 before answering, and its disclosure opened the example of a party finishing second in several districts. This was an editorial and functional check; reader interviews are still pending.
+
+## Workshop and comparison increment · 29 November 2026
+
+The final build passed TypeScript and Vite. All 84 automated tests passed across five files. New checks cover the real-score sensitivity calculation against full re-scoring, eligibility gates, the published-plan filter, workshop corpus attribution and uniqueness, neutral answers, skips, export privacy, and selection-specific follow-up questions.
+
+A browser walkthrough exercised the home link, the complete 12-item workshop, source views for both parties and campaigns, the export control and reset. A separate synthetic main-questionnaire session selected LFI and PS, verified the partial-coverage consensus message, followed the documented retirement disagreement into the 90-question path, answered it, and verified that it then appeared as a difference on the results page. No real respondent data or comprehension statistics were collected.
+
+## Earlier questionnaire increment
+
 Recorded on 28 November 2026 for the opinion questionnaire increment. The earlier 20-question release is documented separately in [WEB_VERIFICATION.md](WEB_VERIFICATION.md). Release identifiers and actual publication status belong in [HANDOFF_STATUS.md](HANDOFF_STATUS.md).
 
 ## Automated checks
@@ -51,3 +63,11 @@ The checks establish the recorded application behavior and structural data contr
 Evidence coverage is materially incomplete, particularly for comparisons among centre and right parties. See [OPINION_EVIDENCE.md](OPINION_EVIDENCE.md) for exact per-path coverage. No threshold was reduced to create more rankings. The results page received only path, scope and method compatibility changes; the fuller analytical redesign remains a later task requested by the owner.
 
 Publication completed successfully as Site version 2; the saved version records the exact deployed source commit, and its terminal deployment status is `succeeded`. The matching application tree was published to private GitHub. These receipts establish publication; the preview journeys are not an authenticated production test. Exact source, tree, GitHub and deployment identifiers are recorded in [HANDOFF_STATUS.md](HANDOFF_STATUS.md).
+
+## Evidence review branch, 28 November 2026
+
+The [document review and coverage table](EVIDENCE_REVIEW_2026-11-28.md) records the additional source readings and the four source-selection scenarios. Application validation for the data revision passed all 73 automated tests and the production build. These checks cover software behavior and data contracts. The new political mappings await independent editorial review.
+
+### Verification on 29 November 2026
+
+The editorial revision was checked for unique party/question keys, valid actor and question references, unique source IDs, linked public evidence, locators, explicit signed direction, and comparable family/theme coverage across all 55 pairs for each format. The local executor was unavailable for this revision. The earlier 73-test and production-build result applies to the 28 November snapshot.

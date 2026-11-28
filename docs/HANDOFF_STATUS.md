@@ -1,5 +1,19 @@
 # Handoff status — opinion questionnaire increment
 
+## Plain-language explanations · 29 November 2026
+
+The default explanation and optional discussion were rewritten in French for each of the 90 scored questions. Question 2 in the short path uses a ten-seat example and explains what agreement with a partial or full proportional system means. Question identities, scored statements, positions, and answer ordering retain their previously published values.
+
+## Current release candidate · 29 November 2026
+
+The application now has separate comparison views for 11 parties and 11 campaign dossiers. The main bank has 155 eligible party positions and 81 eligible candidate positions. Three additional campaign mappings remain unresolved. The 90 original question identities and wording remain in place for existing responses. Programme-only comparisons use an explicit source register. The documentary appendix lists 102 party-review decisions.
+
+The workshop adds 12 separately identified questions with 53 party positions and 31 campaign positions. The collective Green programme is attributed to Marine Tondelier only where the exact document is linked as part of her campaign programme. Each such notice includes the campaign attribution link. There are 47 research notes on sources and limits. Seven workshop questions have both directions documented among parties. [Field protocol](PILOT_FIELDWORK.md)
+
+The item and pair audits under `research/2026-11-29/` can be regenerated with `node_modules/.bin/vite-node scripts/audit-coverage.ts`. They enumerate both actor scopes and the alternative published-plan view. The 30-question party path currently has two eligible pairs out of 55 and zero eligible pairs with a separating item. The 60- and 90-question paths have four and six eligible pairs with a separating item, respectively. The interface now offers targeted follow-up questions for the current selection and shows the consequences of changing one response only when the overall index is eligible. Human interviews and independent source validation remain open.
+
+## Earlier questionnaire increment
+
 **28 November 2026 · application 0.3.0 · corpus 0.3.0-preview**
 
 The owner requested questions about underlying opinions and political reasoning, with enough concrete programme anchors for accurate comparison, and complete 30/60/90 paths. The original visual direction is retained. The broader results-page redesign remains a later task.
@@ -126,3 +140,11 @@ Its corpus was version `0.1.0`, dated **13 November 2026**: 11 parties, 20 quest
 Checks rerun on **27 November** passed 32 Node tests, six JSDOM interaction tests, corpus validation, TypeScript and the production build. Real-browser/visual testing remained outstanding. These are archived observations, **not verification of this website**.
 
 The previous local implementation commit was `221b8afb173620fdcff3933675222360361d9ec0`; the archive research/handoff commit was `722c46ad7a01f406ee44b35fe759948dd7fe5bcb`. They identify the separate legacy archive and are not commits expected in this repository's history.
+
+### Programme evidence review branch, 28 November 2026
+
+The [evidence review](EVIDENCE_REVIEW_2026-11-28.md) and its [machine-readable register](../research/2026-11-28/evidence.json) contain 111 new readings. The application corpus on this branch adds directly supported positions from collective programmes. Supplementary sources remain available for editorial selection. The site publication recorded above predates this research revision.
+
+### Party attribution decisions, 29 November 2026
+
+The [source decisions and coverage](PARTY_SOURCE_REVIEW_2026-11-29.md) supersede the provisional source choices in this draft. The reviewed corpus has 155 direct positions across the eleven parties. Publication of the live site remains at the earlier version.
