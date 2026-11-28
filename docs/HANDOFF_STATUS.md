@@ -126,3 +126,7 @@ Its corpus was version `0.1.0`, dated **13 November 2026**: 11 parties, 20 quest
 Checks rerun on **27 November** passed 32 Node tests, six JSDOM interaction tests, corpus validation, TypeScript and the production build. Real-browser/visual testing remained outstanding. These are archived observations, **not verification of this website**.
 
 The previous local implementation commit was `221b8afb173620fdcff3933675222360361d9ec0`; the archive research/handoff commit was `722c46ad7a01f406ee44b35fe759948dd7fe5bcb`. They identify the separate legacy archive and are not commits expected in this repository's history.
+
+### Programme evidence review branch, 28 November 2026
+
+The [evidence review](EVIDENCE_REVIEW_2026-11-28.md) and its [machine-readable register](../research/2026-11-28/evidence.json) contain 111 new readings. The application corpus on this branch adds directly supported positions from collective programmes. Supplementary sources remain available for editorial selection. The site publication recorded above predates this research revision.
