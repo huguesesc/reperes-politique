@@ -1,3 +1,4 @@
+import { coveragePreflight, describePreflight } from './domain/coveragePreflight';
 import { getFollowupQuestions } from './domain/followupQuestions';
 import { ComparisonStory } from './components/ComparisonStory';
 import { answerLabel, answerOptions } from './domain/answerLabels';
@@ -57,6 +58,7 @@ function Home({ session, onStart, onChoose }: { session: Session; onStart: () =>
         <div className="hero-actions">
           <button className="button button-primary" onClick={onStart}>{completed ? 'Voir mes résultats' : visited ? 'Reprendre le questionnaire' : 'Commencer le questionnaire'}</button>
           <a href="#/programmes" className="text-link">Découvrir les programmes</a>
+          <a href="#/resultats" className="text-link">Vérifier la couverture avant de répondre</a>
         </div>
         <div className="hero-meta">
           <span>{session.questionnaireSize} questions · 5 thèmes</span>
@@ -182,10 +184,11 @@ function Results({ session, patch, onExport, onReset, onExtend }: { session: Ses
   const nextProfile = QUESTIONNAIRE_PROFILES.find((profile) => profile.size > session.questionnaireSize);
   const [topicFilter, setTopicFilter] = useState('all');
   const report = useMemo(() => calculateComparison(corpus, session.answers, session.selectedActorIds, session.priorityTopicIds), [corpus, session]);
+  const preflight = useMemo(() => coveragePreflight(corpus, report), [corpus, report]);
   const selectedActors = orderedActors.filter((actor) => session.selectedActorIds.includes(actor.id));
   const followups = useMemo(() => getFollowupQuestions(scope === 'party' && plansOnly ? withPublishedPartyPlans(corpusBank) : corpusBank, session.answers, session.selectedActorIds), [scope, plansOnly, session.answers, session.selectedActorIds]);
+  const showIndices = report.eligible && report.commonQuestionIds.some(id => new Set(report.results.map(r=>r.items.find(i=>i.questionId===id)?.position.value)).size > 1);
   const commonSet = new Set(report.commonQuestionIds);
-  const coveredTotal = report.commonAvailableQuestionIds.length;
   const visibleQuestions = corpus.questions.filter((question) => topicFilter === 'all' || question.topicId === topicFilter);
   function toggleActor(id: string) {
     patch((state) => ({ selectedActorIds: state.selectedActorIds.includes(id) ? state.selectedActorIds.filter((actorId) => actorId !== id) : state.selectedActorIds.length < 4 ? [...state.selectedActorIds, id] : state.selectedActorIds }));
@@ -228,11 +231,12 @@ function Results({ session, patch, onExport, onReset, onExtend }: { session: Ses
           <p>Seules les questions documentées pour <strong>tous les acteurs sélectionnés</strong> entrent dans la comparaison.</p>
         </div>
         <div className="comparison-status" aria-live="polite">
-          <p>{report.reason}</p>
-          {selectedActors.length >= 2 && <div className="evidence-counts"><span><strong>{report.commonQuestionIds.length}</strong> réponses communes</span><span><strong>{report.commonFamilyIds.length}</strong> enjeux distincts</span><span><strong>{report.representedTopicIds.length}</strong> thèmes couverts</span><span><strong>{coveredTotal}</strong> questions comparables dans ce parcours</span></div>}
+          {preflight && <p><strong>Ce que les sources permettent : </strong>{describePreflight(preflight, report)}</p>}
+          {(!preflight || report.answeredCount > 0) && <p>{report.reason}</p>}
+          {selectedActors.length >= 2 && <div className="evidence-counts"><span><strong>{report.commonQuestionIds.length}</strong> réponses communes</span><span><strong>{report.commonFamilyIds.length}</strong> enjeux distincts</span><span><strong>{report.representedTopicIds.length}</strong> thèmes couverts</span></div>}
         </div>
         <ComparisonStory corpus={corpus} report={report} actors={selectedActors} answerLabel={answerLabel} />
-        {selectedActors.length === 0 ? <div className="comparison-empty"><Landmark size={32} strokeWidth={1.4} aria-hidden="true" /><h2>À vous de choisir la comparaison.</h2><p>Sélectionnez les partis ou les candidatures qui vous intéressent. Les sources disponibles déterminent ce qui peut être comparé.</p></div> : (report.eligible && report.commonQuestionIds.some(id => new Set(report.results.map(r=>r.items.find(i=>i.questionId===id)?.position.value)).size > 1)) && <div className="score-list" aria-label="Indices de proximité">{selectedActors.map((actor) => {
+        {selectedActors.length === 0 ? <div className="comparison-empty"><Landmark size={32} strokeWidth={1.4} aria-hidden="true" /><h2>À vous de choisir la comparaison.</h2><p>Sélectionnez les partis ou les candidatures qui vous intéressent. Les sources disponibles déterminent ce qui peut être comparé.</p></div> : showIndices && <div className="score-list" aria-label="Indices de proximité">{selectedActors.map((actor) => {
           const result = report.results.find((item) => item.actorId === actor.id)!;
           return <div className="score-row" key={actor.id}>
             <div className="score-name"><strong>{actor.shortName}</strong><small>{actor.name !== actor.shortName ? actor.name : 'Position documentée'}</small></div>
@@ -241,7 +245,7 @@ function Results({ session, patch, onExport, onReset, onExtend }: { session: Ses
             <button className="text-link score-source-link" onClick={() => showActorEvidence(actor.id)}>Voir les propositions</button>
           </div>;
         })}</div>}
-        {selectedActors.length > 0 && <p className="score-note">{report.eligible ? 'Un indice de proximité sur cet échantillon, pas une probabilité de vote. Les questions liées à un même enjeu se partagent son poids. Changer les partis peut changer la base commune et les indices.' : 'L’indice global apparaît à partir de 8 enjeux distincts communs répartis dans au moins 3 thèmes. Une absence de score ne signifie pas une absence d’accord.'}</p>}
+        {selectedActors.length > 0 && <p className="score-note">{showIndices ? 'Un indice de proximité sur cet échantillon, pas une probabilité de vote. Les questions liées à un même enjeu se partagent son poids. Changer les partis peut changer la base commune et les indices.' : `Les indices ne sont affichés que si vos réponses couvrent au moins ${report.minimumFamilies} enjeux communs sur ${report.minimumTopics} thèmes et si les positions documentées diffèrent sur au moins une question à laquelle vous avez répondu.`}</p>}
         {followups.length > 0 && <details className="theme-comparison"><summary>Approfondir un désaccord documenté ({followups.length})<span className="disclosure-mark" aria-hidden="true" /></summary>
           <p>Sur ces questions encore à découvrir, les acteurs sélectionnés ont pris des positions différentes. Vous pouvez choisir celle qui vous intéresse.</p>
           <ul>{followups.map(q => <li key={q.id}><button className="text-link" onClick={()=>{
@@ -280,7 +284,7 @@ function Results({ session, patch, onExport, onReset, onExtend }: { session: Ses
           </details>)}</div>
         </section>
         {selectedActors.length > 0 && <section className="actor-evidence-section" aria-labelledby="actor-evidence-title"><h2 id="actor-evidence-title">Parcourir un dossier</h2><p className="muted">Toutes les notices du dossier, y compris celles exclues du calcul.</p>{selectedActors.map((actor) => <details className="actor-evidence" id={`evidence-${actor.id}`} key={actor.id}><summary>{actor.name}<span className="disclosure-mark" aria-hidden="true" /></summary><div>{corpus.questions.map((question) => <details className="actor-evidence-question" key={question.id}><summary>{question.statement}<span className="disclosure-mark" aria-hidden="true" /></summary><Evidence corpus={corpus} actorId={actor.id} questionId={question.id} /></details>)}</div></details>)}</section>}
-        <div className="results-bottom"><a href="#/methode" className="text-link">Comprendre la méthode</a><button className="text-link reset-link" onClick={onReset}><RotateCcw size={16} aria-hidden="true" />Effacer mes réponses</button></div>
+        <div className="results-bottom"><a href="#/methode" className="text-link">Comprendre la méthode</a><button className="text-link reset-link" onClick={onReset}><RotateCcw size={16} aria-hidden="true" />Effacer les données du questionnaire</button></div>
       </section>
     </div>
   </div>;
@@ -297,6 +301,7 @@ export default function App() {
   const [route, setRoute] = useState<Route>(currentRoute);
   const [storageAvailable, setStorageAvailable] = useState(initial.status !== 'unavailable');
   const [notice, setNotice] = useState(initial.status === 'migrated' ? 'Le questionnaire s’enrichit. Vos réponses aux propositions inchangées ont été conservées ; les nouvelles questions explorent les idées qui les sous-tendent.' : initial.status === 'incompatible' ? 'La session enregistrée correspond à une autre version. Elle est conservée séparément lorsque vous commencez une nouvelle session.' : initial.status === 'invalid' ? 'La session enregistrée n’a pas pu être restaurée. Elle est conservée séparément lorsque vous commencez une nouvelle session.' : initial.status === 'unavailable' ? 'L’enregistrement local est indisponible. Vos réponses restent utilisables dans cet onglet ; pensez à les exporter.' : '');
+  const [resetFailed, setResetFailed] = useState(false);
   const resetDialog = useRef<HTMLDialogElement>(null);
   const main = useRef<HTMLElement>(null);
   const patch: PatchSession = (change) => {
@@ -325,7 +330,9 @@ export default function App() {
     const titles: Record<Route, string> = { accueil: 'Vos idées, en perspective', questionnaire: 'Le questionnaire', resultats: 'Votre comparaison', programmes: 'Les programmes', methode: 'La méthode', pilote: 'Atelier de douze questions' };
     document.title = `Repères — ${titles[route]}`;
     window.scrollTo({ top: 0, behavior: 'instant' });
-    main.current?.focus({ preventScroll: true });
+    // The question owns its heading focus; don't replace it with the page landmark
+    // when an answered question is opened from results, history, or a reload.
+    if (route !== 'questionnaire') main.current?.focus({ preventScroll: true });
   }, [route]);
   useEffect(() => {
     if (!sessionChanged.current) return;
@@ -344,11 +351,16 @@ export default function App() {
     setNotice('L’export de vos réponses a été préparé sur cet appareil.');
   }
   function resetAnswers() {
-    const cleared = clearSession();
+    if (!clearSession()) {
+      // Deletion can fail partway through. Keep the open session and allow retry.
+      setResetFailed(true);
+      return;
+    }
+    setResetFailed(false);
     sessionChanged.current = false;
     setSession(createEmptySession(corpusBank));
     resetDialog.current?.close();
-    setNotice(cleared ? 'Vos réponses et vos choix ont été effacés de cet appareil.' : 'La session ouverte a été réinitialisée. Le navigateur n’a pas autorisé la suppression du stockage local.');
+    setNotice('Les données du questionnaire ont été effacées de cet appareil. L’atelier n’a pas été modifié.');
     navigate('accueil');
   }
   return <>
@@ -358,12 +370,20 @@ export default function App() {
     <main id="main-content" ref={main} tabIndex={-1}>
       {route === 'accueil' && <Home session={session} onStart={startQuestionnaire} onChoose={chooseSize} />}
       {route === 'questionnaire' && <Questionnaire session={session} patch={patch} navigate={navigate} storageAvailable={storageAvailable} />}
-      {route === 'resultats' && <Results session={session} patch={patch} onExport={exportAnswers} onReset={() => resetDialog.current?.showModal()} onExtend={extendQuestionnaire} />}
+      {route === 'resultats' && <Results session={session} patch={patch} onExport={exportAnswers} onReset={() => { setResetFailed(false); resetDialog.current?.showModal(); }} onExtend={extendQuestionnaire} />}
       {route === 'programmes' && <Programmes corpus={corpusBank} onStart={startQuestionnaire} />}
       {route === 'pilote' && <Suspense fallback={<p className="container" role="status">Chargement de l’atelier…</p>}><Pilot /></Suspense>}
       {route === 'methode' && <Method corpus={corpusBank} onStart={startQuestionnaire} />}
     </main>
     <Footer />
-    <dialog ref={resetDialog} className="reset-dialog" aria-labelledby="reset-heading" aria-describedby="reset-description"><h2 id="reset-heading">Repartir d’une page blanche ?</h2><p id="reset-description">Vos réponses à tous les parcours, vos partis sélectionnés et vos priorités seront effacés de cet appareil, ainsi que les anciennes sessions conservées. Vous pouvez exporter vos réponses avant de les effacer.</p><div className="dialog-actions"><button className="button button-secondary" onClick={() => resetDialog.current?.close()}>Garder mes réponses</button><button className="button button-primary" onClick={resetAnswers}>Tout effacer</button></div></dialog>
+    <dialog ref={resetDialog} className="reset-dialog" aria-labelledby="reset-heading" aria-describedby="reset-description">
+      <h2 id="reset-heading">Effacer les données du questionnaire ?</h2>
+      <p id="reset-description">Sur cet appareil, les réponses de tous vos parcours, les partis sélectionnés, les priorités et les anciennes sessions du questionnaire seront effacés. Les réponses et remarques de l’atelier sont conservées. Vous pouvez exporter vos réponses avant de les effacer.</p>
+      {resetFailed && <p role="alert">La suppression n’a pas pu être terminée. Certaines données du questionnaire peuvent rester sur cet appareil. Vous pouvez réessayer.</p>}
+      <div className="dialog-actions">
+        <button className="button button-secondary" onClick={() => resetDialog.current?.close()}>Annuler</button>
+        <button className="button button-primary" onClick={resetAnswers}>Effacer le questionnaire</button>
+      </div>
+    </dialog>
   </>;
 }

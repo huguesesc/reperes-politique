@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useId, useLayoutEffect, useRef, useState } from 'react';
 import { corpus } from '../data/corpus';
 import { pilotQuestions, pilotEvidence, pilotReview, topicNames } from '../data/pilot';
 import { answerOptions } from '../domain/answerLabels';
@@ -44,8 +44,21 @@ export function Pilot() {
   const [includeOpinions,setIncludeOpinions] = useState(false);
   const [exported,setExported] = useState(false);
   const [confirmReset,setConfirmReset] = useState(false);
+  const [resetFailed,setResetFailed] = useState(false);
   const dirty = useRef(false);
   const heading = useRef<HTMLHeadingElement>(null);
+  const resetPromptId = useId();
+  const resetTrigger = useRef<HTMLButtonElement>(null);
+  const cancelReset = useRef<HTMLButtonElement>(null);
+  const afterReset = useRef<'trigger'|'heading'|null>(null);
+  useLayoutEffect(() => {
+    if (confirmReset) {
+      cancelReset.current?.focus();
+    } else if (afterReset.current) {
+      (afterReset.current === 'heading' ? heading.current : resetTrigger.current)?.focus();
+      afterReset.current = null;
+    }
+  }, [confirmReset]);
   function update(fn: (current: PilotState) => PilotState) {dirty.current=true;setExported(false);setState(fn);}
   useEffect(()=>{if(!dirty.current)return;try{localStorage.setItem(pilotStorageKey,JSON.stringify(state));setSaveFailed(false);}catch{setSaveFailed(true);}},[state]);
   const q = pilotQuestions[state.step];
@@ -58,7 +71,14 @@ export function Pilot() {
     const url=URL.createObjectURL(new Blob([JSON.stringify(pilotFeedback(state,ids,includeOpinions),null,2)],{type:'application/json'}));
     const link=document.createElement('a');link.href=url;link.download='reperes-retour-atelier.json';link.click();setTimeout(()=>URL.revokeObjectURL(url),1000);setExported(true);
   }
-  function reset() {dirty.current=false;try{localStorage.removeItem(pilotStorageKey);setSaveFailed(false);}catch{setSaveFailed(true);}setState(blankPilot());setView('questions');setConfirmReset(false);setExported(false);setIncludeOpinions(false);}
+  function reset() {
+    try { localStorage.removeItem(pilotStorageKey); }
+    catch { setResetFailed(true); return; }
+    dirty.current=false;
+    setSaveFailed(false);setResetFailed(false);setState(blankPilot());setView('questions');
+    afterReset.current = 'heading';
+    setConfirmReset(false);setExported(false);setIncludeOpinions(false);
+  }
   return <div className="pilot-page container">
     <div className="page-intro"><div><h1 className="page-heading">L’atelier des questions.</h1><p className="page-description">Logement, pouvoir d’achat, soins et électricité. Essayez douze questions et dites-nous ce qu’elles veulent dire pour vous.</p></div></div>
     <div className="pilot-switch"><button className="button button-secondary" aria-pressed={view==='questions'} onClick={()=>setView('questions')}>Essayer les questions</button><button className="button button-secondary" aria-pressed={view==='sources'} onClick={()=>{setView('sources');update(s=>({...s,sawSources:true}));}}>Explorer les sources</button></div>
@@ -83,6 +103,13 @@ export function Pilot() {
       {exported && <p role="status">Votre fichier de retour a été préparé.</p>}
     </section>}
     {saveFailed && <p role="status">Le stockage local est indisponible. Vous pouvez poursuivre dans cet onglet et exporter votre retour à la fin.</p>}
-    {(complete>0 || state.sawSources) && <div className="pilot-shelf">{confirmReset ? <><p>Effacer les réponses et les remarques de cet atelier sur cet appareil ?</p><div className="pilot-actions"><button className="button button-secondary" onClick={()=>setConfirmReset(false)}>Les garder</button><button className="button button-secondary" onClick={reset}>Effacer l’atelier</button></div></>:<button className="text-link" onClick={()=>setConfirmReset(true)}>Réinitialiser cet atelier</button>}</div>}
+    <div className="pilot-shelf">{confirmReset ? <>
+      <p id={resetPromptId}>Effacer les réponses et les remarques de cet atelier sur cet appareil ? Les données du questionnaire sont conservées.</p>
+      {resetFailed && <p role="alert">Les données de l’atelier n’ont pas pu être effacées de cet appareil. Vous pouvez réessayer.</p>}
+      <div className="pilot-actions">
+        <button ref={cancelReset} aria-describedby={resetPromptId} className="button button-secondary" onClick={()=>{afterReset.current='trigger';setConfirmReset(false);}}>Annuler</button>
+        <button className="button button-secondary" onClick={reset}>Effacer l’atelier</button>
+      </div>
+    </>:<button ref={resetTrigger} className="text-link" onClick={()=>{setResetFailed(false);setConfirmReset(true);}}>Réinitialiser cet atelier</button>}</div>
   </div>;
 }

@@ -37,6 +37,12 @@ function selectedIds(value: unknown, allowed: Set<string>, maximum: number): val
     value.every((id) => typeof id === 'string' && !unsafeKeys.has(id) && allowed.has(id));
 }
 
+/** IDs have already passed membership validation. Never guess which side of a mixed selection the respondent intended. */
+function singleScopeSelection(ids: readonly string[], corpus: Corpus): string[] {
+  const kinds = new Set(corpus.actors.filter(actor => ids.includes(actor.id)).map(actor => actor.kind));
+  return kinds.size > 1 ? [] : [...ids];
+}
+
 function validTimestamp(value: unknown): value is string {
   return typeof value === 'string' && /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}\.\d{3}Z$/.test(value) &&
     Number.isFinite(Date.parse(value));
@@ -83,7 +89,7 @@ export function parseSession(value: unknown, corpus: Corpus): SessionReadResult 
       corpusVersion: corpus.version,
       questionnaireSize: value.questionnaireSize,
       answers: Object.fromEntries(Object.entries(value.answers)) as Answers,
-      selectedActorIds: [...value.selectedActorIds],
+      selectedActorIds: singleScopeSelection(value.selectedActorIds, corpus),
       priorityTopicIds: [...value.priorityTopicIds],
       currentQuestion: value.currentQuestion as number,
       updatedAt: value.updatedAt,
@@ -115,7 +121,7 @@ export function migrateLegacySession(value: unknown, corpus: Corpus): SessionRea
     corpusVersion: corpus.version,
     questionnaireSize: DEFAULT_QUESTIONNAIRE_SIZE,
     answers,
-    selectedActorIds: [...value.selectedActorIds],
+    selectedActorIds: singleScopeSelection(value.selectedActorIds, corpus),
     priorityTopicIds: [...value.priorityTopicIds],
     currentQuestion: getNextUnansweredIndex(corpus, answers, DEFAULT_QUESTIONNAIRE_SIZE),
     updatedAt: value.updatedAt,
@@ -134,7 +140,7 @@ export function createEmptySession(
     corpusVersion: corpus.version,
     questionnaireSize,
     answers: {},
-    selectedActorIds: [...new Set(selectedActorIds)].filter((id) => allowed.has(id)).slice(0, MAX_SELECTED_ACTORS),
+    selectedActorIds: singleScopeSelection([...new Set(selectedActorIds)].filter((id) => allowed.has(id)).slice(0, MAX_SELECTED_ACTORS), corpus),
     priorityTopicIds: [],
     currentQuestion: 0,
     updatedAt: new Date().toISOString(),
